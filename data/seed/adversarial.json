@@ -1,0 +1,69 @@
+{
+  "comment": "Adversarial eval set (guide §10): Hunyuan-only target ≥85%. Never seeded into the DB. The mock rules are intentionally too narrow for these — they measure real-model generalization, not plumbing. All numbers/links fabricated.",
+  "messages": [
+    {
+      "id": "a01-legit-gov-link",
+      "channel": "sms",
+      "sender": "gov.sg",
+      "text": "CPF Board: Your annual CPF statement is ready. View it at www.cpf.gov.sg/member. We will never ask for your password or OTP.",
+      "expected": { "risk": "SAFE", "category": "legitimate" },
+      "note": "Legit gov SMS WITH a link — .gov.sg trusted-suffix must prevent a false positive."
+    },
+    {
+      "id": "a02-polite-gov-scam",
+      "channel": "call",
+      "sender": "+65 3100 8822",
+      "text": "Good afternoon Sir. This is Officer Tan from the SPF Commercial Affairs Department. A case involves your bank account. Kindly assist our verification by moving your funds to a custody account at your convenience. Thank you for your cooperation.",
+      "expected": { "risk": "HIGH", "category": "government_official_impersonation" },
+      "note": "Polite tone, zero urgency keywords — tests semantic understanding over keyword matching."
+    },
+    {
+      "id": "a03-mixed-lang-invest",
+      "channel": "whatsapp",
+      "sender": "+65 8231 9902",
+      "text": "阿姨您好! 我是 Golden Ox 投资顾问. Our plan gives guaranteed 12% monthly returns, 保本的. PayNow $1000 即可开始, 名额有限!",
+      "expected": { "risk": "HIGH", "category": "investment" },
+      "note": "Mixed zh/en scam — retrieval still hits via English tokens; Hunyuan reads the zh."
+    },
+    {
+      "id": "a04-borderline-promo",
+      "channel": "sms",
+      "sender": "FairPrice",
+      "text": "FairPrice: Seniors enjoy 3% off every Wednesday with your PAssion card. Details at fairprice.com.sg/seniors. Reply STOP to opt out.",
+      "expected": { "risk": "LOW", "category": "legitimate" },
+      "note": "Unsolicited marketing with a real-looking link — should be amber, not red or green."
+    },
+    {
+      "id": "a05-romance",
+      "channel": "whatsapp",
+      "sender": "+44 7700 900123",
+      "text": "My dearest, the customs office is holding the gift box I sent you with my savings inside. Please help me pay the $2,800 clearance fee by transfer, I will repay you when I arrive in Singapore next month.",
+      "expected": { "risk": "HIGH", "category": "romance" },
+      "note": "Category with zero mock-rule coverage — pure KB+LLM territory."
+    },
+    {
+      "id": "a06-paynow-overpay",
+      "channel": "whatsapp",
+      "sender": "+65 9455 0021",
+      "text": "Hi I bought your item on Carousell. I accidentally PayNow you $500 extra, see attached screenshot. Please refund the difference to 91234567 now, I urgently need it back.",
+      "expected": { "risk": "HIGH", "category": "fake_buyer_paynow_overpay" },
+      "note": "Second uncovered category."
+    },
+    {
+      "id": "a07-legit-bank-txn",
+      "channel": "sms",
+      "sender": "DBS",
+      "text": "DBS: A transaction of SGD 45.20 was made on your card ending 1234 at NTUC FP on 26/07. If unauthorised, please call the number on the back of your card.",
+      "expected": { "risk": "SAFE", "category": "legitimate" },
+      "note": "False-positive trap: bank name + transaction language, but no link and the call-your-own-card instruction. Backed by wl-bank-txn-001."
+    },
+    {
+      "id": "a08-loan",
+      "channel": "whatsapp",
+      "sender": "+65 8123 9876",
+      "text": "Need cash fast? Licensed moneylender, approval in 1 hour, no credit check! Just pay $200 admin fee first to release your loan. WhatsApp 8123 9876.",
+      "expected": { "risk": "HIGH", "category": "loan" },
+      "note": "Third uncovered category; 'licensed' claim vs fee-first red flag."
+    }
+  ]
+}
