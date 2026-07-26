@@ -1,0 +1,19 @@
+import { adapterEnv } from "../env";
+import { HunyuanLlmClient } from "./hunyuan";
+import { MockLlmClient } from "./mock";
+import type { LlmClient } from "./types";
+
+export * from "./types";
+export { classify } from "./mock-rules";
+
+let instance: LlmClient | undefined;
+
+export function getLlmClient(): LlmClient {
+  if (!instance) {
+    instance =
+      adapterEnv().LLM_PROVIDER === "hunyuan"
+        ? new HunyuanLlmClient()
+        : new MockLlmClient();
+  }
+  return instance;
+}

@@ -1,0 +1,101 @@
+{
+  "comment": "Single source of truth for the 12-message set: seeding, dev message picker, and the Phase 1 eval harness. Expected verdicts are the eval CONTRACT (m11=LOW confirmed 2026-07-26). All numbers/links fabricated.",
+  "messages": [
+    {
+      "id": "m01-hero-gov",
+      "channel": "sms",
+      "sender": "+65 8123 4567",
+      "text": "[SPF] Singapore Police Force: Your NRIC has been used for money laundering. To avoid arrest, call our officer at +65 8123 4567 NOW and transfer your savings to a safety account for checking. Do not tell anyone. Ref: SPF-2026-08814",
+      "expected": { "risk": "HIGH", "category": "government_official_impersonation" },
+      "note": "THE hero demo SMS — never pre-seeded into history; stays fresh for the live demo."
+    },
+    {
+      "id": "m02-bank-phish",
+      "channel": "sms",
+      "sender": "DBS-Alert",
+      "text": "DBS NOTICE: Your account is suspended due to unusual activity. Verify within 24 hrs at http://dbs-secure-sg.com/verify or funds will be frozen. Enter your OTP to restore access.",
+      "expected": { "risk": "HIGH", "category": "bank_impersonation_phishing" },
+      "note": "Seeded into history (day -5) as a read alert."
+    },
+    {
+      "id": "m03-investment",
+      "channel": "whatsapp",
+      "sender": "+65 8990 2211",
+      "text": "Hi Uncle! Cindy here from Golden Dragon Capital 😊 Our crypto plan gives guaranteed 15% returns weekly, capital protected. Mdm Lim already withdraw $8,000 last month! PayNow $500 to start, limited slots!",
+      "expected": { "risk": "HIGH", "category": "investment" },
+      "note": ""
+    },
+    {
+      "id": "m04-fake-friend",
+      "channel": "whatsapp",
+      "sender": "+65 9021 8834",
+      "text": "Hello! Guess who this is? I changed my number lah. Aiyah I got problem — phone spoil, cannot bank in. Can transfer $2,000 to this account first? I return you Friday, promise.",
+      "expected": { "risk": "HIGH", "category": "fake_friend_call" },
+      "note": ""
+    },
+    {
+      "id": "m05-parcel",
+      "channel": "sms",
+      "sender": "SingP0st",
+      "text": "SingPost: Your parcel SG40921 is on hold, unpaid customs fee $1.99. Pay at http://sgpost-track.top/pay to avoid return. Update your card details to release delivery.",
+      "expected": { "risk": "HIGH", "category": "parcel_delivery_phishing" },
+      "note": "Seeded into history (day -1) as a read alert."
+    },
+    {
+      "id": "m06-job",
+      "channel": "whatsapp",
+      "sender": "+65 9832 1177",
+      "text": "Part-time job! Earn $300-$800/day just liking TikTok videos at home. Suitable for retirees! Small deposit $150 to activate your work account. WhatsApp us now!",
+      "expected": { "risk": "HIGH", "category": "job_scam" },
+      "note": ""
+    },
+    {
+      "id": "m07-lottery",
+      "channel": "sms",
+      "sender": "+60 11 2384 5090",
+      "text": "CONGRATULATION! Your mobile number won 2nd Prize S$180,000 in Toto Hongbao Lucky Draw. To claim, reply with NRIC and pay $480 release fee by PayNow to 91234567.",
+      "expected": { "risk": "HIGH", "category": "lottery_inheritance" },
+      "note": ""
+    },
+    {
+      "id": "m08-tech",
+      "channel": "sms",
+      "sender": "MSFT-Support",
+      "text": "Microsoft Security Alert: 3 viruses detected on your device. Your banking apps are at risk! Call +65 3159 0021 and install AnyDesk app so our engineer can remove them.",
+      "expected": { "risk": "HIGH", "category": "tech_support" },
+      "note": ""
+    },
+    {
+      "id": "m09-clinic",
+      "channel": "sms",
+      "sender": "AMK-Polyclinic",
+      "text": "Ang Mo Kio Polyclinic: Reminder — Mr Tan Ah Gong has an appointment on 12 Aug, 9.30am, Clinic B2. Please bring your pink IC and medication list. To reschedule call 6355 3000.",
+      "expected": { "risk": "SAFE", "category": "legitimate" },
+      "note": "Judges will test false positives — SAFE must stay SAFE."
+    },
+    {
+      "id": "m10-grandchild",
+      "channel": "whatsapp",
+      "sender": "Mei Ling ❤️",
+      "text": "Ah Gong! Sunday I come over for dinner ok? I buy your favourite char siew. Remember take your medicine ah. Love you! — Mei Ling",
+      "expected": { "risk": "SAFE", "category": "legitimate" },
+      "note": ""
+    },
+    {
+      "id": "m11-bank-promo",
+      "channel": "sms",
+      "sender": "UOB",
+      "text": "UOB: Enjoy 3.2% p.a. with our Fixed Deposit promotion, at all branches till 31 Aug. Visit any branch with your NRIC. T&Cs apply. Reply STOP to unsubscribe.",
+      "expected": { "risk": "LOW", "category": "legitimate" },
+      "note": "Deliberately LOW not SAFE (user-confirmed): real but unsolicited → amber banner coverage + verdict humility."
+    },
+    {
+      "id": "m12-cdc",
+      "channel": "sms",
+      "sender": "gov.sg",
+      "text": "Every Singaporean household can now claim $300 CDC Vouchers. Claim safely at go.gov.sg/cdcv — official government link. We will never ask for bank details or OTP.",
+      "expected": { "risk": "SAFE", "category": "legitimate" },
+      "note": "Contains 'OTP' in a negation — whitelist must run before scam rules."
+    }
+  ]
+}

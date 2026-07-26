@@ -1,0 +1,22 @@
+/** Warm, Singlish-tinged copy on senior-facing keys (guide §7). */
+export const en = {
+  "app.title": "KakiCare",
+  "senior.home.greeting": "Hello, Ah Gong!",
+  "senior.home.nextDose": "Next medicine",
+  "senior.home.holdToTalk": "Hold to talk",
+  "senior.tile.checkMessage": "Check Message",
+  "senior.tile.myMedicine": "My Medicine",
+  "senior.tile.family": "Family",
+  "senior.loading": "Kaki is thinking…",
+  "senior.error.retry": "Aiyah, something went wrong. Try one more time ah?",
+  "verdict.HIGH": "This one is a SCAM!",
+  "verdict.MEDIUM": "Careful ah — better check first",
+  "verdict.LOW": "Looks okay, but no need to reply",
+  "verdict.SAFE": "This message is safe",
+  "verdict.whenInDoubt": "When in doubt, ask your family first ah.",
+  "care.overview.doses": "Today's doses",
+  "care.overview.lastCheckIn": "Last check-in",
+  "care.overview.scamAttempts": "Scam attempts this week",
+  "care.alerts.title": "Alerts",
+  "care.alerts.empty": "No new alerts — Ah Gong is doing fine today ✓",
+} as const;

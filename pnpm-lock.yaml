@@ -11,6 +11,15 @@ importers:
       '@eslint/eslintrc':
         specifier: ^3.3.6
         version: 3.3.6
+      '@kakicare/adapters':
+        specifier: workspace:*
+        version: link:packages/adapters
+      '@kakicare/agents':
+        specifier: workspace:*
+        version: link:packages/agents
+      '@kakicare/shared':
+        specifier: workspace:*
+        version: link:packages/shared
       dotenv-cli:
         specifier: 11.0.0
         version: 11.0.0
@@ -35,6 +44,15 @@ importers:
 
   apps/web:
     dependencies:
+      '@kakicare/adapters':
+        specifier: workspace:*
+        version: link:../../packages/adapters
+      '@kakicare/agents':
+        specifier: workspace:*
+        version: link:../../packages/agents
+      '@kakicare/shared':
+        specifier: workspace:*
+        version: link:../../packages/shared
       next:
         specifier: 15.5.22
         version: 15.5.22(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
@@ -60,6 +78,41 @@ importers:
       tailwindcss:
         specifier: ^4
         version: 4.3.3
+
+  packages/adapters:
+    dependencies:
+      '@kakicare/shared':
+        specifier: workspace:*
+        version: link:../shared
+      zod:
+        specifier: ^4
+        version: 4.4.3
+    devDependencies:
+      '@types/node':
+        specifier: ^20
+        version: 20.19.43
+
+  packages/agents:
+    dependencies:
+      '@kakicare/adapters':
+        specifier: workspace:*
+        version: link:../adapters
+      '@kakicare/shared':
+        specifier: workspace:*
+        version: link:../shared
+      zod:
+        specifier: ^4
+        version: 4.4.3
+    devDependencies:
+      '@types/node':
+        specifier: ^20
+        version: 20.19.43
+
+  packages/shared:
+    dependencies:
+      zod:
+        specifier: ^4
+        version: 4.4.3
 
 packages:
 
@@ -2418,6 +2471,9 @@ packages:
   yocto-queue@0.1.0:
     resolution: {integrity: sha512-rVksvsnNCdJ/ohGc6xgPwyN8eheCxsiLM8mxuE/t/mOVqJewPuO1miLpTHQiRgTKCLexL4MeAFVagts7HmNZ2Q==}
     engines: {node: '>=10'}
+
+  zod@4.4.3:
+    resolution: {integrity: sha512-ytENFjIJFl2UwYglde2jchW2Hwm4GJFLDiSXWdTrJQBIN9Fcyp7n4DhxJEiWNAJMV1/BqWfW/kkg71UDcHJyTQ==}
 
 snapshots:
 
@@ -4812,3 +4868,5 @@ snapshots:
   word-wrap@1.2.5: {}
 
   yocto-queue@0.1.0: {}
+
+  zod@4.4.3: {}

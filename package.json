@@ -21,6 +21,9 @@
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.6",
+    "@kakicare/adapters": "workspace:*",
+    "@kakicare/agents": "workspace:*",
+    "@kakicare/shared": "workspace:*",
     "dotenv-cli": "11.0.0",
     "eslint": "9.39.5",
     "eslint-config-next": "15.5.22",
