@@ -1,10 +1,66 @@
+import { prisma } from "@kakicare/db";
 import { t } from "@kakicare/shared";
+import { MicButton } from "@/components/senior/MicButton";
+import { NextDoseCard } from "@/components/senior/NextDoseCard";
+import { TileLink } from "@/components/senior/TileLink";
 
-export default function SeniorHome() {
+export const dynamic = "force-dynamic";
+
+async function getNextDose() {
+  try {
+    const next = await prisma.doseLog.findFirst({
+      where: { status: "pending", scheduledAt: { gte: new Date() } },
+      orderBy: { scheduledAt: "asc" },
+      include: { medication: true },
+    });
+    if (!next) return { medication: null, dose: null, time: null };
+    return {
+      medication: next.medication.name,
+      dose: next.medication.dose,
+      time: next.scheduledAt.toLocaleTimeString("en-SG", {
+        hour: "numeric",
+        minute: "2-digit",
+      }),
+    };
+  } catch {
+    // DB down must never crash the senior screen (§7: graceful everywhere)
+    return { medication: null, dose: null, time: null };
+  }
+}
+
+export default async function SeniorHome() {
+  const nextDose = await getNextDose();
   return (
-    <main className="flex h-full flex-col items-center justify-center gap-4">
-      <h1 className="text-senior-lg font-bold">{t("zh", "senior.home.greeting")}</h1>
-      <p className="text-senior-body">{t("en", "senior.home.greeting")}</p>
+    <main className="grid h-full grid-rows-[auto_1fr_auto] gap-4 p-5">
+      <div className="space-y-3">
+        <h1 className="text-center text-senior-lg font-bold">
+          {t("zh", "senior.home.greeting")}
+        </h1>
+        <NextDoseCard {...nextDose} />
+      </div>
+      <div className="flex items-center justify-center">
+        <MicButton />
+      </div>
+      <nav className="grid grid-cols-3 gap-3" aria-label="Main">
+        <TileLink
+          href="/senior/check"
+          emoji="📩"
+          labelZh={t("zh", "senior.tile.checkMessage")}
+          labelEn={t("en", "senior.tile.checkMessage")}
+        />
+        <TileLink
+          href="/senior/medicine"
+          emoji="💊"
+          labelZh={t("zh", "senior.tile.myMedicine")}
+          labelEn={t("en", "senior.tile.myMedicine")}
+        />
+        <TileLink
+          href="/senior/family"
+          emoji="📞"
+          labelZh={t("zh", "senior.tile.family")}
+          labelEn={t("en", "senior.tile.family")}
+        />
+      </nav>
     </main>
   );
 }
