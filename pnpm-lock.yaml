@@ -85,6 +85,28 @@ importers:
         specifier: ^4
         version: 4.3.3
 
+  apps/worker:
+    dependencies:
+      '@kakicare/adapters':
+        specifier: workspace:*
+        version: link:../../packages/adapters
+      '@kakicare/agents':
+        specifier: workspace:*
+        version: link:../../packages/agents
+      '@kakicare/db':
+        specifier: workspace:*
+        version: link:../../packages/db
+      '@kakicare/shared':
+        specifier: workspace:*
+        version: link:../../packages/shared
+      node-cron:
+        specifier: ^4
+        version: 4.6.0
+    devDependencies:
+      '@types/node':
+        specifier: ^20
+        version: 20.19.43
+
   packages/adapters:
     dependencies:
       '@kakicare/shared':
@@ -2079,6 +2101,10 @@ packages:
         optional: true
       sass:
         optional: true
+
+  node-cron@4.6.0:
+    resolution: {integrity: sha512-Si/bzYiKRHOB8/a99T2+SDGN582ONDMSTlJr5oCkT6GtnqPjZ2s10eoQRYkW9ZHwjVxONL+W8Fb+qR0AHMQsdg==}
+    engines: {node: '>=20'}
 
   node-exports-info@1.6.2:
     resolution: {integrity: sha512-kXs9Go0cah0qHVV2v389IXQLdLCeE1xfFtjOAF+iobu0OIoG1pje8At2vMHyaPMiPMnG/LWP50twML21eMcAag==}
@@ -4497,6 +4523,8 @@ snapshots:
     transitivePeerDependencies:
       - '@babel/core'
       - babel-plugin-macros
+
+  node-cron@4.6.0: {}
 
   node-exports-info@1.6.2:
     dependencies:

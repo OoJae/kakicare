@@ -1,0 +1,21 @@
+{
+  "name": "@kakicare/worker",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "dotenv -e ../../.env -- tsx watch src/index.ts",
+    "start": "dotenv -e ../../.env -- tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@kakicare/adapters": "workspace:*",
+    "@kakicare/agents": "workspace:*",
+    "@kakicare/db": "workspace:*",
+    "@kakicare/shared": "workspace:*",
+    "node-cron": "^4"
+  },
+  "devDependencies": {
+    "@types/node": "^20"
+  }
+}
