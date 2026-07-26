@@ -1,0 +1,29 @@
+{
+  "name": "kakicare",
+  "private": true,
+  "packageManager": "pnpm@11.1.2",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @kakicare/web dev",
+    "build": "pnpm --filter @kakicare/web build",
+    "worker": "pnpm --filter @kakicare/worker dev",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:e2e": "pnpm --filter @kakicare/web test:e2e",
+    "seed": "pnpm --filter @kakicare/db seed",
+    "demo:reset": "tsx scripts/demo-reset.ts",
+    "db:up": "docker compose up -d db",
+    "db:migrate": "pnpm --filter @kakicare/db migrate:dev",
+    "db:studio": "pnpm --filter @kakicare/db studio"
+  },
+  "devDependencies": {
+    "dotenv-cli": "11.0.0",
+    "eslint": "10.8.0",
+    "tsx": "4.23.1",
+    "typescript": "7.0.2",
+    "vitest": "4.1.10"
+  }
+}
