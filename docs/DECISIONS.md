@@ -24,6 +24,11 @@
 | 16 | TypeScript 5.9.3 + ESLint 9.39.5 (not TS7/ESLint10) | `eslint-config-next` peers on ESLint ^9; Next 15 build pipeline untested with brand-new TS 7 | Boring-reliable beats newest (principle 1). Revisit post-hackathon. |
 | 17 | Web app port **3210** (not 3000) | Port 3000 is occupied by another long-running local project on this machine | Pinned in dev/start scripts, health checks, Playwright. |
 
+## Phase 4 hardening backlog (noticed during Phase 0)
+
+- `next/font/google` fetches fonts at dev-server boot (observed retry noise offline). Self-host Inter + Noto Sans SC before Demo Day — stage Wi-Fi can't be trusted.
+- `pnpm db:migrate -- --name x` arg pass-through hung once (interactive name prompt); run `prisma migrate dev --name x` from `packages/db` directly when naming migrations.
+
 ## Pending verification (TODO(verify) — needs Tencent console/keys)
 
 - Hunyuan OpenAI-compatible endpoint host + current model names (`hunyuan-turbos`, `hunyuan-t1`).
