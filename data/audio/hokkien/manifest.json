@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "phrases": [
+    {
+      "id": "warn_gov_imp",
+      "file": "placeholder-silence.wav",
+      "transcript": "阿公啊，这个是骗子！不要转钱，不要按。我已经跟美玲讲了。",
+      "romanization": "Ah Gong ah, chit-ê sī phiàn-tsú! Mài tsuán tsînn, mài tshi̍h. Guá í-king kā Mei Ling kóng--ah.",
+      "translation": "Ah Gong ah, this one is a scammer! Don't transfer money, don't click. I already told Mei Ling.",
+      "durationMs": 500,
+      "placeholder": true
+    },
+    {
+      "id": "warn_bank_phish",
+      "file": "placeholder-silence.wav",
+      "transcript": "这个假的银行信息！不要按那个link，不要给OTP。",
+      "romanization": "Chit-ê ké ê gîn-hâng siau-sit! Mài tshi̍h hit-ê link, mài hōo OTP.",
+      "translation": "This is a fake bank message! Don't click the link, don't give the OTP.",
+      "durationMs": 500,
+      "placeholder": true
+    },
+    {
+      "id": "warn_investment",
+      "file": "placeholder-silence.wav",
+      "transcript": "包赚的没有这种事！这个是骗钱的。",
+      "romanization": "Pau-thàn ê bô tsit-khoán tāi-tsì! Chit-ê sī phiàn-tsînn ê.",
+      "translation": "There's no such thing as guaranteed profit! This one cheats your money.",
+      "durationMs": 500,
+      "placeholder": true
+    },
+    {
+      "id": "greeting_morning",
+      "file": "placeholder-silence.wav",
+      "transcript": "早上好，阿公！今天好吗？",
+      "romanization": "Tsá-khí hó, Ah Gong! Kin-á-ji̍t hó--bô?",
+      "translation": "Good morning, Ah Gong! How are you today?",
+      "durationMs": 500,
+      "placeholder": true
+    },
+    {
+      "id": "med_reminder",
+      "file": "placeholder-silence.wav",
+      "transcript": "阿公，吃药的时间到了哦。",
+      "romanization": "Ah Gong, tsia̍h-io̍h ê sî-kan kàu--ah--ooh.",
+      "translation": "Ah Gong, it's time to take your medicine.",
+      "durationMs": 500,
+      "placeholder": true
+    },
+    {
+      "id": "msg_safe",
+      "file": "placeholder-silence.wav",
+      "transcript": "放心，这个信息没问题。",
+      "romanization": "Hòng-sim, chit-ê siau-sit bô būn-tê.",
+      "translation": "Don't worry, this message is fine.",
+      "durationMs": 500,
+      "placeholder": true
+    },
+    {
+      "id": "call_family_first",
+      "file": "placeholder-silence.wav",
+      "transcript": "先打电话问美玲，不要急。",
+      "romanization": "Sing khà tiān-uē mn̄g Mei Ling, mài kip.",
+      "translation": "Call Mei Ling and ask first, no rush.",
+      "durationMs": 500,
+      "placeholder": true
+    },
+    {
+      "id": "good_job",
+      "file": "placeholder-silence.wav",
+      "transcript": "好料！阿公真厉害。",
+      "romanization": "Hó-liāu! Ah Gong tsin lī-hāi.",
+      "translation": "Well done! Ah Gong is amazing.",
+      "durationMs": 500,
+      "placeholder": true
+    }
+  ]
+}

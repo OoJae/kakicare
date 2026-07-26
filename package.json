@@ -23,6 +23,7 @@
     "@eslint/eslintrc": "^3.3.6",
     "@kakicare/adapters": "workspace:*",
     "@kakicare/agents": "workspace:*",
+    "@kakicare/db": "workspace:*",
     "@kakicare/shared": "workspace:*",
     "dotenv-cli": "11.0.0",
     "eslint": "9.39.5",
@@ -31,5 +32,6 @@
     "typescript": "5.9.3",
     "typescript-eslint": "8.65.0",
     "vitest": "4.1.10"
-  }
+  },
+  "type": "module"
 }

@@ -1,0 +1,20 @@
+{
+  "id": "gov-imp-001",
+  "category": "government_official_impersonation",
+  "channel": ["sms", "call", "whatsapp"],
+  "red_flags": [
+    "claims to be police/government and demands money or bank transfer",
+    "threatens arrest, frozen accounts, or legal action for urgency",
+    "asks to install an app or click a non .gov.sg link",
+    "requests Singpass, OTP, or bank credentials"
+  ],
+  "example_shape": "Message claims to be from 'SPF/MOM', says your identity was used in a crime, urges you to call a number or transfer funds to a 'safety account'.",
+  "severity": "HIGH",
+  "truth_note": "Singapore government agencies never ask for money transfers, banking credentials, or OTPs by phone/SMS. Official links end in .gov.sg.",
+  "advice": ["hang_up_ignore", "do_not_click", "tell_family", "call_scamshield_1799"],
+  "explanation_keys": {
+    "en": "expl.gov_imp",
+    "zh": "expl.gov_imp",
+    "hokkien_bank": "warn_gov_imp"
+  }
+}
