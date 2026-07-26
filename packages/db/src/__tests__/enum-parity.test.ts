@@ -1,0 +1,18 @@
+import { describe, expect, it } from "vitest";
+import { Lang, Risk, SourceChannel } from "@prisma/client";
+import { LANGS, RISKS, SOURCE_CHANNELS } from "@kakicare/shared";
+
+// Prisma enums and shared TS unions must never drift (they meet in every
+// ScamCheck/Alert write). Purely type-level checks can't catch a migration
+// applied without updating shared — this runtime parity test can.
+describe("Prisma enum ↔ shared union parity", () => {
+  it("Lang", () => {
+    expect(Object.values(Lang).sort()).toEqual([...LANGS].sort());
+  });
+  it("Risk", () => {
+    expect(Object.values(Risk).sort()).toEqual([...RISKS].sort());
+  });
+  it("SourceChannel", () => {
+    expect(Object.values(SourceChannel).sort()).toEqual([...SOURCE_CHANNELS].sort());
+  });
+});
