@@ -1,6 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { Lang, Risk, SourceChannel } from "@prisma/client";
-import { LANGS, RISKS, SOURCE_CHANNELS } from "@kakicare/shared";
+import { AlertSeverity, AlertType, Lang, Risk, SourceChannel } from "@prisma/client";
+import {
+  ALERT_SEVERITIES,
+  ALERT_TYPES,
+  LANGS,
+  RISKS,
+  SOURCE_CHANNELS,
+} from "@kakicare/shared";
 
 // Prisma enums and shared TS unions must never drift (they meet in every
 // ScamCheck/Alert write). Purely type-level checks can't catch a migration
@@ -14,5 +20,11 @@ describe("Prisma enum ↔ shared union parity", () => {
   });
   it("SourceChannel", () => {
     expect(Object.values(SourceChannel).sort()).toEqual([...SOURCE_CHANNELS].sort());
+  });
+  it("AlertType", () => {
+    expect(Object.values(AlertType).sort()).toEqual([...ALERT_TYPES].sort());
+  });
+  it("AlertSeverity", () => {
+    expect(Object.values(AlertSeverity).sort()).toEqual([...ALERT_SEVERITIES].sort());
   });
 });
