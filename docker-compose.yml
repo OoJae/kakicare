@@ -1,0 +1,22 @@
+# Local dev: Postgres only. Phase 4 adds app + worker + Caddy for the
+# Lighthouse deploy in this same file.
+services:
+  db:
+    image: postgres:17-alpine
+    container_name: kakicare-db
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: kakicare
+      POSTGRES_PASSWORD: kakicare
+      POSTGRES_DB: kakicare
+    volumes:
+      - kakicare_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kakicare -d kakicare"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+
+volumes:
+  kakicare_pgdata:

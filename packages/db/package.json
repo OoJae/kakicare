@@ -1,0 +1,28 @@
+{
+  "name": "@kakicare/db",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "generate": "prisma generate",
+    "migrate:dev": "dotenv -e ../../.env -- prisma migrate dev",
+    "migrate:deploy": "dotenv -e ../../.env -- prisma migrate deploy",
+    "studio": "dotenv -e ../../.env -- prisma studio",
+    "seed": "dotenv -e ../../.env -- tsx src/seed.ts"
+  },
+  "prisma": {
+    "seed": "dotenv -e ../../.env -- tsx src/seed.ts"
+  },
+  "dependencies": {
+    "@kakicare/shared": "workspace:*",
+    "@prisma/client": "^6"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "prisma": "^6"
+  }
+}

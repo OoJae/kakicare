@@ -1,0 +1,165 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// Enums mirror the TS unions in @kakicare/shared — parity unit test guards drift.
+
+enum Lang {
+  en
+  zh
+  hokkien
+}
+
+enum Risk {
+  HIGH
+  MEDIUM
+  LOW
+  SAFE
+}
+
+enum DoseStatus {
+  pending
+  taken
+  missed
+  escalated
+}
+
+enum AlertType {
+  scam
+  missed_dose
+  mood
+  checkin
+}
+
+enum AlertSeverity {
+  info
+  warning
+  urgent
+}
+
+enum MoodTag {
+  cheerful
+  ok
+  low
+}
+
+enum SourceChannel {
+  sms
+  whatsapp
+  paste
+  voice
+  screenshot
+}
+
+model Senior {
+  id                  String           @id @default(cuid())
+  name                String
+  preferredLang       Lang             @default(zh)
+  dialectVoiceEnabled Boolean          @default(true)
+  phone               String?
+  createdAt           DateTime         @default(now())
+  caregivers          Caregiver[]
+  medications         Medication[]
+  scamChecks          ScamCheck[]
+  alerts              Alert[]
+  checkIns            CheckIn[]
+  blocklist           BlocklistEntry[]
+}
+
+model Caregiver {
+  id       String  @id @default(cuid())
+  name     String
+  relation String // "granddaughter"
+  phone    String?
+  seniorId String
+  senior   Senior  @relation(fields: [seniorId], references: [id], onDelete: Cascade)
+  alerts   Alert[]
+}
+
+model Medication {
+  id       String    @id @default(cuid())
+  seniorId String
+  senior   Senior    @relation(fields: [seniorId], references: [id], onDelete: Cascade)
+  name     String
+  dose     String // "5mg"
+  times    String[] // ["08:00","20:00"] 24h local
+  critical Boolean   @default(false)
+  doseLogs DoseLog[]
+
+  @@index([seniorId])
+}
+
+model DoseLog {
+  id           String     @id @default(cuid())
+  medicationId String
+  medication   Medication @relation(fields: [medicationId], references: [id], onDelete: Cascade)
+  scheduledAt  DateTime
+  status       DoseStatus @default(pending)
+  confirmedAt  DateTime?
+
+  // idempotent seeding + reminder dedupe
+  @@unique([medicationId, scheduledAt])
+  // worker query: pending doses due now
+  @@index([status, scheduledAt])
+}
+
+model ScamCheck {
+  id            String        @id @default(cuid())
+  seniorId      String
+  senior        Senior        @relation(fields: [seniorId], references: [id], onDelete: Cascade)
+  rawText       String
+  sourceChannel SourceChannel
+  verdict       Risk
+  // String, not enum: KB categories evolve without migrations
+  category      String
+  reasons       Json // string[]
+  actionsTaken  Json // AgentAction[] snapshot
+  createdAt     DateTime      @default(now())
+
+  @@index([seniorId, createdAt(sort: Desc)])
+}
+
+model Alert {
+  id          String        @id @default(cuid())
+  seniorId    String
+  senior      Senior        @relation(fields: [seniorId], references: [id], onDelete: Cascade)
+  caregiverId String
+  caregiver   Caregiver     @relation(fields: [caregiverId], references: [id], onDelete: Cascade)
+  type        AlertType
+  severity    AlertSeverity
+  title       String
+  body        String
+  read        Boolean       @default(false)
+  createdAt   DateTime      @default(now())
+
+  @@index([caregiverId, read])
+  // feed poll query
+  @@index([seniorId, createdAt(sort: Desc)])
+}
+
+model CheckIn {
+  id         String   @id @default(cuid())
+  seniorId   String
+  senior     Senior   @relation(fields: [seniorId], references: [id], onDelete: Cascade)
+  transcript String
+  moodTag    MoodTag
+  createdAt  DateTime @default(now())
+
+  @@index([seniorId, createdAt(sort: Desc)])
+}
+
+model BlocklistEntry {
+  id            String   @id @default(cuid())
+  seniorId      String
+  senior        Senior   @relation(fields: [seniorId], references: [id], onDelete: Cascade)
+  senderPattern String // "+65 8123 4567" or "dbs-secure-sg.com"
+  reason        String
+  createdAt     DateTime @default(now())
+
+  @@unique([seniorId, senderPattern])
+}
