@@ -1,0 +1,38 @@
+{
+  "kind": "patterns",
+  "category": "romance",
+  "patterns": [
+    {
+      "id": "romance-001",
+      "category": "romance",
+      "channel": ["whatsapp", "in_person", "email"],
+      "red_flags": [
+        "online sweetheart you have never met professes love quickly",
+        "claims to be overseas — oil rig engineer, soldier, or businessman abroad",
+        "a crisis appears: stuck parcel with gifts, medical bill, frozen funds",
+        "asks for transfers, gift cards, or crypto and discourages telling family"
+      ],
+      "example_shape": "An online companion of a few weeks says a gift box with valuables is stuck at customs and asks the senior to pay a few thousand dollars in clearance fees.",
+      "severity": "HIGH",
+      "truth_note": "Someone who truly cares will never ask you for money before even meeting you. Gift-stuck-at-customs stories are a rehearsed script.",
+      "advice": ["tell_family", "block_sender", "call_scamshield_1799"],
+      "keywords": ["dear", "my love", "oil rig", "overseas", "gift box", "customs clearance", "lonely", "sweetheart", "meet"]
+    },
+    {
+      "id": "romance-002",
+      "category": "romance",
+      "channel": ["whatsapp", "email"],
+      "red_flags": [
+        "sweetheart gradually introduces a 'profitable' crypto or gold platform",
+        "claims an uncle or insider mentor teaches them to trade",
+        "encourages you to start small and shows your balance growing",
+        "withdrawal suddenly requires taxes or fees, and the sweetheart pressures you to pay"
+      ],
+      "example_shape": "After weeks of daily sweet messages, the online friend teaches the senior their 'uncle's' crypto platform; the balance grows on screen until withdrawal needs a $5,000 'tax'.",
+      "severity": "HIGH",
+      "truth_note": "This is the 'pig-butchering' script: affection first, investment later. The platform is fake and the balance was never real money.",
+      "advice": ["tell_family", "block_sender", "call_scamshield_1799"],
+      "keywords": ["crypto", "uncle", "mentor", "platform", "withdraw", "tax", "affection", "trading"]
+    }
+  ]
+}

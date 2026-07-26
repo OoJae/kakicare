@@ -1,0 +1,38 @@
+{
+  "kind": "patterns",
+  "category": "loan",
+  "patterns": [
+    {
+      "id": "loan-001",
+      "category": "loan",
+      "channel": ["sms", "whatsapp"],
+      "red_flags": [
+        "offers instant loan approval with no credit check or documents",
+        "claims to be a 'licensed moneylender' but contacts you by SMS/WhatsApp ads",
+        "demands a processing, insurance, or GST fee BEFORE disbursing the loan",
+        "asks for your Singpass or NRIC photos to 'process' the loan"
+      ],
+      "example_shape": "'Need cash fast? Licensed moneylender, 1-hour approval, no credit check! Pay $200 admin fee first to release your loan. WhatsApp 8123 9876.'",
+      "severity": "HIGH",
+      "truth_note": "Licensed moneylenders in Singapore cannot advertise by SMS or WhatsApp at all — any such message is unlicensed. No real lender collects fees before disbursing.",
+      "advice": ["block_sender", "tell_family", "call_scamshield_1799"],
+      "keywords": ["loan", "licensed moneylender", "no credit check", "approval", "admin fee", "fast cash", "disburse"]
+    },
+    {
+      "id": "loan-002",
+      "category": "loan",
+      "channel": ["call", "whatsapp", "in_person"],
+      "red_flags": [
+        "a small quick loan balloons with daily 'late fees' you were never told about",
+        "lender holds your NRIC details and threatens to visit your home",
+        "threats of harassment, paint-splashing, or contacting your family",
+        "demands repayment to changing personal bank accounts"
+      ],
+      "example_shape": "After borrowing $500 from an SMS lender, the senior is told they owe $2,000 in a week, with threats to shame them at their HDB block unless they pay immediately.",
+      "severity": "HIGH",
+      "truth_note": "This is loan-shark harassment, a crime. Do not pay quietly — inform family and report to the police; harassment gets worse for those who pay in silence.",
+      "advice": ["tell_family", "call_scamshield_1799"],
+      "keywords": ["loan shark", "harassment", "late fee", "threat", "paint", "repay", "owe"]
+    }
+  ]
+}

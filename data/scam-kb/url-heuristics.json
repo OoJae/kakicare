@@ -1,0 +1,18 @@
+{
+  "kind": "url_heuristics",
+  "suspicious_tlds": [".top", ".xyz", ".icu", ".cc", ".club", ".online", ".site", ".shop", ".vip", ".buzz", ".rest"],
+  "shortener_hosts": ["bit.ly", "tinyurl.com", "t.co", "is.gd", "cutt.ly", "rb.gy", "s.id", "shorturl.at"],
+  "brand_tokens": [
+    { "token": "dbs", "official_hosts": ["dbs.com.sg", "posb.com.sg"] },
+    { "token": "posb", "official_hosts": ["posb.com.sg"] },
+    { "token": "ocbc", "official_hosts": ["ocbc.com"] },
+    { "token": "uob", "official_hosts": ["uob.com.sg"] },
+    { "token": "singpost", "official_hosts": ["singpost.com"] },
+    { "token": "sgpost", "official_hosts": ["singpost.com"] },
+    { "token": "singpass", "official_hosts": ["singpass.gov.sg"] },
+    { "token": "spf", "official_hosts": ["police.gov.sg"] },
+    { "token": "shopee", "official_hosts": ["shopee.sg"] },
+    { "token": "lazada", "official_hosts": ["lazada.sg"] }
+  ],
+  "trusted_suffixes": [".gov.sg", ".edu.sg"]
+}

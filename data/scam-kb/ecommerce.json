@@ -1,0 +1,38 @@
+{
+  "kind": "patterns",
+  "category": "ecommerce",
+  "patterns": [
+    {
+      "id": "ecom-001",
+      "category": "ecommerce",
+      "channel": ["whatsapp", "in_person", "sms"],
+      "red_flags": [
+        "price far below market for popular items (durians, seafood, concert tickets)",
+        "seller demands PayNow deposit or full payment before delivery",
+        "no way to collect in person or inspect the goods first",
+        "seller pressures you to pay quickly before 'stock runs out'"
+      ],
+      "example_shape": "A Facebook/WhatsApp seller offers premium durians at half price, collects PayNow deposits from dozens of buyers, then disappears without delivering.",
+      "severity": "HIGH",
+      "truth_note": "Too-cheap prices are the bait. Pay only on delivery or through platforms with buyer protection — never PayNow deposits to strangers.",
+      "advice": ["block_sender", "tell_family"],
+      "keywords": ["durian", "cheap", "deposit", "PayNow", "delivery", "stock", "tickets", "seafood"]
+    },
+    {
+      "id": "ecom-002",
+      "category": "ecommerce",
+      "channel": ["sms", "email", "whatsapp"],
+      "red_flags": [
+        "claims your Shopee/Lazada account is suspended or a refund is pending",
+        "link goes to a lookalike domain, not the platform's real site or app",
+        "asks you to log in or enter card details to 'release' the refund",
+        "unexpected — you weren't waiting for any refund"
+      ],
+      "example_shape": "SMS says 'Shopee: your refund of $89 is pending, verify at shopee-refund.top within 24h' — the fake page steals your login and card details.",
+      "severity": "HIGH",
+      "truth_note": "Refunds appear in the official app by themselves — platforms never SMS you links to claim them. Open the real app yourself to check.",
+      "advice": ["do_not_click", "block_sender"],
+      "keywords": ["Shopee", "Lazada", "refund", "account suspended", "verify", "pending"]
+    }
+  ]
+}

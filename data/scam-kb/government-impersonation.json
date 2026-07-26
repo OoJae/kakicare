@@ -1,0 +1,72 @@
+{
+  "kind": "patterns",
+  "category": "government_official_impersonation",
+  "patterns": [
+    {
+      "id": "gov-imp-001",
+      "category": "government_official_impersonation",
+      "channel": ["sms", "call", "whatsapp"],
+      "red_flags": [
+        "claims to be police/government and demands money or bank transfer",
+        "threatens arrest, frozen accounts, or legal action for urgency",
+        "asks to install an app or click a non .gov.sg link",
+        "requests Singpass, OTP, or bank credentials",
+        "tells you to keep the matter secret from family or bank staff"
+      ],
+      "example_shape": "Message claims to be from 'SPF/MOM', says your identity was used in a crime, urges you to call a number or transfer funds to a 'safety account'.",
+      "severity": "HIGH",
+      "truth_note": "Singapore government agencies never ask for money transfers, banking credentials, or OTPs by phone/SMS. Official links end in .gov.sg.",
+      "advice": ["block_sender", "do_not_click", "tell_family", "call_scamshield_1799"],
+      "keywords": ["police", "SPF", "NRIC", "money laundering", "safety account", "arrest", "warrant", "MOM", "ICA", "savings", "transfer"],
+      "explanation_keys": { "en": "expl.gov_imp", "zh": "expl.gov_imp", "hokkien_bank": "warn_gov_imp" }
+    },
+    {
+      "id": "gov-imp-002",
+      "category": "government_official_impersonation",
+      "channel": ["call", "whatsapp"],
+      "red_flags": [
+        "caller video-calls in a fake police uniform or sends a fake warrant card image",
+        "transfers you between 'departments' (bank officer to police to MAS) to seem official",
+        "instructs you to move savings to a 'monitored' or 'safety' account for investigation",
+        "orders you not to tell family or bank staff because the case is 'confidential'"
+      ],
+      "example_shape": "A 'bank officer' flags suspicious transactions, then transfers the call to a 'police officer' who shows a warrant card on video and instructs moving all savings to a safe account.",
+      "severity": "HIGH",
+      "truth_note": "Real police never take over a bank call, show warrant cards over video chat, or direct you to move money. Demands for secrecy are the surest scam sign.",
+      "advice": ["block_sender", "tell_family", "call_scamshield_1799"],
+      "keywords": ["uniform", "warrant card", "video call", "confidential", "investigation", "monitored account", "MAS"]
+    },
+    {
+      "id": "gov-imp-003",
+      "category": "government_official_impersonation",
+      "channel": ["call", "whatsapp", "sms"],
+      "red_flags": [
+        "claims a parcel registered under your NRIC contains contraband or illegal items",
+        "says a criminal case will be filed unless you cooperate today",
+        "moves the conversation to WhatsApp with an 'investigating officer'",
+        "demands an 'investigation bond' or 'bail deposit' to prove innocence"
+      ],
+      "example_shape": "An 'ICA/customs officer' says a parcel under your NRIC contains prohibited items, a criminal case is being opened, and you must transfer a bond to an officer on WhatsApp to clear your name.",
+      "severity": "HIGH",
+      "truth_note": "ICA and the police never collect bonds, bail, or fines through WhatsApp or personal bank transfers. Real cases come with written notices, not phone threats.",
+      "advice": ["block_sender", "tell_family", "call_scamshield_1799"],
+      "keywords": ["ICA", "customs", "contraband", "parcel", "criminal case", "bond", "innocence", "officer"]
+    },
+    {
+      "id": "gov-imp-004",
+      "category": "government_official_impersonation",
+      "channel": ["sms", "email"],
+      "red_flags": [
+        "claims an outstanding fine, levy, or tax refund needs urgent action",
+        "payment or 'refund claim' link does not end in .gov.sg",
+        "generic greeting with no name or reference you can verify",
+        "deadline pressure like 'account will be suspended today'"
+      ],
+      "example_shape": "SMS pretending to be MOM or IRAS says you have an outstanding levy or a waiting tax refund, with a payment link on a lookalike non-government domain.",
+      "severity": "MEDIUM",
+      "truth_note": "Government payments and refunds go through official .gov.sg portals you log into yourself with Singpass — never through links sent by SMS.",
+      "advice": ["do_not_click", "tell_family"],
+      "keywords": ["IRAS", "MOM", "levy", "fine", "tax refund", "outstanding", "payment link"]
+    }
+  ]
+}

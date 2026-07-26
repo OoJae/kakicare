@@ -1,0 +1,55 @@
+{
+  "kind": "patterns",
+  "category": "bank_impersonation_phishing",
+  "patterns": [
+    {
+      "id": "bank-phish-001",
+      "category": "bank_impersonation_phishing",
+      "channel": ["sms", "email"],
+      "red_flags": [
+        "claims your bank account is suspended, frozen, or has unusual activity",
+        "urges you to click a link to 'verify' or 'reactivate' within a deadline",
+        "the link is not the bank's real domain (misspelled or extra words)",
+        "asks you to enter card number, PIN, or OTP on the linked page"
+      ],
+      "example_shape": "SMS pretending to be DBS/OCBC/UOB says the account is suspended and gives a lookalike link like dbs-secure-sg.com where the victim enters login and OTP.",
+      "severity": "HIGH",
+      "truth_note": "Since 2022 Singapore banks do not send clickable links in SMS. Real bank domains are dbs.com.sg, ocbc.com, uob.com.sg — anything else is fake.",
+      "advice": ["block_sender", "do_not_click", "tell_family"],
+      "keywords": ["DBS", "OCBC", "UOB", "POSB", "suspended", "verify", "OTP", "frozen", "unusual activity", "reactivate"],
+      "explanation_keys": { "en": "expl.bank_phish", "zh": "expl.bank_phish", "hokkien_bank": "warn_bank_phish" }
+    },
+    {
+      "id": "bank-phish-002",
+      "category": "bank_impersonation_phishing",
+      "channel": ["sms", "call"],
+      "red_flags": [
+        "claims a new payee was added or a high-value transaction was just made",
+        "gives a 'fraud hotline' number to call that is not on your bank card",
+        "the 'fraud officer' who answers asks for your full card number, PIN, or OTP",
+        "pressures you to act within minutes before the 'transfer completes'"
+      ],
+      "example_shape": "SMS says 'A payee HUANG WEI was added to your account. If unauthorised call +65 3159 8821 immediately' — the number connects to a fake fraud desk that harvests your login.",
+      "severity": "HIGH",
+      "truth_note": "Only call the bank number printed on the back of your own card. Real bank staff never ask for your PIN or full OTP — they already can see your account.",
+      "advice": ["block_sender", "tell_family"],
+      "keywords": ["new payee", "transaction alert", "fraud hotline", "unauthorised", "call immediately", "high-value"]
+    },
+    {
+      "id": "bank-phish-003",
+      "category": "bank_impersonation_phishing",
+      "channel": ["sms", "whatsapp"],
+      "red_flags": [
+        "asks you to reinstall or 'update' your banking app from a link",
+        "the download is an APK file or a page outside the official app store",
+        "claims your card must be 'reactivated' through the new app",
+        "app requests full accessibility permissions after install"
+      ],
+      "example_shape": "Message says your bank app is outdated and your card will stop working — install the 'new version' from a link. The APK is malware that reads your screen and OTPs.",
+      "severity": "MEDIUM",
+      "truth_note": "Banking apps only come from the official Apple App Store or Google Play. A bank will never send you an install link by SMS or WhatsApp.",
+      "advice": ["do_not_click", "block_sender", "tell_family"],
+      "keywords": ["APK", "install", "update app", "reactivate card", "download", "app store"]
+    }
+  ]
+}

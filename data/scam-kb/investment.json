@@ -1,0 +1,55 @@
+{
+  "kind": "patterns",
+  "category": "investment",
+  "patterns": [
+    {
+      "id": "invest-001",
+      "category": "investment",
+      "channel": ["whatsapp", "sms", "in_person"],
+      "red_flags": [
+        "promises guaranteed or capital-protected returns with weekly/monthly payouts",
+        "shows screenshots of other 'aunties/uncles' who already withdrew profits",
+        "pushes you to PayNow a small starter amount into a personal account",
+        "urgency through 'limited slots' or a closing 'VIP group'"
+      ],
+      "example_shape": "A friendly stranger invites you to a crypto/forex plan with guaranteed 15% weekly returns, showing fake withdrawal screenshots, asking $500 by PayNow to start.",
+      "severity": "HIGH",
+      "truth_note": "Guaranteed returns do not exist — all real investments carry risk, and licensed firms never onboard clients through WhatsApp PayNow transfers. Check MAS's Financial Institutions Directory.",
+      "advice": ["block_sender", "tell_family"],
+      "keywords": ["guaranteed returns", "capital protected", "crypto", "forex", "PayNow", "limited slots", "profit", "weekly"],
+      "explanation_keys": { "en": "expl.invest", "zh": "expl.invest", "hokkien_bank": "warn_investment" }
+    },
+    {
+      "id": "invest-002",
+      "category": "investment",
+      "channel": ["whatsapp", "in_person", "email"],
+      "red_flags": [
+        "exotic asset story: gold bars, nickel, wine, farmland with 'buyback guarantee'",
+        "referral bonuses for bringing in friends and family",
+        "a slick dashboard or certificate showing paper profits you cannot withdraw",
+        "office visits and gifts used to build trust before the big top-up"
+      ],
+      "example_shape": "A company sells gold or nickel 'investment units' with a guaranteed buyback at higher prices, pays small early returns from new investors' money, then vanishes.",
+      "severity": "HIGH",
+      "truth_note": "Buyback-guarantee asset schemes are classic Ponzi shapes. Early payouts come from later victims' money, not real profit.",
+      "advice": ["tell_family", "block_sender"],
+      "keywords": ["gold", "nickel", "wine", "buyback", "referral bonus", "units", "dashboard"]
+    },
+    {
+      "id": "invest-003",
+      "category": "investment",
+      "channel": ["whatsapp", "email"],
+      "red_flags": [
+        "trading app or website lets you withdraw small profits at first",
+        "bigger 'winnings' suddenly need a tax, unlock, or audit fee to release",
+        "support pressures you to top up or lose everything",
+        "platform is not listed on MAS's Financial Institutions Directory"
+      ],
+      "example_shape": "A fake trading platform shows your $2,000 growing to $30,000, but withdrawing requires paying a '20% tax' first — and after paying, another fee appears.",
+      "severity": "HIGH",
+      "truth_note": "Real brokers deduct fees from your balance — they never ask you to transfer extra money to 'unlock' your own winnings.",
+      "advice": ["block_sender", "tell_family", "call_scamshield_1799"],
+      "keywords": ["withdraw", "unlock fee", "tax", "trading platform", "winnings", "top up"]
+    }
+  ]
+}

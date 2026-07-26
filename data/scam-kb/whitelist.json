@@ -1,0 +1,82 @@
+{
+  "kind": "whitelist",
+  "entries": [
+    {
+      "id": "wl-gov-001",
+      "label": "Official Singapore government SMS",
+      "sender_shape": "Sender 'gov.sg' or agency short name; links only under .gov.sg (e.g. go.gov.sg)",
+      "trust_signals": [
+        "every link ends in .gov.sg — no lookalike or shortened links",
+        "explicitly states it will never ask for bank details or OTP",
+        "informational tone with no payment demand and no urgency threat"
+      ],
+      "example_shape": "gov.sg SMS announcing CDC vouchers claimable at go.gov.sg/cdcv, stating officials never ask for banking details or OTP.",
+      "guidance_risk": "SAFE",
+      "truth_note": "Since July 2024 all government SMSes come from the single 'gov.sg' sender ID. Official links end in .gov.sg.",
+      "advice": ["no_action"],
+      "keywords": ["gov.sg", "go.gov.sg", "CDC voucher", "official", "government", "household", "claim"]
+    },
+    {
+      "id": "wl-clinic-001",
+      "label": "Clinic/polyclinic appointment reminder",
+      "sender_shape": "Named clinic or polyclinic; landline number given for rescheduling",
+      "trust_signals": [
+        "no links and no payment request of any kind",
+        "gives a phone number to call for changes, not a link to click",
+        "asks only to bring your IC and medication list",
+        "names you or references an appointment you actually have"
+      ],
+      "example_shape": "Polyclinic SMS reminding Mr Tan of an appointment on 12 Aug 9.30am, asking him to bring his pink IC and medication list, with a landline to reschedule.",
+      "guidance_risk": "SAFE",
+      "truth_note": "Clinic reminders point you to call or visit — they never ask for money, OTPs, or clicks. When unsure, call the clinic's official number yourself.",
+      "advice": ["no_action"],
+      "keywords": ["polyclinic", "clinic", "appointment", "reminder", "reschedule", "bring IC", "medication list"]
+    },
+    {
+      "id": "wl-family-001",
+      "label": "Personal message from known family",
+      "sender_shape": "A saved contact you know; personal context that strangers would not have",
+      "trust_signals": [
+        "personal details only real family knows (names, plans, favourite food)",
+        "no money requests, links, or OTP mentions",
+        "conversational tone consistent with how they always talk to you"
+      ],
+      "example_shape": "Granddaughter texts about Sunday dinner, buying char siew, and reminds Ah Gong to take his medicine.",
+      "guidance_risk": "SAFE",
+      "truth_note": "Real family messages ask for nothing. If a 'family' message ever asks for money or codes from a new number, call their old number to check first.",
+      "advice": ["no_action"],
+      "keywords": ["dinner", "visit", "love you", "grandpa", "grandma", "medicine reminder", "family"]
+    },
+    {
+      "id": "wl-promo-001",
+      "label": "Bank marketing promotion (unsolicited)",
+      "sender_shape": "Bank's official sender ID; visit-a-branch call to action; no clickable links",
+      "trust_signals": [
+        "advertises a real product with terms (rates, dates, T&Cs apply)",
+        "call to action is visiting a branch, not clicking or replying with details",
+        "no OTP, login, or personal-detail requests",
+        "offers an unsubscribe keyword"
+      ],
+      "example_shape": "UOB SMS promoting a fixed-deposit rate valid till month end, inviting customers to visit any branch, T&Cs apply, reply STOP to unsubscribe.",
+      "guidance_risk": "LOW",
+      "truth_note": "This is a real promo shape, but banks are heavily impersonated — never reply to numbers inside an SMS. If interested, walk into the branch yourself.",
+      "advice": ["no_action", "tell_family"],
+      "keywords": ["promotion", "fixed deposit", "p.a.", "branch", "T&Cs", "unsubscribe", "rate"]
+    },
+    {
+      "id": "wl-bank-txn-001",
+      "label": "Bank transaction notification",
+      "sender_shape": "Bank's official sender ID reporting a completed card/account transaction",
+      "trust_signals": [
+        "states a completed transaction with amount and merchant",
+        "contains no link and asks for nothing",
+        "tells you to call the number on the back of your own card if unauthorised"
+      ],
+      "example_shape": "DBS SMS: a $45.20 card transaction was made at a supermarket; if unauthorised, call the number on the back of your card.",
+      "guidance_risk": "SAFE",
+      "truth_note": "Transaction alerts inform — they never contain links or ask for OTPs. The 'call the number on your card' instruction is the trust signal scammers cannot fake.",
+      "advice": ["no_action"],
+      "keywords": ["transaction", "card ending", "was made", "if unauthorised", "call the number on the back"]
+    }
+  ]
+}

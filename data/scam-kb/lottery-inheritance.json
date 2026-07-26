@@ -1,0 +1,54 @@
+{
+  "kind": "patterns",
+  "category": "lottery_inheritance",
+  "patterns": [
+    {
+      "id": "lottery-001",
+      "category": "lottery_inheritance",
+      "channel": ["sms", "whatsapp", "email"],
+      "red_flags": [
+        "says your number won a lucky draw or lottery you never entered",
+        "demands a release fee, tax, or courier charge before paying out",
+        "asks for NRIC, bank details, or personal documents to 'claim'",
+        "sender is an overseas number or free email account"
+      ],
+      "example_shape": "'CONGRATULATION! Your mobile number won 2nd Prize S$180,000 in a lucky draw. Reply with NRIC and pay $480 release fee by PayNow to claim.'",
+      "severity": "HIGH",
+      "truth_note": "You cannot win a draw you never entered, and real prizes never require a fee to release. The 'fee' is the whole scam.",
+      "advice": ["block_sender", "tell_family"],
+      "keywords": ["won", "prize", "lucky draw", "congratulation", "release fee", "claim", "NRIC", "Toto"]
+    },
+    {
+      "id": "lottery-002",
+      "category": "lottery_inheritance",
+      "channel": ["email", "whatsapp"],
+      "red_flags": [
+        "a 'lawyer' or 'bank officer' says a rich stranger left you an inheritance",
+        "you must pay legal, transfer, or anti-terrorism certificate fees first",
+        "documents look official but come from free email addresses",
+        "swears you to confidentiality while the estate is 'processed'"
+      ],
+      "example_shape": "An email from a 'legal chambers' says a deceased businessman with your surname left US$2.4M; releasing it needs $3,000 in legal fees paid upfront.",
+      "severity": "HIGH",
+      "truth_note": "Real inheritances are handled through courts and never require upfront fees from beneficiaries. Unknown-relative windfalls are always scams.",
+      "advice": ["block_sender", "tell_family"],
+      "keywords": ["inheritance", "next of kin", "deceased", "legal fees", "estate", "beneficiary", "lawyer"]
+    },
+    {
+      "id": "lottery-003",
+      "category": "lottery_inheritance",
+      "channel": ["whatsapp", "in_person"],
+      "red_flags": [
+        "claims insider access to winning 4D/Toto numbers",
+        "charges a membership or 'blessing' fee for the numbers",
+        "shows fake testimonials of past winners",
+        "asks for more money after numbers 'almost' win"
+      ],
+      "example_shape": "A 'temple master' or 'syndicate insider' sells guaranteed 4D numbers for a $300 membership, with fake winner screenshots as proof.",
+      "severity": "MEDIUM",
+      "truth_note": "Lottery draws are random — nobody has insider numbers. Sellers profit from fees, not winnings.",
+      "advice": ["block_sender", "tell_family"],
+      "keywords": ["4D", "Toto", "insider", "numbers", "membership", "blessing", "syndicate"]
+    }
+  ]
+}

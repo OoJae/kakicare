@@ -1,0 +1,38 @@
+{
+  "kind": "patterns",
+  "category": "tech_support",
+  "patterns": [
+    {
+      "id": "tech-001",
+      "category": "tech_support",
+      "channel": ["sms", "call", "email"],
+      "red_flags": [
+        "claims viruses were detected or your device/accounts are hacked",
+        "pretends to be Microsoft, Apple, or your telco's security team",
+        "urges you to call a number and install AnyDesk/TeamViewer for 'repair'",
+        "warns your banking apps are at immediate risk"
+      ],
+      "example_shape": "'Microsoft Security Alert: 3 viruses detected. Call +65 3159 0021 and install AnyDesk so our engineer can remove them.'",
+      "severity": "HIGH",
+      "truth_note": "Microsoft does not send SMS virus warnings. Installing AnyDesk or TeamViewer gives a stranger full control of your device and bank apps.",
+      "advice": ["block_sender", "do_not_click", "tell_family"],
+      "keywords": ["virus", "Microsoft", "security alert", "AnyDesk", "TeamViewer", "install", "hacked", "engineer"]
+    },
+    {
+      "id": "tech-002",
+      "category": "tech_support",
+      "channel": ["call"],
+      "red_flags": [
+        "caller claims to be Singtel/StarHub/M1 saying your router or line is hacked",
+        "threatens your internet will be cut within hours",
+        "walks you through installing remote-access software 'to secure the line'",
+        "eventually asks you to log into your bank 'to check for intrusions'"
+      ],
+      "example_shape": "A 'telco engineer' calls saying your router was hacked and internet will be terminated, guides you to install remote software, then watches you log into your bank.",
+      "severity": "HIGH",
+      "truth_note": "Telcos never call to threaten disconnection over hacking, and no technician ever needs you to open your banking app. Hang up and call the telco's official hotline yourself.",
+      "advice": ["block_sender", "tell_family", "call_scamshield_1799"],
+      "keywords": ["Singtel", "StarHub", "M1", "router", "hacked", "internet cut", "remote access", "terminated"]
+    }
+  ]
+}

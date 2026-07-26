@@ -1,0 +1,54 @@
+{
+  "kind": "patterns",
+  "category": "fake_friend_call",
+  "patterns": [
+    {
+      "id": "fake-friend-001",
+      "category": "fake_friend_call",
+      "channel": ["call", "whatsapp", "sms"],
+      "red_flags": [
+        "opens with 'guess who this is?' or 'I changed my number' from an unknown number",
+        "builds familiarity for a day or two, then reports a sudden emergency",
+        "asks for an urgent transfer or PayNow because their bank app is 'down' or phone 'spoilt'",
+        "promises to return the money in a few days"
+      ],
+      "example_shape": "Unknown number says 'It's me lah, I changed number!', chats warmly, then asks for $2,000 because their phone broke and they cannot do banking.",
+      "severity": "HIGH",
+      "truth_note": "A real friend can be reached on their old number or verified through mutual friends. Anyone who makes you guess their name is fishing for a victim.",
+      "advice": ["block_sender", "tell_family"],
+      "keywords": ["guess who", "changed my number", "new number", "emergency", "PayNow", "transfer first", "phone spoil"]
+    },
+    {
+      "id": "fake-friend-002",
+      "category": "fake_friend_call",
+      "channel": ["whatsapp", "sms"],
+      "red_flags": [
+        "claims to be your child or grandchild on a new WhatsApp number",
+        "says their phone is spoilt or lost so they cannot call or verify",
+        "asks you to help pay an urgent bill or supplier 'first'",
+        "refuses a voice or video call to confirm identity"
+      ],
+      "example_shape": "Message says 'Pa, my phone spoilt, this is my new number. Help me pay this invoice first, I pay you back tonight' — impersonating a family member.",
+      "severity": "HIGH",
+      "truth_note": "Always call the family member's original number or another relative before sending anything. A spoilt phone can still answer a call from the old number's owner.",
+      "advice": ["tell_family", "block_sender"],
+      "keywords": ["phone spoilt", "new number", "pay first", "invoice", "son", "daughter", "urgent bill"]
+    },
+    {
+      "id": "fake-friend-003",
+      "category": "fake_friend_call",
+      "channel": ["call", "whatsapp"],
+      "red_flags": [
+        "a 'friend' asks you to receive a parcel or money transfer on their behalf",
+        "asks to use your bank account because theirs has 'problems'",
+        "offers a small commission for helping",
+        "the goods or money must be passed quickly to someone you don't know"
+      ],
+      "example_shape": "A new 'friend' asks you to receive $3,000 into your account and pass it on in cash, keeping $100 for the trouble — recruiting you as a money mule.",
+      "severity": "HIGH",
+      "truth_note": "Letting others move money through your account is a crime in Singapore, even if you were tricked. Real friends never need your bank account.",
+      "advice": ["block_sender", "tell_family", "call_scamshield_1799"],
+      "keywords": ["receive money", "use your account", "commission", "pass on", "help transfer", "mule"]
+    }
+  ]
+}

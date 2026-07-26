@@ -1,0 +1,54 @@
+{
+  "kind": "patterns",
+  "category": "job_scam",
+  "patterns": [
+    {
+      "id": "job-001",
+      "category": "job_scam",
+      "channel": ["whatsapp", "sms"],
+      "red_flags": [
+        "offers high daily pay ($300-$800/day) for trivial tasks like liking videos",
+        "says it is suitable for retirees or needs no experience",
+        "requires a deposit or 'activation fee' before you can start",
+        "recruiter uses WhatsApp/Telegram with no company details"
+      ],
+      "example_shape": "'Earn $300-$800/day liking TikTok videos at home! Suitable for retirees! Pay $150 deposit to activate your work account.'",
+      "severity": "HIGH",
+      "truth_note": "Real jobs pay YOU — they never ask for a deposit to start work. Easy-money task jobs are a well-known scam that takes your deposit and disappears.",
+      "advice": ["block_sender", "tell_family"],
+      "keywords": ["per day", "part-time job", "liking videos", "deposit", "activate", "retirees", "work from home"]
+    },
+    {
+      "id": "job-002",
+      "category": "job_scam",
+      "channel": ["whatsapp", "email"],
+      "red_flags": [
+        "'commission task' jobs: prepay for orders and earn a percentage back",
+        "small early payouts arrive to build trust",
+        "tasks get bigger and require larger and larger top-ups to 'unlock' earnings",
+        "your 'earnings balance' can never actually be withdrawn"
+      ],
+      "example_shape": "A 'marketplace optimisation' job pays you $10 on a $50 task, then demands a $2,000 top-up to complete a 'combo task' before any earnings release.",
+      "severity": "HIGH",
+      "truth_note": "No real job requires you to spend your own money to earn wages. Early small payouts are bait paid from other victims' deposits.",
+      "advice": ["block_sender", "tell_family", "call_scamshield_1799"],
+      "keywords": ["commission", "task", "top up", "prepaid order", "unlock earnings", "combo"]
+    },
+    {
+      "id": "job-003",
+      "category": "job_scam",
+      "channel": ["whatsapp", "email"],
+      "red_flags": [
+        "recruiter on Telegram/WhatsApp offers an overseas job with high pay",
+        "demands upfront 'visa', 'agent', or 'processing' fees",
+        "no interview, no company registration you can verify",
+        "pushes you to decide within a day"
+      ],
+      "example_shape": "A 'recruiter' offers a packing job overseas at triple local pay, needing $800 in visa and agent fees paid by transfer before travel.",
+      "severity": "MEDIUM",
+      "truth_note": "Legitimate employers and agencies deduct fees from wages under regulated rules — upfront transfer demands from chat-app recruiters are scams.",
+      "advice": ["block_sender", "tell_family"],
+      "keywords": ["overseas job", "visa fee", "agent fee", "recruiter", "Telegram", "processing fee"]
+    }
+  ]
+}

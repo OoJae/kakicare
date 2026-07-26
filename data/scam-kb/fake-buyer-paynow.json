@@ -1,0 +1,38 @@
+{
+  "kind": "patterns",
+  "category": "fake_buyer_paynow_overpay",
+  "patterns": [
+    {
+      "id": "paynow-001",
+      "category": "fake_buyer_paynow_overpay",
+      "channel": ["whatsapp", "sms", "in_person"],
+      "red_flags": [
+        "a 'buyer' claims they accidentally paid you too much",
+        "shows a doctored PayNow/bank transfer screenshot as proof",
+        "demands you refund the difference urgently",
+        "the original payment never actually arrived in your account"
+      ],
+      "example_shape": "'Hi I bought your item, I PayNow you $500 extra by mistake, see screenshot. Please refund the difference to 91234567 now.' The screenshot is fake; no money ever arrived.",
+      "severity": "HIGH",
+      "truth_note": "Screenshots are not money. Open your own banking app and check the actual balance — refund nothing until the funds truly show in YOUR account.",
+      "advice": ["block_sender", "tell_family"],
+      "keywords": ["overpaid", "refund", "difference", "screenshot", "PayNow", "buyer", "extra"]
+    },
+    {
+      "id": "paynow-002",
+      "category": "fake_buyer_paynow_overpay",
+      "channel": ["whatsapp", "in_person"],
+      "red_flags": [
+        "buyer sends a QR code or link for you to 'receive' their payment",
+        "scanning it opens a login or authorisation page",
+        "receiving money should never require scanning anything",
+        "buyer insists their 'corporate account' needs this special process"
+      ],
+      "example_shape": "A 'buyer' sends a QR code saying 'scan this to receive my payment' — the QR actually authorises a transfer OUT of the victim's account.",
+      "severity": "MEDIUM",
+      "truth_note": "Receiving PayNow money needs nothing from you — it just appears in your account. Any QR or link to 'receive' money is taking, not giving.",
+      "advice": ["do_not_click", "block_sender", "tell_family"],
+      "keywords": ["QR code", "scan", "receive payment", "authorise", "corporate account"]
+    }
+  ]
+}

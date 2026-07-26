@@ -1,0 +1,55 @@
+{
+  "kind": "patterns",
+  "category": "parcel_delivery_phishing",
+  "patterns": [
+    {
+      "id": "parcel-001",
+      "category": "parcel_delivery_phishing",
+      "channel": ["sms", "email"],
+      "red_flags": [
+        "claims a parcel is held for a small unpaid customs or redelivery fee",
+        "sender name mimics SingPost/SPX/J&T with swapped letters or digits",
+        "payment link uses an odd domain ending like .top, .xyz, or a URL shortener",
+        "the 'fee' page asks for full card details to release delivery"
+      ],
+      "example_shape": "SMS from 'SingP0st' says parcel SG40921 is on hold for a $1.99 customs fee, with a link to a fake payment page harvesting card details.",
+      "severity": "HIGH",
+      "truth_note": "SingPost does not collect customs fees through SMS links. The tiny fee is bait — the fake page steals your card, not $1.99.",
+      "advice": ["block_sender", "do_not_click"],
+      "keywords": ["parcel", "SingPost", "customs fee", "on hold", "redelivery", "tracking", "release"],
+      "explanation_keys": { "en": "expl.parcel", "zh": "expl.parcel" }
+    },
+    {
+      "id": "parcel-002",
+      "category": "parcel_delivery_phishing",
+      "channel": ["sms", "email"],
+      "red_flags": [
+        "says a delivery failed and asks you to 'reschedule via link'",
+        "the reschedule page asks to confirm your address AND card details",
+        "you are not expecting any delivery",
+        "courier name is generic or slightly misspelled"
+      ],
+      "example_shape": "'Your package could not be delivered. Reschedule at jnt-redeliver.xyz' — the page collects address and card details for a fake $1 redelivery charge.",
+      "severity": "HIGH",
+      "truth_note": "Real couriers leave a card or notify through their official app. Rescheduling never needs your card number.",
+      "advice": ["do_not_click", "block_sender"],
+      "keywords": ["failed delivery", "reschedule", "package", "courier", "confirm address"]
+    },
+    {
+      "id": "parcel-003",
+      "category": "parcel_delivery_phishing",
+      "channel": ["whatsapp", "call", "sms"],
+      "red_flags": [
+        "a 'driver' says they sent you a code by mistake and asks you to pass it back",
+        "the code is actually an OTP for your own account",
+        "urgency: 'my boss will scold me, please help quickly'",
+        "you did not order anything requiring verification"
+      ],
+      "example_shape": "A 'delivery driver' on WhatsApp says 'I accidentally sent my verification code to your number, can send it back?' — the code is the OTP to hijack your account.",
+      "severity": "HIGH",
+      "truth_note": "An OTP sent to your phone belongs to YOUR account only. Anyone asking you to read it back is stealing that account — no exceptions.",
+      "advice": ["block_sender", "tell_family"],
+      "keywords": ["OTP", "code", "sent by mistake", "pass back", "driver", "verification"]
+    }
+  ]
+}
