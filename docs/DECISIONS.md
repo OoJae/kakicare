@@ -21,6 +21,8 @@
 | 13 | Mock badge visibility | Shown whenever ANY provider is mock, **regardless of NODE_ENV** | "Never let a mock masquerade as real" is stronger than dev-only. |
 | 14 | Spike deps | Hunyuan via raw fetch (OpenAI-compatible); TTS/ASR/OCR via per-product `tencentcloud-sdk-nodejs-*` packages | Hand-rolled TC3 signing bugs are indistinguishable from credential bugs — exactly what a spike must not be. |
 | 15 | Node version risk | Node 26 in use; escape hatch = `.nvmrc` → Node 22 LTS if anything misbehaves | Nothing in the stack needs Node 26 features. |
+| 16 | TypeScript 5.9.3 + ESLint 9.39.5 (not TS7/ESLint10) | `eslint-config-next` peers on ESLint ^9; Next 15 build pipeline untested with brand-new TS 7 | Boring-reliable beats newest (principle 1). Revisit post-hackathon. |
+| 17 | Web app port **3210** (not 3000) | Port 3000 is occupied by another long-running local project on this machine | Pinned in dev/start scripts, health checks, Playwright. |
 
 ## Pending verification (TODO(verify) — needs Tencent console/keys)
 
