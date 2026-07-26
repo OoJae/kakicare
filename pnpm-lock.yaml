@@ -50,6 +50,9 @@ importers:
       '@kakicare/agents':
         specifier: workspace:*
         version: link:../../packages/agents
+      '@kakicare/db':
+        specifier: workspace:*
+        version: link:../../packages/db
       '@kakicare/shared':
         specifier: workspace:*
         version: link:../../packages/shared
