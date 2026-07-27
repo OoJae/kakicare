@@ -85,13 +85,14 @@ model Medication {
   id       String    @id @default(cuid())
   seniorId String
   senior   Senior    @relation(fields: [seniorId], references: [id], onDelete: Cascade)
-  name     String
+  name     String // normalized Title Case (normalizeDrugName) — the upsert key
   dose     String // "5mg"
   times    String[] // ["08:00","20:00"] 24h local
   critical Boolean   @default(false)
   doseLogs DoseLog[]
 
-  @@index([seniorId])
+  // re-photographing the same label must update, never duplicate
+  @@unique([seniorId, name])
 }
 
 model DoseLog {
