@@ -1,6 +1,6 @@
 import type { SpokenLang } from "@kakicare/shared";
 
-export type AudioFormat = "webm" | "wav" | "mp3";
+export type AudioFormat = "webm" | "mp4" | "wav" | "mp3";
 
 export interface AsrResult {
   transcript: string;

@@ -1,5 +1,6 @@
 export * from "./errors";
 export * from "./env";
+export * from "./tencent/tc3";
 export * from "./providers";
 export * from "./llm";
 export * from "./asr";
