@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { AgentActionSchema, SOURCE_CHANNELS } from "./agent";
-import { LANGS } from "./lang";
+import { LANGS, SPOKEN_LANGS } from "./lang";
+import { DOSE_STATUSES, MedParseSchema } from "./med";
 import { VerdictSchema } from "./verdict";
 
 /**
@@ -61,3 +62,74 @@ export const AlertsResponseSchema = z.object({
   unread: z.number().int().nonnegative(),
 });
 export type AlertsResponse = z.infer<typeof AlertsResponseSchema>;
+
+// ── Phase 2: voice ─────────────────────────────────────────────────
+
+export const AsrResponseSchema = z.object({
+  /** false = provider failed / nothing usable — client shows friendly retry. */
+  ok: z.boolean(),
+  transcript: z.string(),
+  confidence: z.number().min(0).max(1),
+  lang: z.enum(SPOKEN_LANGS),
+});
+export type AsrResponse = z.infer<typeof AsrResponseSchema>;
+
+export const TtsQuerySchema = z.object({
+  text: z.string().trim().min(1).max(300),
+  lang: z.enum(SPOKEN_LANGS),
+  voice: z.string().optional(),
+});
+
+// ── Phase 2: medication ────────────────────────────────────────────
+
+export const MedLabelResponseSchema = z.discriminatedUnion("ok", [
+  z.object({
+    ok: z.literal(true),
+    parsed: MedParseSchema,
+    lines: z.array(z.string()),
+  }),
+  z.object({
+    ok: z.literal(false),
+    reason: z.enum([
+      "empty_image",
+      "too_large",
+      "no_text",
+      "parse_failed",
+      "provider_error",
+    ]),
+  }),
+]);
+export type MedLabelResponse = z.infer<typeof MedLabelResponseSchema>;
+
+export const SaveMedicationRequestSchema = MedParseSchema;
+
+export const SaveMedicationResponseSchema = z.object({
+  ok: z.boolean(),
+  medicationId: z.string().nullable(),
+  /** 0 is legal — every upcoming dose already existed. */
+  dosesCreated: z.number().int().nonnegative(),
+});
+export type SaveMedicationResponse = z.infer<typeof SaveMedicationResponseSchema>;
+
+export const DoseTakenResponseSchema = z.object({
+  ok: z.boolean(),
+  status: z.enum(DOSE_STATUSES).nullable(),
+  confirmedAt: z.string().nullable(),
+});
+export type DoseTakenResponse = z.infer<typeof DoseTakenResponseSchema>;
+
+export const NextReminderResponseSchema = z.object({
+  db: z.boolean(),
+  reminder: z
+    .object({
+      doseId: z.string(),
+      medName: z.string(),
+      dose: z.string(),
+      scheduledAt: z.string(), // ISO
+      overdueMin: z.number().int().nonnegative(),
+      critical: z.boolean(),
+      status: z.enum(["pending", "escalated"]),
+    })
+    .nullable(),
+});
+export type NextReminderResponse = z.infer<typeof NextReminderResponseSchema>;

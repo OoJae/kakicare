@@ -1,8 +1,16 @@
 import { describe, expect, it } from "vitest";
-import { AlertSeverity, AlertType, Lang, Risk, SourceChannel } from "@prisma/client";
+import {
+  AlertSeverity,
+  AlertType,
+  DoseStatus,
+  Lang,
+  Risk,
+  SourceChannel,
+} from "@prisma/client";
 import {
   ALERT_SEVERITIES,
   ALERT_TYPES,
+  DOSE_STATUSES,
   LANGS,
   RISKS,
   SOURCE_CHANNELS,
@@ -26,5 +34,8 @@ describe("Prisma enum ↔ shared union parity", () => {
   });
   it("AlertSeverity", () => {
     expect(Object.values(AlertSeverity).sort()).toEqual([...ALERT_SEVERITIES].sort());
+  });
+  it("DoseStatus", () => {
+    expect(Object.values(DoseStatus).sort()).toEqual([...DOSE_STATUSES].sort());
   });
 });
