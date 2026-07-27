@@ -1,0 +1,41 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - main [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - heading "阿公，你好！" [level=1] [ref=f1e5]
+        - generic [ref=f1e6]:
+          - paragraph [ref=f1e7]: 下一次吃药 · Next medicine
+          - paragraph [ref=f1e8]: 💊 Simvastatin 20mg — 9:00 pm
+      - generic [ref=f1e10]:
+        - link "Hold to talk" [ref=f1e11] [cursor=pointer]:
+          - /url: /senior/check?voice=1
+          - text: 🎤
+        - paragraph [ref=f1e12]: 按住讲话 · Hold to talk
+      - navigation "Main" [ref=f1e13]:
+        - link "查看信息 Check Message" [ref=f1e14] [cursor=pointer]:
+          - /url: /senior/check
+          - generic [ref=f1e15]: 📩
+          - generic [ref=f1e16]: 查看信息
+          - generic [ref=f1e17]: Check Message
+        - link "我的药 My Medicine" [ref=f1e18] [cursor=pointer]:
+          - /url: /senior/medicine
+          - generic [ref=f1e19]: 💊
+          - generic [ref=f1e20]: 我的药
+          - generic [ref=f1e21]: My Medicine
+        - link "家人 Family" [ref=f1e22] [cursor=pointer]:
+          - /url: /senior/family
+          - generic [ref=f1e23]: 📞
+          - generic [ref=f1e24]: 家人
+          - generic [ref=f1e25]: Family
+    - generic [ref=f1e28]:
+      - paragraph [ref=f1e29]: 💊
+      - heading "吃药时间到了 Time for your medicine" [level=1] [ref=f1e30]:
+        - text: 吃药时间到了
+        - generic [ref=f1e31]: Time for your medicine
+      - paragraph [ref=f1e32]: Metformin 500mg
+      - paragraph [ref=f1e33]: 还没吃——Mei Ling知道了
+      - button "吃了 ✓" [ref=f1e34]
+      - button "等一下" [ref=f1e35]
+  - generic "These providers return canned data — flip env switches when Tencent keys exist" [ref=f1e26]: "MOCK: llm · asr · tts · ocr · rtc"
+  - button "Open Next.js Dev Tools" [ref=f1e41] [cursor=pointer]
+  - alert [ref=f1e27]

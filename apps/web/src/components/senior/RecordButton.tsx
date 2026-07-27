@@ -45,7 +45,9 @@ export function RecordButton({
   const streamRef = useRef<MediaStream | null>(null);
   const audioCtxRef = useRef<AudioContext | null>(null);
   const rafRef = useRef(0);
-  const startedAtRef = useRef(0);
+  /** Hold measured from POINTERDOWN — getUserMedia latency must not eat the hold. */
+  const pressStartRef = useRef(0);
+  const pressedRef = useRef(false);
   const capTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const tickTimerRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const barRefs = useRef<(HTMLSpanElement | null)[]>([]);
@@ -82,7 +84,7 @@ export function RecordButton({
         if (e.data.size > 0) chunks.push(e.data);
       };
       recorder.onstop = () => {
-        const heldMs = Date.now() - startedAtRef.current;
+        const heldMs = Date.now() - pressStartRef.current;
         const mime = recorder.mimeType || mimeType || "audio/webm";
         teardown();
         setState("idle");
@@ -118,15 +120,16 @@ export function RecordButton({
       };
       rafRef.current = requestAnimationFrame(loop);
 
-      startedAtRef.current = Date.now();
       setElapsedS(0);
       tickTimerRef.current = setInterval(
-        () => setElapsedS(Math.floor((Date.now() - startedAtRef.current) / 1000)),
+        () => setElapsedS(Math.floor((Date.now() - pressStartRef.current) / 1000)),
         500,
       );
       capTimerRef.current = setTimeout(() => stop(), MAX_MS);
       recorder.start();
       setState("recording");
+      // released while getUserMedia was still resolving → finish immediately
+      if (!pressedRef.current) stop();
     } catch (err) {
       console.warn("[record] getUserMedia failed", err);
       teardown();
@@ -155,15 +158,30 @@ export function RecordButton({
         aria-label={t("en", "senior.voice.holdToTalk")}
         onPointerDown={(e) => {
           e.currentTarget.setPointerCapture(e.pointerId);
+          pressedRef.current = true;
+          pressStartRef.current = Date.now();
           void start();
         }}
-        onPointerUp={stop}
-        onPointerCancel={stop}
+        onPointerUp={() => {
+          pressedRef.current = false;
+          stop();
+        }}
+        onPointerCancel={() => {
+          pressedRef.current = false;
+          stop();
+        }}
         onKeyDown={(e) => {
-          if ((e.key === " " || e.key === "Enter") && !e.repeat) void start();
+          if ((e.key === " " || e.key === "Enter") && !e.repeat) {
+            pressedRef.current = true;
+            pressStartRef.current = Date.now();
+            void start();
+          }
         }}
         onKeyUp={(e) => {
-          if (e.key === " " || e.key === "Enter") stop();
+          if (e.key === " " || e.key === "Enter") {
+            pressedRef.current = false;
+            stop();
+          }
         }}
         className={`flex ${diameter} min-h-touch min-w-touch items-center justify-center rounded-full text-white shadow-lg transition-transform [touch-action:none] ${
           state === "recording" ? "scale-110 bg-danger" : "bg-kaki active:scale-95"
