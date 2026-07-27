@@ -1,7 +1,8 @@
-import { prisma, type Alert, type CheckIn } from "@kakicare/db";
-import { t } from "@kakicare/shared";
+import { prisma, type CheckIn } from "@kakicare/db";
+import { t, type AlertDTO } from "@kakicare/shared";
 import { AlertFeed } from "@/components/care/AlertFeed";
 import { OverviewCard } from "@/components/care/OverviewCard";
+import { getAlertFeed } from "@/server/alerts";
 
 export const dynamic = "force-dynamic";
 
@@ -16,7 +17,8 @@ interface CareData {
   dosesTotal: number;
   lastCheckIn: CheckIn | null;
   scamCount: number;
-  alerts: Alert[];
+  alerts: AlertDTO[];
+  unread: number;
 }
 
 async function getCareData(): Promise<CareData | null> {
@@ -28,20 +30,22 @@ async function getCareData(): Promise<CareData | null> {
     dayEnd.setHours(23, 59, 59, 999);
     const weekAgo = new Date(now.getTime() - 7 * 86_400_000);
 
-    const [todayLogs, lastCheckIn, scamCount, alerts] = await Promise.all([
+    const [todayLogs, lastCheckIn, scamCount, feed] = await Promise.all([
       prisma.doseLog.findMany({
         where: { scheduledAt: { gte: dayStart, lte: dayEnd } },
       }),
       prisma.checkIn.findFirst({ orderBy: { createdAt: "desc" } }),
       prisma.scamCheck.count({ where: { createdAt: { gte: weekAgo } } }),
-      prisma.alert.findMany({ orderBy: { createdAt: "desc" }, take: 10 }),
+      getAlertFeed(),
     ]);
+    if (!feed.db) return null;
     return {
       dosesTaken: todayLogs.filter((d) => d.status === "taken").length,
       dosesTotal: todayLogs.length,
       lastCheckIn,
       scamCount,
-      alerts,
+      alerts: feed.alerts,
+      unread: feed.unread,
     };
   } catch {
     return null;
@@ -84,7 +88,7 @@ export default async function CareDashboard() {
           sub="blocked & handled"
         />
       </section>
-      <AlertFeed alerts={data.alerts} />
+      <AlertFeed initialAlerts={data.alerts} initialUnread={data.unread} />
     </div>
   );
 }

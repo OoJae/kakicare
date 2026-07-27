@@ -1,0 +1,19 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e20]:
+      - paragraph [ref=e21]: 这个是骗子的！(Chit-ê sī phiàn-tsú ê!)
+      - paragraph [ref=e22]: This one is a SCAM!
+    - paragraph [ref=e23]: 这个是骗子！ Government and police NEVER ask you to transfer money or share bank details by SMS or phone. It uses fear and urgency — 'arrest', 'act now' — to make you panic. That is a scammer's favourite trick.
+    - generic [ref=e24]:
+      - paragraph [ref=e25]: Government and police NEVER ask you to transfer money or share bank details by SMS or phone.
+      - paragraph [ref=e26]: It uses fear and urgency — 'arrest', 'act now' — to make you panic. That is a scammer's favourite trick.
+    - paragraph [ref=e27]:
+      - text: ✓ 已经帮你挡掉，也告诉Mei Ling了——不用担心啊
+      - generic [ref=e28]: ✓ Blocked & told Mei Ling already — don't worry ah
+    - generic [ref=e29]:
+      - button "再查一个" [ref=e30]
+      - link "回主页" [ref=e31] [cursor=pointer]:
+        - /url: /senior
+  - generic "These providers return canned data — flip env switches when Tencent keys exist" [ref=e9]: "MOCK: llm · asr · tts · ocr · rtc"
+  - button "Open Next.js Dev Tools" [ref=e15] [cursor=pointer]
+  - alert [ref=e19]

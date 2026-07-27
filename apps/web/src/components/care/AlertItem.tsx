@@ -1,19 +1,19 @@
-import type { Alert } from "@kakicare/db";
+import type { AlertDTO } from "@kakicare/shared";
 
-const SEVERITY_STYLES: Record<Alert["severity"], string> = {
+const SEVERITY_STYLES: Record<AlertDTO["severity"], string> = {
   urgent: "bg-red-100 text-red-800",
   warning: "bg-amber-100 text-amber-800",
   info: "bg-slate-100 text-slate-700",
 };
 
-const TYPE_ICONS: Record<Alert["type"], string> = {
+const TYPE_ICONS: Record<AlertDTO["type"], string> = {
   scam: "🛡️",
   missed_dose: "💊",
   mood: "💛",
   checkin: "👋",
 };
 
-export function AlertItem({ alert }: { alert: Alert }) {
+export function AlertItem({ alert }: { alert: AlertDTO }) {
   return (
     <li
       className={`rounded-lg border border-slate-200 bg-white p-3 ${alert.read ? "opacity-70" : "ring-2 ring-red-300"}`}
@@ -28,8 +28,8 @@ export function AlertItem({ alert }: { alert: Alert }) {
         </span>
       </div>
       <p className="mt-1 text-sm text-slate-600">{alert.body}</p>
-      <p className="mt-1 text-xs text-slate-400">
-        {alert.createdAt.toLocaleString("en-SG", {
+      <p className="mt-1 text-xs text-slate-400" suppressHydrationWarning>
+        {new Date(alert.createdAt).toLocaleString("en-SG", {
           weekday: "short",
           hour: "numeric",
           minute: "2-digit",

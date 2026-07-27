@@ -1,9 +1,44 @@
-import type { Alert } from "@kakicare/db";
-import { t } from "@kakicare/shared";
+"use client";
+
+import { AlertsResponseSchema, t, type AlertDTO } from "@kakicare/shared";
+import { useEffect, useState } from "react";
 import { AlertItem } from "./AlertItem";
 
-export function AlertFeed({ alerts }: { alerts: Alert[] }) {
-  const unread = alerts.filter((a) => !a.read).length;
+const POLL_MS = 2_000;
+
+/**
+ * Live alert feed — 2s polling (guide §2: simple > clever; worst-case
+ * appearance ≈ poll interval + query, comfortably under the 5s SLO).
+ * Payloads with db:false are ignored: keep last good data, never blank
+ * the feed mid-demo.
+ */
+export function AlertFeed({
+  initialAlerts,
+  initialUnread,
+}: {
+  initialAlerts: AlertDTO[];
+  initialUnread: number;
+}) {
+  const [alerts, setAlerts] = useState(initialAlerts);
+  const [unread, setUnread] = useState(initialUnread);
+
+  useEffect(() => {
+    const timer = setInterval(async () => {
+      try {
+        const res = await fetch("/api/alerts", {
+          signal: AbortSignal.timeout(POLL_MS - 200),
+        });
+        const parsed = AlertsResponseSchema.parse(await res.json());
+        if (!parsed.db) return; // keep last good
+        setAlerts(parsed.alerts);
+        setUnread(parsed.unread);
+      } catch {
+        // transient poll failure — keep last good
+      }
+    }, POLL_MS);
+    return () => clearInterval(timer);
+  }, []);
+
   return (
     <section>
       <h2 className="mb-2 flex items-center gap-2 text-base font-semibold">
