@@ -44,6 +44,29 @@
 | P1-14 | Quick-fill picker | DEMO_MODE=true only (user-confirmed 2026-07-27) | Stage: removes the riskiest live move. Real seniors: §7 minimal-choices preserved. |
 | P1-15 | Sender extraction | +65 phone → bare 8/9-prefix mobile (word-bounded; 6xxx landlines excluded) → URL host → skip | Ref codes like SPF-2026-08814 and clinic landlines must never be "blocked". |
 
+## 2026-07-27 — Phase 2 decisions (voice, medication, Proactive Engine)
+
+| # | Decision | Choice / rationale |
+|---|---|---|
+| V1 | Mic placement | Recording on /senior/check (guide §7 specs paste+mic there); home 🎤 links to ?voice=1. Free-form home utterances need the Phase 3 orchestrator. |
+| V2 | Transcript confirm tap | Read-back screen (judge legibility §6.1), exactly 2 buttons; the tap is the user gesture that unlocks verdict-audio autoplay (warmup()). |
+| V3 | DEMO_MODE ASR forcing | /api/asr route: mock provider + DEMO_MODE → transcribe empty buffer (pinned hero contract). Never forced on a real provider. On-stage panic switch. |
+| V4 | Transports | asr: raw-body POST 2MB; tts: GET usable as audio.src, mock 302 / real bytes, failure 502 never fake-success; med-label: raw bytes 5MB. |
+| V5 | TTS cache | CachingTtsClient LRU decorator (64 entries/10MB) around the real client only. |
+| V6 | One VoicePlayer | lib/voice.ts singleton: warmup/playSequence(phrase\|tts)/stop; preloads next item while current plays (Hokkien clip masks TTS latency); /api/phrase/[id] resolves clips server-side. |
+| V7 | 🔊 replay in banner block | Media control, not a decision choice; pulses when autoplay blocked. |
+| V8 | TC3 signer promoted | packages/adapters/src/tencent/tc3.ts (pure buildTc3Request testable); spike file is a re-export shim — prod and spikes can never drift. |
+| V9 | Capture UX | Hold-to-record, hold measured from POINTERDOWN (getUserMedia latency must not eat the hold — found by e2e), <500ms discard, 15s cap, AnalyserNode bars, tracks stopped on every path. |
+| V10 | e2e browser | Full chromium (`channel: "chromium"`), NOT headless-shell — probed: shell throws NotSupportedError on getUserMedia. Serial workers (shared mutable DB). |
+| M1 | Med dedupe | @@unique(seniorId,name) + upsert with Title-Case normalizeDrugName. Migration hand-authored + `migrate deploy` (prisma migrate dev is TTY-gated in this environment). |
+| M2 | Two-step Flow B | /api/med-label parses only; /api/medications saves after the senior confirms. Parse fail → retry-once → "one more photo ah?" (§7), never a form. |
+| M3 | Schedule creation | Today's remaining + all tomorrow, skipDuplicates; stale future pendings deleted on time change; past-today skipped (no insta-escalation of fresh meds). |
+| M4 | Taken semantics | updateMany guard pending\|escalated; idempotent double-tap; escalated→taken fires the "all okay now" info alert. |
+| M5 | Worker policy | Pure classifyOverdueDose: >240min silent-miss (reboot safety), critical >ESCALATE_AFTER_MIN (30; demo 1) → escalated + urgent alert only on won transition (race-safe), non-critical >120min missed silently. |
+| M6 | Reminder surfacing | Web-only 15s poll + full-screen overlay path-allowlisted (never over /senior/check). "Later ah" snooze is client-only — silences the tablet, NOT the family escalation. reminders/next has a 4h freshness window (historical escalated rows are history, not reminders — caught live). |
+| M7 | Demo trigger | POST /api/demo/dose-now (404 unless DEMO_MODE) — overlay + escalation on cue; also powers the flow-b e2e. |
+| M8 | Care dashboard | Zero changes — escalation/resolution alerts ride the existing 2s poll. |
+
 ## Phase 4 hardening backlog (noticed during Phase 0)
 
 - `next/font/google` fetches fonts at dev-server boot (observed retry noise offline). Self-host Inter + Noto Sans SC before Demo Day — stage Wi-Fi can't be trusted.

@@ -40,3 +40,4 @@
 [ 1044145ms] [ERROR] WebSocket connection to 'ws://localhost:3210/_next/webpack-hmr' failed:  @ webpack-internal:///(app-pages-browser)/../../node_modules/.pnpm/next@15.5.22_@playwright+test@1.62.0_react-dom@19.1.0_react@19.1.0__react@19.1.0/node_modules/next/dist/client/dev/hot-reloader/app/use-websocket.js:41
 [ 1047039ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3210/api/reminders/next:0
 [ 1092032ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3210/api/reminders/next:0
+[ 1317026ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3210/api/reminders/next:0
