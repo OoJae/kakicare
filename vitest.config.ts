@@ -8,6 +8,8 @@ export default defineConfig({
     include: [
       "packages/**/*.{test,eval}.ts",
       "apps/worker/**/*.test.ts",
+      // route handlers deliberately avoid "@/" imports so no alias config needed
+      "apps/web/src/**/*.test.ts",
     ],
   },
 });
