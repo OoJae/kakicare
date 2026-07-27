@@ -15,6 +15,7 @@
     "test:e2e": "pnpm --filter @kakicare/web test:e2e",
     "seed": "pnpm --filter @kakicare/db seed",
     "demo:reset": "tsx scripts/demo-reset.ts",
+    "soak": "tsx scripts/soak-flow-a.ts",
     "db:up": "docker compose up -d db",
     "db:migrate": "pnpm --filter @kakicare/db migrate:dev",
     "db:studio": "pnpm --filter @kakicare/db studio"

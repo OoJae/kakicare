@@ -24,6 +24,26 @@
 | 16 | TypeScript 5.9.3 + ESLint 9.39.5 (not TS7/ESLint10) | `eslint-config-next` peers on ESLint ^9; Next 15 build pipeline untested with brand-new TS 7 | Boring-reliable beats newest (principle 1). Revisit post-hackathon. |
 | 17 | Web app port **3210** (not 3000) | Port 3000 is occupied by another long-running local project on this machine | Pinned in dev/start scripts, health checks, Playwright. |
 
+## 2026-07-27 — Phase 1 decisions (ScamShield vertical slice)
+
+| # | Decision | Choice | Rationale |
+|---|---|---|---|
+| P1-1 | KB layout | One file per category + whitelist.json + url-heuristics.json, discriminated by `kind`; 32 patterns | Loader/exporter dispatch with zero filename coupling; §5.1 "one file per category". |
+| P1-2 | KB advice vocabulary | Locked to `RECOMMENDED_ACTIONS` (`hang_up_ignore` → `block_sender`) | One vocabulary end-to-end; no mapping layer between KB advice and verdict actions. |
+| P1-3 | Retrieval | Deterministic BM25 (k1=1.2, b=0.75), keywords ×2 weight, whitelist entries as first-class docs, top-k 5, tie-break by id. English-only tokenizer (dotted tokens whole); CJK not indexed — Hunyuan reads zh natively | No embeddings/network/randomness; SAFE verdicts can legally cite wl-* ids. |
+| P1-4 | matchedPatternIds filter | Keep ids that exist in kb.byId; warn (not drop) on ids outside the retrieved set | Mock emits fixed ids that may not be in top-5; tighten to retrieved-only during Hunyuan tuning. |
+| P1-5 | Retrieval does NOT feed the mock | Mock dispatches on task tag only | Eval on mock validates plumbing+contract; eval on Hunyuan validates classification quality. Retrieval quality unit-tested directly (hero → gov-imp-001 top-1). |
+| P1-6 | Eval gating | Core 12 per-case (12/12 both providers); adversarial 8 `describe.skipIf` Hunyuan-only ≥85%; flip = `LLM_PROVIDER=hunyuan pnpm test scamshield.eval`, zero code change | pnpm test stays offline-green; the skipped block keeps the gap visible. |
+| P1-7 | UI submit path | Client fetch → POST /api/scam-check (no server action) | One code path for UI, soak, e2e, and Phase 2 voice. |
+| P1-8 | Action executor in apps/web/src/server | packages/agents stays persistence-free; each write individually try/caught; ScamCheck written last with executed statuses | Honest record — never fake success (principle 3). |
+| P1-9 | Never-500 | Always 200 with `persisted` flag + nullable checkId; degraded MEDIUM verdict if orchestrator throws; UI claims "told Mei Ling" only when the alert write succeeded | Senior never sees an error page mid-demo; no false claims. |
+| P1-10 | Double-tap safety | Form unmounts on submit + blocklist upsert + 3s route dedupe map (soak sleeps 4s — coordinated) | Chaos-pass (Phase 4) tests double-taps explicitly. |
+| P1-11 | Live feed | 2s polling, keep-last-good on db:false, full unread count | Simple > clever (guide §2); worst case ≈2.5s « 5s SLO. SSE adds stage-Wi-Fi failure modes for zero demo benefit. |
+| P1-12 | Alert privacy | No message content in Alert.body — category + sender pattern only | Guide §12 data minimization. |
+| P1-13 | Reasons language | English in Phase 1; zh headline/action chips are fixed i18n templates (§6.2) | Honest: mock rules + Hunyuan-internal reasoning are English; zh reasons via response composer = Phase 2/3. |
+| P1-14 | Quick-fill picker | DEMO_MODE=true only (user-confirmed 2026-07-27) | Stage: removes the riskiest live move. Real seniors: §7 minimal-choices preserved. |
+| P1-15 | Sender extraction | +65 phone → bare 8/9-prefix mobile (word-bounded; 6xxx landlines excluded) → URL host → skip | Ref codes like SPF-2026-08814 and clinic landlines must never be "blocked". |
+
 ## Phase 4 hardening backlog (noticed during Phase 0)
 
 - `next/font/google` fetches fonts at dev-server boot (observed retry noise offline). Self-host Inter + Noto Sans SC before Demo Day — stage Wi-Fi can't be trusted.
