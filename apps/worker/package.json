@@ -13,7 +13,8 @@
     "@kakicare/agents": "workspace:*",
     "@kakicare/db": "workspace:*",
     "@kakicare/shared": "workspace:*",
-    "node-cron": "^4"
+    "node-cron": "^4",
+    "zod": "^4.4.3"
   },
   "devDependencies": {
     "@types/node": "^20"
