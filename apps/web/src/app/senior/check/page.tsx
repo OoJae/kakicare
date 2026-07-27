@@ -32,13 +32,18 @@ function loadSamples(): SampleMessage[] | null {
   }
 }
 
-export default async function CheckMessagePage() {
-  const persona = await getDemoPersona();
+export default async function CheckMessagePage({
+  searchParams,
+}: {
+  searchParams: Promise<{ voice?: string }>;
+}) {
+  const [persona, params] = await Promise.all([getDemoPersona(), searchParams]);
   return (
     <CheckMessageFlow
       lang={persona?.senior.preferredLang ?? "zh"}
       dialectVoiceEnabled={persona?.senior.dialectVoiceEnabled ?? true}
       samples={loadSamples()}
+      voiceEmphasis={params.voice === "1"}
     />
   );
 }
