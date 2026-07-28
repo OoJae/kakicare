@@ -25,8 +25,8 @@ export default defineConfig({
         // full chromium (new headless), NOT headless-shell — the shell build
         // has no getUserMedia at all (probed: NotSupportedError)
         channel: "chromium",
-        // fake mic (tone generator) + context-level grant for voice e2e
-        permissions: ["microphone"],
+        // fake mic + camera (tone/pattern generators) + context-level grants
+        permissions: ["microphone", "camera"],
         launchOptions: {
           args: [
             "--use-fake-ui-for-media-prompts",

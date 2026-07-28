@@ -78,4 +78,11 @@ describe("call state machine (pure, injected clock)", () => {
   it("end is idempotent from idle", () => {
     expect(endCall(null, "caregiver", T0, false).raw).toBeNull();
   });
+
+  it("redial during the ended-grace window succeeds (grace renders, never blocks)", () => {
+    const ended = endCall(ringing(), "senior", T0 + 2000, true).raw;
+    const redial = startCall(ended, "senior", T0 + 3000, "call-2");
+    expect(redial.ok).toBe(true);
+    if (redial.ok) expect(redial.raw.callId).toBe("call-2");
+  });
 });

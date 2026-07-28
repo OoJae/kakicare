@@ -62,7 +62,11 @@ export function startCall(
   callId: string,
 ): StartResult {
   const derived = deriveCall(current, now);
-  if (derived.phase !== "idle") return { ok: false, reason: "busy", raw: derived.raw };
+  // "ended" within the grace window never blocks a redial — the grace exists
+  // so pollers can RENDER "call ended", not to make the line busy.
+  if (derived.phase !== "idle" && derived.phase !== "ended") {
+    return { ok: false, reason: "busy", raw: derived.raw };
+  }
   return {
     ok: true,
     raw: {

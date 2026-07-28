@@ -116,7 +116,10 @@ export function CallOverlaySenior({
       ? "senior.call.noAnswer"
       : "senior.call.ended";
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-warm p-6">
+    <div
+      data-testid="call-overlay"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-warm p-6"
+    >
       <p className="text-center text-senior-lg font-bold">
         {t(lang, endedKey).replace("{name}", caregiverName)}
       </p>
