@@ -18,7 +18,8 @@
     "soak": "tsx scripts/soak-flow-a.ts",
     "db:up": "docker compose up -d db",
     "db:migrate": "pnpm --filter @kakicare/db migrate:dev",
-    "db:studio": "pnpm --filter @kakicare/db studio"
+    "db:studio": "pnpm --filter @kakicare/db studio",
+    "soak:prod": "bash scripts/soak-prod.sh"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.6",

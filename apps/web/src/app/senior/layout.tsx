@@ -1,4 +1,5 @@
 import { CallOverlaySenior } from "@/components/call/CallOverlaySenior";
+import { AssetWarm } from "@/components/senior/AssetWarm";
 import { CheckinOverlay } from "@/components/senior/CheckinOverlay";
 import { ReminderOverlay } from "@/components/senior/ReminderOverlay";
 import { getDemoPersona } from "@/server/demo-persona";
@@ -20,6 +21,7 @@ export default async function SeniorLayout({
   return (
     <div className="h-dvh overflow-hidden bg-warm text-ink text-senior-body">
       {children}
+      <AssetWarm />
       <ReminderOverlay lang={lang} caregiverName={caregiverName} />
       <CheckinOverlay lang={lang} />
       <CallOverlaySenior lang={lang} caregiverName={caregiverName} />

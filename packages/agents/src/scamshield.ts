@@ -149,6 +149,17 @@ function buildFewShots(kb: ScamKb): ChatMessage[] {
 
 let fewShotsCache: ChatMessage[] | undefined;
 
+/**
+ * Boot prewarm (Phase 4 latency): pay the KB load + index build + few-shot
+ * assembly at server start instead of on the first on-stage scam check.
+ * TODO(flip): when LLM_PROVIDER=hunyuan, also fire one throwaway
+ * classifyMessage("warmup ping") here to open the model connection.
+ */
+export function warmScamShield(): void {
+  const kb = loadScamKb();
+  fewShotsCache ??= buildFewShots(kb);
+}
+
 /** Humble fallback when the LLM output fails validation twice (principle 6). */
 const FALLBACK: Verdict = {
   risk: "MEDIUM",

@@ -1,4 +1,4 @@
-export { classifyMessage } from "./scamshield";
+export { classifyMessage, warmScamShield } from "./scamshield";
 export { parseMedLabel } from "./healthkaki";
 export { classifyIntent } from "./intent";
 export { tagCheckinMood } from "./checkin";

@@ -74,9 +74,11 @@ for (let run = 1; run <= RUNS; run++) {
 }
 
 console.table(rows);
-const latencies = rows.map((r) => r.postMs).sort((a, b) => a - b);
+const firstHit = rows[0]!.postMs;
+const steady = rows.slice(1).map((r) => r.postMs).sort((a, b) => a - b);
+const p95 = steady[Math.min(Math.floor(steady.length * 0.95), steady.length - 1)];
 console.log(
-  `latency ms: min=${latencies[0]} median=${latencies[Math.floor(latencies.length / 2)]} max=${latencies.at(-1)}`,
+  `latency ms: first-hit=${firstHit} (prewarm evidence) | steady: min=${steady[0]} median=${steady[Math.floor(steady.length / 2)]} p95=${p95} max=${steady.at(-1)}`,
 );
 if (failed > 0) {
   console.error(`SOAK FAIL: ${failed}/${RUNS} runs failed`);
