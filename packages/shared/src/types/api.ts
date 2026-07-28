@@ -1,5 +1,6 @@
 import { z } from "zod";
-import { AgentActionSchema, SOURCE_CHANNELS } from "./agent";
+import { AgentActionSchema, INTENTS, SOURCE_CHANNELS } from "./agent";
+import { MOOD_TAGS } from "./checkin";
 import { LANGS, SPOKEN_LANGS } from "./lang";
 import { DOSE_STATUSES, MedParseSchema } from "./med";
 import { VerdictSchema } from "./verdict";
@@ -9,7 +10,13 @@ import { VerdictSchema } from "./verdict";
  * golden-path e2e, and the soak script (one contract, Zod at both ends).
  */
 
-export const ALERT_TYPES = ["scam", "missed_dose", "mood", "checkin"] as const;
+export const ALERT_TYPES = [
+  "scam",
+  "missed_dose",
+  "mood",
+  "checkin",
+  "missed_call",
+] as const;
 export type AlertType = (typeof ALERT_TYPES)[number];
 
 export const ALERT_SEVERITIES = ["info", "warning", "urgent"] as const;
@@ -117,6 +124,50 @@ export const DoseTakenResponseSchema = z.object({
   confirmedAt: z.string().nullable(),
 });
 export type DoseTakenResponse = z.infer<typeof DoseTakenResponseSchema>;
+
+// ── Phase 3: orchestrator + check-ins ──────────────────────────────
+
+export const OrchestrateRequestSchema = z.object({
+  transcript: z.string().trim().min(1).max(2000),
+  lang: z.enum(SPOKEN_LANGS),
+});
+
+export const OrchestrateResponseSchema = z.object({
+  ok: z.boolean(),
+  intent: z.enum(INTENTS),
+  replyText: z.string(),
+  replyLang: z.enum(LANGS),
+  phraseId: z.string().optional(),
+  /** Present iff intent === scam_check. */
+  verdict: VerdictSchema.optional(),
+  checkId: z.string().nullable(),
+  persisted: z.boolean(),
+  caregiverName: z.string(),
+  actions: z.array(ExecutedActionSchema),
+});
+export type OrchestrateResponse = z.infer<typeof OrchestrateResponseSchema>;
+
+export const CheckinRequestSchema = z.object({
+  transcript: z.string().trim().min(1).max(2000),
+  lang: z.enum(SPOKEN_LANGS),
+});
+
+export const CheckinResponseSchema = z.object({
+  ok: z.boolean(),
+  persisted: z.boolean(),
+  moodTag: z.enum(MOOD_TAGS),
+  replyText: z.string(),
+  replyLang: z.enum(LANGS),
+  phraseId: z.string().optional(),
+  moodAlertSent: z.boolean(),
+});
+export type CheckinResponse = z.infer<typeof CheckinResponseSchema>;
+
+export const CheckinPendingResponseSchema = z.object({
+  db: z.boolean(),
+  pending: z.boolean(),
+});
+export type CheckinPendingResponse = z.infer<typeof CheckinPendingResponseSchema>;
 
 export const NextReminderResponseSchema = z.object({
   db: z.boolean(),

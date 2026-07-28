@@ -11,6 +11,7 @@ const TYPE_ICONS: Record<AlertDTO["type"], string> = {
   missed_dose: "💊",
   mood: "💛",
   checkin: "👋",
+  missed_call: "📞",
 };
 
 export function AlertItem({ alert }: { alert: AlertDTO }) {

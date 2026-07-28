@@ -34,6 +34,7 @@ enum AlertType {
   missed_dose
   mood
   checkin
+  missed_call
 }
 
 enum AlertSeverity {

@@ -4,6 +4,7 @@ import {
   AlertType,
   DoseStatus,
   Lang,
+  MoodTag,
   Risk,
   SourceChannel,
 } from "@prisma/client";
@@ -12,6 +13,7 @@ import {
   ALERT_TYPES,
   DOSE_STATUSES,
   LANGS,
+  MOOD_TAGS,
   RISKS,
   SOURCE_CHANNELS,
 } from "@kakicare/shared";
@@ -37,5 +39,8 @@ describe("Prisma enum ↔ shared union parity", () => {
   });
   it("DoseStatus", () => {
     expect(Object.values(DoseStatus).sort()).toEqual([...DOSE_STATUSES].sort());
+  });
+  it("MoodTag", () => {
+    expect(Object.values(MoodTag).sort()).toEqual([...MOOD_TAGS].sort());
   });
 });
