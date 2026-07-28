@@ -11,22 +11,27 @@ import type { DoseStatus, MoodTag } from "@prisma/client";
  * for the live on-stage run.
  */
 
+// day -2 is deliberately `low` (DECISIONS O8): history ends […, low, low,
+// cheerful] — never 3 consecutive lows SEEDED, but one live tired reply on
+// demo day makes [low, low, low] → the gentle note lands on cue.
 const CHECKIN_MOODS: readonly MoodTag[] = [
   "cheerful", // day -6
   "cheerful",
   "ok",
   "cheerful",
-  "ok",
-  "low",
-  "cheerful", // day 0 — never 3 consecutive lows (that triggers the Phase 3 note)
+  "low", // day -2
+  "low", // day -1
+  "cheerful", // day 0
 ];
 
+// NOTE: transcripts are hand-authored history, deliberately NOT regenerated
+// through the mock mood rules — do not "fix" one to match the other.
 const CHECKIN_TRANSCRIPTS: readonly string[] = [
   "早上好 Kaki! Today going to kopitiam with old friend.",
   "Good morning ah. Slept well, ate my kaya toast already.",
-  "Okay lah, a bit tired today. Knee a bit pain.",
+  "Okay lah, normal day. Watching Channel 8 later.",
   "今天很好! Mei Ling called me yesterday night.",
-  "Normal lor. Watching Channel 8 later.",
+  "Haiz, so hot today. Never go out, nobody call.",
   "Haiz, today a bit boring. Nobody come visit.",
   "Wah today weather very good! Going for morning walk.",
 ];

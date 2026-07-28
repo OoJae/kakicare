@@ -1,8 +1,9 @@
 import { prisma } from "@kakicare/db";
 import { t } from "@kakicare/shared";
-import { MicButton } from "@/components/senior/MicButton";
+import { HomeMicFlow } from "@/components/senior/HomeMicFlow";
 import { NextDoseCard } from "@/components/senior/NextDoseCard";
 import { TileLink } from "@/components/senior/TileLink";
+import { getDemoPersona } from "@/server/demo-persona";
 
 export const dynamic = "force-dynamic";
 
@@ -29,7 +30,7 @@ async function getNextDose() {
 }
 
 export default async function SeniorHome() {
-  const nextDose = await getNextDose();
+  const [nextDose, persona] = await Promise.all([getNextDose(), getDemoPersona()]);
   return (
     <main className="grid h-full grid-rows-[auto_1fr_auto] gap-4 p-5">
       <div className="space-y-3">
@@ -39,7 +40,10 @@ export default async function SeniorHome() {
         <NextDoseCard {...nextDose} />
       </div>
       <div className="flex items-center justify-center">
-        <MicButton />
+        <HomeMicFlow
+          lang={persona?.senior.preferredLang ?? "zh"}
+          dialectVoiceEnabled={persona?.senior.dialectVoiceEnabled ?? true}
+        />
       </div>
       <nav className="grid grid-cols-3 gap-3" aria-label="Main">
         <TileLink

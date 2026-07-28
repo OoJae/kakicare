@@ -15,12 +15,14 @@ import type { SpokenLang } from "@kakicare/shared";
 
 export type PlayableItem =
   | { kind: "phrase"; phraseId: string }
-  | { kind: "tts"; text: string; lang: SpokenLang };
+  | { kind: "tts"; text: string; lang: SpokenLang }
+  | { kind: "src"; src: string }; // direct asset (e.g. /audio/ring.wav)
 
 export type PlayerState = "idle" | "playing" | "blocked";
 
 function itemSrc(item: PlayableItem): string {
   if (item.kind === "phrase") return `/api/phrase/${encodeURIComponent(item.phraseId)}`;
+  if (item.kind === "src") return item.src;
   return `/api/tts?text=${encodeURIComponent(item.text)}&lang=${item.lang}`;
 }
 
