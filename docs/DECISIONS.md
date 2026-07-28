@@ -87,10 +87,28 @@
 | C6 | Ring via VoicePlayer `{kind:"src"}` ×8 | Single-audio-element invariant kept; senior-side autoplay may block (visual takeover primary, disclosed). |
 | H1 | Hokkien = AI-generated (user choice) | Timeboxed open-TTS attempt; manifest `ai_generated` disclosure; Tencent Minnan-voice catalog check stays on the keys checklist; placeholder silence is the graceful fallback. |
 
-## Phase 4 hardening backlog (noticed during Phase 0)
+## 2026-07-29 — Phase 4 decisions (hardening, deploy, submission)
 
-- `next/font/google` fetches fonts at dev-server boot (observed retry noise offline). Self-host Inter + Noto Sans SC before Demo Day — stage Wi-Fi can't be trusted.
-- `pnpm db:migrate -- --name x` arg pass-through hung once (interactive name prompt); run `prisma migrate dev --name x` from `packages/db` directly when naming migrations.
+| # | Decision | Choice / rationale |
+|---|---|---|
+| P4-1 | In-flight scam-check dedupe | The 3s map now stores the PROMISE set before any await — overlapping same-text requests share one execution; a ghost double-tap can never double-buzz Mei Ling. Regression-tested by chaos C5. |
+| P4-2 | RecordButton dual-threshold guard | Discard only if hold <500ms (accidental tap) OR recorded audio <250ms (permission prompt ate the hold). A genuine hold with slow recorder setup is KEPT — found when the suite's loaded-machine holds tripped a single-threshold gate. |
+| P4-3 | A11y policy | Primary/actionable senior text ≥24px; en-mirror captions ≥18px (documented exception); `ink/50` banned (→ ink/60 ≈4.9:1); dev/disclosure chrome `data-a11y-exempt`; decision screens = explicit expected-button lists (🔊 replay is a voicing affordance). ENFORCED by e2e/a11y.spec.ts (fonts, touch boxes, no-scroll, computed contrast). |
+| P4-4 | Chaos-as-code | 9 deterministic scenarios (abort/offline/slow/keep-last-good/double-tap/mic-denied/oversize/TAKEN-fail/call-vanish) in e2e/chaos.spec.ts; the non-automatable ones (airplane mode, server kill, db stop) live in DEMO.md's manual drill. |
+| P4-5 | Call-vanish grace (P2-6) | Client-side prev-phase ref renders a local "call ended" screen ~4s when the server state jumps active→idle (restart) — the call never just vanishes on the senior. |
+| P4-6 | Prewarm at boot | instrumentation.ts warms KB+few-shots+phrase-bank+db pool (non-fatal each). Evidence: first-hit 650ms→35ms. TODO(flip): Hunyuan warm call + TTS cache pre-seed. |
+| P4-7 | Stage runs the PRODUCTION build | `pnpm build && DEMO_MODE=true pnpm --filter @kakicare/web start` — no dev-compile jank on the first on-stage tap; steady median 20ms (vs 78ms dev). |
+| P4-8 | Fonts backlog CLOSED | next/font/google is baked into the build output — zero runtime font requests (network needed at BUILD time only; deploy ships locally-built images). |
+| P4-9 | Docker strategy | ONE multi-stage Dockerfile, targets web+worker, FULL node_modules (Next standalone rejected: pnpm+prisma tracing risk; worker needs the workspace anyway — layers shared). node:26-slim (Debian, safe Prisma engines), pnpm pinned. |
+| P4-10 | Compose profiles in ONE file | `prod` + `ops` profiles — `pnpm db:up` and bare `up` unchanged (db only). `migrate` one-shot (prisma migrate deploy — sidesteps the migrate-dev TTY gate, closing that backlog item) is the only migrator; app/worker gate on its completion. db/app ports bound to 127.0.0.1. |
+| P4-11 | Caddy dual TLS | Domain block (auto Let's Encrypt) + `https://:8443 tls internal` — LAN HTTPS = real mic/camera two-device rehearsal before any cloud. |
+| P4-12 | demo:reset guard | Refuses NODE_ENV=production without DEMO_MODE=true; prints target DB host. The compose ops one-shot sets both explicitly. |
+| P4-13 | Railway interim preview (user-approved) | Public HTTPS URL for rehearsal + submission fallback; single-instance (in-memory signaling); clearly labeled interim — Lighthouse+EdgeOne stays the official target. |
+
+## Historical backlog (Phase 0) — resolved
+
+- ~~next/font/google dev-fetch noise~~ → closed as build-time-only (P4-8).
+- ~~prisma migrate dev TTY hang~~ → prod migrations run via the compose `migrate` one-shot with `migrate deploy` (P4-10); local naming still uses `--create-only` + `migrate deploy` when needed.
 
 ## Pending verification (TODO(verify) — needs Tencent console/keys)
 

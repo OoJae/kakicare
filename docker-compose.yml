@@ -1,11 +1,13 @@
-# Local dev: Postgres only. Phase 4 adds app + worker + Caddy for the
-# Lighthouse deploy in this same file.
+# Dev default: `docker compose up -d db` (or `pnpm db:up`) starts ONLY
+# Postgres — the prod stack is opt-in via profiles:
+#   docker compose --profile prod build && docker compose --profile prod up -d
+#   docker compose --profile ops run --rm demo-reset
 services:
   db:
     image: postgres:17-alpine
     container_name: kakicare-db
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5432:5432"
     environment:
       POSTGRES_USER: kakicare
       POSTGRES_PASSWORD: kakicare
@@ -18,5 +20,81 @@ services:
       timeout: 3s
       retries: 15
 
+  # The ONLY thing that migrates (prisma migrate deploy is non-interactive —
+  # sidesteps the migrate-dev TTY gate). app/worker wait for its completion.
+  migrate:
+    build: { context: ., target: worker }
+    image: kakicare-worker
+    profiles: ["prod"]
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      DATABASE_URL: "postgresql://kakicare:kakicare@db:5432/kakicare"
+    command: ["pnpm", "--filter", "@kakicare/db", "exec", "prisma", "migrate", "deploy"]
+
+  app:
+    build: { context: ., target: web }
+    image: kakicare-web
+    profiles: ["prod"]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+    env_file: .env
+    environment: # environment beats env_file — DB host must be the service name
+      DATABASE_URL: "postgresql://kakicare:kakicare@db:5432/kakicare"
+    ports:
+      - "127.0.0.1:3210:3210" # local soak/e2e; NOT public on the VM (Caddy fronts)
+    healthcheck:
+      # node:slim has no curl
+      test: ["CMD", "node", "-e", "fetch('http://localhost:3210/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 30s
+    # NOTE: never scale app beyond 1 replica — call signaling is in-memory (DECISIONS C1)
+
+  worker:
+    build: { context: ., target: worker }
+    image: kakicare-worker
+    profiles: ["prod"]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+    env_file: .env
+    environment:
+      DATABASE_URL: "postgresql://kakicare:kakicare@db:5432/kakicare"
+
+  caddy:
+    image: caddy:2
+    profiles: ["prod"]
+    depends_on:
+      app: { condition: service_healthy }
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+      - "8443:8443" # internal-CA HTTPS — LAN two-device rehearsal (mic/camera)
+    environment:
+      CADDY_DOMAIN: "${CADDY_DOMAIN:-localhost}"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+  # One-shot demo seeding — never auto-starts:
+  #   docker compose --profile ops run --rm demo-reset
+  demo-reset:
+    build: { context: ., target: worker }
+    image: kakicare-worker
+    profiles: ["ops"]
+    depends_on:
+      db: { condition: service_healthy }
+    env_file: .env
+    environment:
+      DATABASE_URL: "postgresql://kakicare:kakicare@db:5432/kakicare"
+      NODE_ENV: production # arms the safety guard in scripts/demo-reset.ts
+      DEMO_MODE: "true"
+    command: ["node_modules/.bin/tsx", "scripts/demo-reset.ts"]
+
 volumes:
   kakicare_pgdata:
+  caddy_data:
+  caddy_config:

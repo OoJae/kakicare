@@ -1,0 +1,14 @@
+# Domain mode (demo day): set CADDY_DOMAIN=your.domain → automatic Let's
+# Encrypt on :443. No domain → serves "localhost" with Caddy's internal CA.
+{$CADDY_DOMAIN:localhost} {
+	encode gzip
+	reverse_proxy app:3210
+}
+
+# IP/LAN access — ALWAYS available: HTTPS with the internal CA on :8443.
+# Browsers warn once; after "Proceed" it IS a secure context → getUserMedia
+# (mic + camera) works. This is the two-device rehearsal path.
+https://:8443 {
+	tls internal
+	reverse_proxy app:3210
+}
