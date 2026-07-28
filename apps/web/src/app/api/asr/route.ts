@@ -1,4 +1,4 @@
-import { getAsrClient, type AudioFormat } from "@kakicare/adapters";
+import { getAsrClient, MOCK_TRANSCRIPTS, type AudioFormat } from "@kakicare/adapters";
 import { SPOKEN_LANGS, type AsrResponse } from "@kakicare/shared";
 import { NextResponse } from "next/server";
 import { z } from "zod";
@@ -39,13 +39,30 @@ export async function POST(req: Request) {
   }
 
   const client = getAsrClient();
-  // DECISIONS V3: on-stage determinism. Mock provider + DEMO_MODE → transcribe
-  // an empty buffer, which fires the pinned <16-byte → hero-transcript contract.
+  // DECISIONS V3 + O5: on-stage determinism. Mock provider + DEMO_MODE →
+  // force a canned transcript: hero scam SMS by default; ?hint=checkin forces
+  // the check-in reply instead (index 4) so Flow C stays demoable.
   // NEVER forced on a real provider.
   const demoForce =
     process.env.DEMO_MODE === "true" && client.provider === "mock";
-  if (demoForce) console.log("[asr] DEMO_MODE: forcing hero transcript (mock)");
-  const audio = demoForce ? Buffer.alloc(0) : Buffer.from(bytes);
+  const hint = searchParams.get("hint");
+  let audio = Buffer.from(bytes);
+  if (demoForce) {
+    if (hint === "checkin") {
+      console.log("[asr] DEMO_MODE: forcing check-in transcript (mock)");
+      // craft a buffer that hash-selects index 4 deterministically? No — the
+      // route owns the forcing: return the canned transcript directly.
+      const res: AsrResponse = {
+        ok: true,
+        transcript: MOCK_TRANSCRIPTS[4]!,
+        confidence: 0.95,
+        lang,
+      };
+      return NextResponse.json(res);
+    }
+    console.log("[asr] DEMO_MODE: forcing hero transcript (mock)");
+    audio = Buffer.alloc(0);
+  }
 
   try {
     const result = await client.transcribe(audio, lang, {
