@@ -29,6 +29,7 @@ export function ReminderOverlay({ lang, caregiverName }: { lang: Lang; caregiver
   const [reminder, setReminder] = useState<Reminder | null>(null);
   const [goodJob, setGoodJob] = useState(false);
   const [busy, setBusy] = useState(false);
+  const [failed, setFailed] = useState(false); // P0-2: TAKEN failure must be visible (§7)
   const snoozesRef = useRef(new Map<string, number>());
   const announcedRef = useRef<string | null>(null);
   const pathname = usePathname();
@@ -92,6 +93,7 @@ export function ReminderOverlay({ lang, caregiverName }: { lang: Lang; caregiver
   async function take() {
     if (!reminder) return;
     setBusy(true);
+    setFailed(false);
     try {
       const res = await fetch(`/api/doses/${reminder.doseId}/taken`, {
         method: "POST",
@@ -103,9 +105,11 @@ export function ReminderOverlay({ lang, caregiverName }: { lang: Lang; caregiver
         setReminder(null);
         setTimeout(() => setGoodJob(false), 2_000);
         router.refresh();
+      } else {
+        setFailed(true); // overlay stays; same tap retries
       }
     } catch {
-      /* overlay stays; next tap retries */
+      setFailed(true);
     } finally {
       setBusy(false);
     }
@@ -137,6 +141,11 @@ export function ReminderOverlay({ lang, caregiverName }: { lang: Lang; caregiver
       {reminder.status === "escalated" ? (
         <p className="text-center text-senior-body text-danger">
           {t(lang, "senior.med.escalated").replace("{name}", caregiverName)}
+        </p>
+      ) : null}
+      {failed ? (
+        <p aria-live="polite" className="text-center text-senior-body text-danger">
+          {t(lang, "senior.error.retry")}
         </p>
       ) : null}
       <button

@@ -82,7 +82,7 @@ export function HomeMicFlow({
       {micDenied ? (
         <Link
           href="/senior/check"
-          className="rounded-xl bg-caution p-3 text-center text-lg text-caution-ink"
+          className="min-h-touch flex items-center rounded-xl bg-caution p-3 text-center text-senior-body text-caution-ink"
         >
           {t(lang, "senior.voice.micDenied")}
         </Link>
@@ -116,7 +116,7 @@ export function HomeMicFlow({
 
           {state.phase === "result" ? (
             <div className="flex flex-col gap-4" data-testid="orchestrate-result">
-              <p className="text-base text-ink/50">
+              <p className="text-lg text-ink/60">
                 {t(lang, "senior.voice.heard")}{" "}
                 <span className="text-ink/70">{state.transcript}</span>
               </p>

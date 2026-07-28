@@ -112,6 +112,7 @@ export function CheckMessageFlow({
         <textarea
           value={draft}
           onChange={(e) => setDraft(e.target.value)}
+          maxLength={2000} // P0-1: schema cap — a longer paste must never 400-loop
           aria-label={t("en", "senior.check.heading")}
           placeholder={t(lang, "senior.check.placeholder")}
           className="min-h-32 flex-1 rounded-2xl border-2 border-ink/15 bg-white p-4 text-senior-body"
@@ -121,7 +122,7 @@ export function CheckMessageFlow({
           disabled={draft.trim().length === 0}
           onClick={() => {
             getVoicePlayer().warmup();
-            void submit(draft.trim());
+            void submit(draft.trim().slice(0, 2000));
           }}
           className="min-h-touch w-full rounded-2xl bg-kaki text-senior-body font-bold text-white disabled:opacity-40"
         >
@@ -151,7 +152,7 @@ export function CheckMessageFlow({
         <p className="text-senior-body text-ink/70">{t("en", loadingKey)}</p>
         {state.phase === "submitting" ? (
           <blockquote className="max-h-48 w-full overflow-y-auto rounded-2xl bg-white p-4 text-senior-body text-ink/80">
-            <p className="mb-1 text-base font-semibold text-ink/50">
+            <p className="mb-1 text-lg font-semibold text-ink/60">
               {t(lang, "senior.check.yourMessage")}
             </p>
             {state.text}

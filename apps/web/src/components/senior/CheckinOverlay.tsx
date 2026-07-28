@@ -29,6 +29,7 @@ export function CheckinOverlay({ lang }: { lang: Lang }) {
   const [pending, setPending] = useState(false);
   const [phase, setPhase] = useState<Phase>("greet");
   const [micDenied, setMicDenied] = useState(false);
+  const [replyFailed, setReplyFailed] = useState(false); // P2-7: never silently re-greet
   const snoozedUntilRef = useRef(0);
   const announcedRef = useRef(false);
   const pathname = usePathname();
@@ -75,6 +76,7 @@ export function CheckinOverlay({ lang }: { lang: Lang }) {
 
   async function handleReply(blob: Blob, mimeType: string) {
     setPhase("transcribing");
+    setReplyFailed(false);
     try {
       const asrRes = await fetch(`/api/asr?lang=zh&hint=checkin`, {
         method: "POST",
@@ -85,7 +87,7 @@ export function CheckinOverlay({ lang }: { lang: Lang }) {
       const asr = AsrResponseSchema.parse(await asrRes.json());
       if (!asr.ok || asr.transcript.trim().length === 0) {
         setPhase("greet");
-        setMicDenied(false);
+        setReplyFailed(true);
         return;
       }
       const checkinRes = await fetch("/api/checkin", {
@@ -104,6 +106,7 @@ export function CheckinOverlay({ lang }: { lang: Lang }) {
       setTimeout(() => setPhase("greet"), 2_500);
     } catch {
       setPhase("greet");
+      setReplyFailed(true);
     }
   }
 
@@ -151,8 +154,13 @@ export function CheckinOverlay({ lang }: { lang: Lang }) {
             />
           </div>
           {micDenied ? (
-            <p className="rounded-xl bg-caution p-3 text-lg text-caution-ink">
+            <p className="rounded-xl bg-caution p-3 text-senior-body text-caution-ink">
               {t(lang, "senior.voice.micDenied")}
+            </p>
+          ) : null}
+          {replyFailed ? (
+            <p aria-live="polite" className="text-senior-body text-danger">
+              {t(lang, "senior.voice.didntCatch")}
             </p>
           ) : null}
           <button

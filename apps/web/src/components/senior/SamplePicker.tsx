@@ -20,7 +20,7 @@ export function SamplePicker({
 }) {
   const [open, setOpen] = useState(false);
   return (
-    <div className="text-base">
+    <div className="text-base" data-a11y-exempt>
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}

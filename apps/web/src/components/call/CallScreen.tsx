@@ -40,7 +40,9 @@ export function CallScreen({
         <p className={senior ? "text-senior-lg font-bold" : "text-xl font-semibold"}>
           {remoteName}
         </p>
-        <p className="mt-1 max-w-xs text-center text-sm text-slate-400">
+        <p
+          className={`mt-1 max-w-xs text-center text-slate-400 ${senior ? "text-lg" : "text-sm"}`}
+        >
           {t(lang, "call.connectingNote")}
         </p>
         <CallTimer answeredAt={state.answeredAt} senior={senior} />
@@ -49,6 +51,7 @@ export function CallScreen({
       {state.rtc?.provider === "mock" ? (
         <p
           data-testid="simulated-badge"
+          data-a11y-exempt
           className="rounded-md bg-amber-400 px-2 py-1 text-center font-mono text-xs font-semibold text-amber-950"
         >
           {t(lang, "call.simulatedBadge")}

@@ -96,28 +96,30 @@ function DoseRow({
           {item.timeLabel} — {item.medName} {item.doseStr}
         </p>
         {item.critical ? (
-          <p className="text-base text-kaki">{t(lang, "senior.med.critical")}</p>
+          <p className="text-lg text-kaki">{t(lang, "senior.med.critical")}</p>
         ) : null}
         {status === "taken" && (item.confirmedAtLabel || localTaken) ? (
-          <p className="text-base text-safe">
+          <p className="text-lg text-safe">
             {t(lang, "senior.med.takenAt").replace("{time}", item.confirmedAtLabel ?? item.timeLabel)}
           </p>
         ) : null}
         {status === "escalated" ? (
-          <p className="text-base text-danger">
+          <p className="text-senior-body text-danger">
             {t(lang, "senior.med.escalated").replace("{name}", caregiverName)}
           </p>
         ) : null}
         {status === "missed" ? (
-          <p className="text-base text-ink/50">{t(lang, "senior.med.missed")}</p>
+          <p className="text-lg text-ink/60">{t(lang, "senior.med.missed")}</p>
         ) : null}
         {status === "pending" && !item.due ? (
-          <p className="text-base text-ink/50">
+          <p className="text-lg text-ink/60">
             {t(lang, "senior.med.upcoming").replace("{time}", item.timeLabel)}
           </p>
         ) : null}
         {failed ? (
-          <p className="text-base text-danger">{t(lang, "senior.error.retry")}</p>
+          <p aria-live="polite" className="text-senior-body text-danger">
+            {t(lang, "senior.error.retry")}
+          </p>
         ) : null}
       </div>
       {showButton ? (

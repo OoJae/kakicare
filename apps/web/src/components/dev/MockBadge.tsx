@@ -10,6 +10,7 @@ export function MockBadge() {
   if (mocks.length === 0) return null;
   return (
     <div
+      data-a11y-exempt
       className="fixed bottom-2 left-2 z-50 rounded-md bg-amber-400 px-2 py-1 font-mono text-xs font-semibold text-amber-950 shadow"
       title="These providers return canned data — flip env switches when Tencent keys exist"
     >

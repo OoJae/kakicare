@@ -1,7 +1,7 @@
 "use client";
 
 import { t, type CallStateDTO, type Lang } from "@kakicare/shared";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { getCallClient } from "@/lib/call-client";
 import { getVoicePlayer } from "@/lib/voice";
 import { CallScreen } from "./CallScreen";
@@ -21,8 +21,25 @@ export function CallOverlaySenior({
 }) {
   const client = getCallClient("senior");
   const [state, setState] = useState<CallStateDTO>(client.getState());
+  // P2-6: a server restart mid-call jumps active→idle with no server-side
+  // "ended" grace (the record evaporated) — render a local ended screen
+  // briefly so the call never just vanishes on the senior.
+  const [localEnded, setLocalEnded] = useState(false);
+  const prevPhaseRef = useRef<CallStateDTO["phase"]>(state.phase);
 
   useEffect(() => client.subscribe(setState), [client]);
+
+  useEffect(() => {
+    const prev = prevPhaseRef.current;
+    prevPhaseRef.current = state.phase;
+    if ((prev === "active" || prev === "ringing") && state.phase === "idle") {
+      setLocalEnded(true);
+      const timer = setTimeout(() => setLocalEnded(false), 4_000);
+      return () => clearTimeout(timer);
+    }
+    if (state.phase !== "idle") setLocalEnded(false);
+    return undefined;
+  }, [state.phase]);
 
   // ring on incoming (autoplay may block — visual takeover is primary)
   useEffect(() => {
@@ -35,7 +52,21 @@ export function CallOverlaySenior({
     return undefined;
   }, [state.phase, state.youAre]);
 
-  if (state.phase === "idle") return null;
+  if (state.phase === "idle") {
+    if (localEnded) {
+      return (
+        <div
+          data-testid="call-overlay"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-warm p-6"
+        >
+          <p className="text-center text-senior-lg font-bold">
+            {t(lang, "senior.call.ended")}
+          </p>
+        </div>
+      );
+    }
+    return null;
+  }
 
   if (state.phase === "ringing") {
     const incoming = state.youAre === "callee";

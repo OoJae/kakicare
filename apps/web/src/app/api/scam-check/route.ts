@@ -3,6 +3,7 @@ import {
   ScamCheckRequestSchema,
   type AgentResult,
   type ScamCheckResponse,
+  type SourceChannel,
 } from "@kakicare/shared";
 import { NextResponse } from "next/server";
 import { getDemoPersona } from "@/server/demo-persona";
@@ -34,11 +35,14 @@ const DEGRADED: AgentResult = {
   actions: [],
 };
 
-// 3s idempotency window for programmatic double-fire (double-taps are
-// primarily prevented by the UI unmounting the form). The soak script sleeps
-// 4s between runs — keep DEDUPE_TTL_MS strictly below that (scripts/soak-flow-a.ts).
+// 3s idempotency window (P0-3): the map stores the IN-FLIGHT PROMISE, set
+// before any await — overlapping same-text requests share one execution, so
+// a ghost double-tap can never create two caregiver alerts. Double-taps are
+// primarily prevented by the UI unmounting the form; this is the backstop.
+// The soak script sleeps 4s between runs — keep DEDUPE_TTL_MS strictly
+// below that (scripts/soak-flow-a.ts).
 const DEDUPE_TTL_MS = 3_000;
-const recent = new Map<string, { at: number; res: ScamCheckResponse }>();
+const recent = new Map<string, { at: number; promise: Promise<ScamCheckResponse> }>();
 
 export async function POST(req: Request) {
   const body = await req.json().catch(() => null);
@@ -52,9 +56,18 @@ export async function POST(req: Request) {
   for (const [key, entry] of recent) {
     if (now - entry.at > DEDUPE_TTL_MS) recent.delete(key);
   }
-  const cached = recent.get(text);
-  if (cached) return NextResponse.json(cached.res);
+  const inFlight = recent.get(text);
+  if (inFlight) return NextResponse.json(await inFlight.promise);
 
+  const promise = handleScamCheck(text, channel);
+  recent.set(text, { at: now, promise });
+  return NextResponse.json(await promise);
+}
+
+async function handleScamCheck(
+  text: string,
+  channel: SourceChannel,
+): Promise<ScamCheckResponse> {
   const persona = await getDemoPersona();
 
   let result: AgentResult;
@@ -83,7 +96,7 @@ export async function POST(req: Request) {
     }));
   }
 
-  const res: ScamCheckResponse = {
+  return {
     ok: true,
     verdict: result.verdict ?? DEGRADED.verdict!,
     replyText: result.replyText,
@@ -94,6 +107,4 @@ export async function POST(req: Request) {
     caregiverName: persona?.caregiver.name ?? "your family",
     actions: executed,
   };
-  recent.set(text, { at: now, res });
-  return NextResponse.json(res);
 }

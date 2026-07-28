@@ -47,6 +47,8 @@ export function RecordButton({
   const rafRef = useRef(0);
   /** Hold measured from POINTERDOWN — getUserMedia latency must not eat the hold. */
   const pressStartRef = useRef(0);
+  /** P1-4: actual RECORDING start — a hold spent on the permission prompt must not count. */
+  const recordingStartRef = useRef(0);
   const pressedRef = useRef(false);
   const capTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const tickTimerRef = useRef<ReturnType<typeof setInterval> | null>(null);
@@ -84,12 +86,14 @@ export function RecordButton({
         if (e.data.size > 0) chunks.push(e.data);
       };
       recorder.onstop = () => {
-        const heldMs = Date.now() - pressStartRef.current;
+        // P1-4: gate on time actually RECORDED, not time held (the permission
+        // prompt can eat an arbitrary slice of the hold).
+        const recordedMs = Date.now() - recordingStartRef.current;
         const mime = recorder.mimeType || mimeType || "audio/webm";
         teardown();
         setState("idle");
         setElapsedS(0);
-        if (heldMs < MIN_MS) {
+        if (recordedMs < MIN_MS) {
           setHint(true);
           setTimeout(() => setHint(false), 2500);
           return;
@@ -126,6 +130,7 @@ export function RecordButton({
         500,
       );
       capTimerRef.current = setTimeout(() => stop(), MAX_MS);
+      recordingStartRef.current = Date.now();
       recorder.start();
       setState("recording");
       // released while getUserMedia was still resolving → finish immediately
