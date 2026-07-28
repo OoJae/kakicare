@@ -1,4 +1,4 @@
-import type { AgentEvent, AgentResult } from "@kakicare/shared";
+import type { AgentEvent, AgentResult, OrchestratorContext } from "@kakicare/shared";
 
 /**
  * The orchestration entry point, dual-track (guide §8):
@@ -11,5 +11,6 @@ import type { AgentEvent, AgentResult } from "@kakicare/shared";
  */
 export interface AgentPlatform {
   readonly platform: "code" | "adp";
-  runOrchestrator(input: AgentEvent): Promise<AgentResult>;
+  /** ctx = server-derived trusted context (DECISIONS O1); ADP maps it to session variables. */
+  runOrchestrator(input: AgentEvent, ctx?: OrchestratorContext): Promise<AgentResult>;
 }

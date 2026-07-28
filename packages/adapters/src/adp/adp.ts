@@ -1,4 +1,4 @@
-import type { AgentEvent, AgentResult } from "@kakicare/shared";
+import type { AgentEvent, AgentResult, OrchestratorContext } from "@kakicare/shared";
 import { ProviderNotConfiguredError } from "../errors";
 import type { AgentPlatform } from "./types";
 
@@ -10,7 +10,10 @@ import type { AgentPlatform } from "./types";
 export class AdpAgentPlatform implements AgentPlatform {
   readonly platform = "adp" as const;
 
-  async runOrchestrator(_input: AgentEvent): Promise<AgentResult> {
+  async runOrchestrator(
+    _input: AgentEvent,
+    _ctx?: OrchestratorContext,
+  ): Promise<AgentResult> {
     throw new ProviderNotConfiguredError(
       "adp",
       "TODO(verify): ADP agent-app API once hackathon ADP access is confirmed (Phase 3)",

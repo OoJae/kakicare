@@ -1,4 +1,6 @@
+import { routeIntent } from "./intent-rules";
 import { classify } from "./mock-rules";
+import { tagMood } from "./mood-rules";
 import {
   MESSAGE_TAG_RE,
   type ChatMessage,
@@ -54,14 +56,11 @@ export class MockLlmClient implements LlmClient {
         return result(JSON.stringify(parsed, null, 2), parsed);
       }
       case "checkin.mood": {
-        const parsed = {
-          moodTag: "cheerful",
-          note: "Sounded happy about breakfast.",
-        };
+        const parsed = tagMood(extractPayload(messages));
         return result(JSON.stringify(parsed, null, 2), parsed);
       }
       case "intent.route": {
-        const parsed = { intent: "scam_check", confidence: 0.9 };
+        const parsed = routeIntent(extractPayload(messages));
         return result(JSON.stringify(parsed, null, 2), parsed);
       }
       case "compose.reply":

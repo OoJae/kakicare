@@ -5,6 +5,8 @@ import type { LlmClient } from "./types";
 
 export * from "./types";
 export { classify } from "./mock-rules";
+export { routeIntent } from "./intent-rules";
+export { tagMood } from "./mood-rules";
 
 let instance: LlmClient | undefined;
 
