@@ -32,7 +32,7 @@ test("Flow C: checkin-now → overlay → voice reply → thanks → care digest
   const box = (await mic.boundingBox())!;
   await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
   await page.mouse.down();
-  await page.waitForTimeout(900);
+  await page.waitForTimeout(2000);
   await page.mouse.up();
 
   await expect(page.getByText("谢谢你！听到你的声音真好 ✓")).toBeVisible({

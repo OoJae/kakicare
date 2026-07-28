@@ -23,7 +23,7 @@ test("hold-to-talk → hero transcript confirm → HIGH verdict spoken affordanc
   const box = (await mic.boundingBox())!;
   await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
   await page.mouse.down();
-  await page.waitForTimeout(900);
+  await page.waitForTimeout(2000);
   await page.mouse.up();
 
   // transcript read-back (§6.1 judge legibility)

@@ -27,7 +27,7 @@ test("home mic hold → orchestrator → HIGH verdict sheet with blocked-and-tol
   const box = (await mic.boundingBox())!;
   await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
   await page.mouse.down();
-  await page.waitForTimeout(900);
+  await page.waitForTimeout(2000);
   await page.mouse.up();
 
   const sheet = page.getByTestId("orchestrate-result");

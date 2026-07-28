@@ -11,7 +11,8 @@ import { useEffect, useRef, useState } from "react";
  */
 
 const MAX_MS = 15_000;
-const MIN_MS = 500; // accidental-tap guard (DECISIONS V9)
+const MIN_HOLD_MS = 500; // accidental-tap guard on the user's HOLD (DECISIONS V9)
+const MIN_AUDIO_MS = 250; // near-empty-audio guard (permission prompt ate the hold, P1-4)
 const COUNTDOWN_FROM_S = 10;
 
 type CaptureState = "idle" | "recording" | "finalizing" | "blocked";
@@ -86,14 +87,17 @@ export function RecordButton({
         if (e.data.size > 0) chunks.push(e.data);
       };
       recorder.onstop = () => {
-        // P1-4: gate on time actually RECORDED, not time held (the permission
-        // prompt can eat an arbitrary slice of the hold).
+        // Two guards (V9 + P1-4): the HOLD must be intentional (≥500ms from
+        // pointerdown) AND the actual RECORDING must not be near-empty (the
+        // permission prompt can eat the hold; slow setup must NOT discard a
+        // genuine hold whose audio is merely short).
+        const heldMs = Date.now() - pressStartRef.current;
         const recordedMs = Date.now() - recordingStartRef.current;
         const mime = recorder.mimeType || mimeType || "audio/webm";
         teardown();
         setState("idle");
         setElapsedS(0);
-        if (recordedMs < MIN_MS) {
+        if (heldMs < MIN_HOLD_MS || recordedMs < MIN_AUDIO_MS) {
           setHint(true);
           setTimeout(() => setHint(false), 2500);
           return;
