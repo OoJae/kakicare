@@ -67,6 +67,26 @@
 | M7 | Demo trigger | POST /api/demo/dose-now (404 unless DEMO_MODE) — overlay + escalation on cue; also powers the flow-b e2e. |
 | M8 | Care dashboard | Zero changes — escalation/resolution alerts ride the existing 2s poll. |
 
+## 2026-07-28 — Phase 3 decisions (orchestrator, check-ins, digest, simulated call)
+
+| # | Decision | Choice / rationale |
+|---|---|---|
+| O1 | Context injection | `runOrchestrator(input, ctx?)` second optional param — server-derived trusted data stays out of the client-validated AgentEvent union; agents package stays persistence-free; ADP maps ctx to session variables later. |
+| O2 | /api/orchestrate is text-in | Client does /api/asr first — size caps + DEMO forcing stay in one place. |
+| O3 | Home mic = free-form recorder + result sheet | The orchestrator demo moment; transcript always shown (no-confirm tradeoff documented — only the scam path has side effects and it's the same pipeline as the confirmed flow). |
+| O4 | Mock intent/mood = ordered keyword rules | Scam-first ordering (hero transcript contains "call…transfer…savings" — must never route family_call); order proven by test. |
+| O5 | ASR `hint=checkin` (amends V3) | Mock+DEMO+hint → forces the check-in transcript instead of the hero SMS; Flow C stays demoable in DEMO_MODE. |
+| O6 | Flow C web-poll only; 3-low evaluated at save time | Pending = derived state + in-memory demo force (create-nothing-until-reply, self-clears); latestMoodPerDay collapse prevents same-day streak manufacturing; mood note once/day. |
+| O7 | Replies + digest template-guarded | No compose.reply LLM call; zh headline/action templates guarantee correctness (§6.2); LLM polish deferred with Hunyuan. |
+| O8 | Seed day −2 → low | History ends [low, low, cheerful] — one live tired reply makes 3 and the gentle note lands on cue. Transcripts are hand-authored history, deliberately not regenerated through mock rules. |
+| C1 | Call signaling in-memory (globalThis) | Prisma-client HMR pattern; lazy timeouts (45s missed / 6s ended-grace / 12s heartbeat GC) in a pure unit-tested machine. CONSTRAINT: single server instance (true for dev + single-VM deploy); escape hatch = CallSession table behind the same route contract. Ended-grace renders "call ended" but NEVER blocks redial (found by e2e). |
+| C2 | UserSig minted on answer | The token plumbing runs end-to-end on mock TODAY; TRTC keys later change only TrtcTokenProvider internals + a TrtcCallVideo slot. |
+| C3 | Senior call overlay: NO path allowlist, z-50 | Human-initiated + urgent ≠ machine-scheduled; nothing can fire it accidentally; real phones ring over everything. Answer + small decline (≤2 choices). Dedicated 3s poll (15s reminder cadence far too slow for pickup). |
+| C4 | Simulated call honesty | Self-view camera is video-only (`audio:false` — no transport = capturing mic would be theater + feedback risk); amber SIMULATED badge always visible on mock and ASSERTED by e2e. |
+| C5 | /senior/family built | Symmetric state machine; senior→caregiver missed calls write a gentle info alert (caregiver-side missed = they watched it happen; no alert). |
+| C6 | Ring via VoicePlayer `{kind:"src"}` ×8 | Single-audio-element invariant kept; senior-side autoplay may block (visual takeover primary, disclosed). |
+| H1 | Hokkien = AI-generated (user choice) | Timeboxed open-TTS attempt; manifest `ai_generated` disclosure; Tencent Minnan-voice catalog check stays on the keys checklist; placeholder silence is the graceful fallback. |
+
 ## Phase 4 hardening backlog (noticed during Phase 0)
 
 - `next/font/google` fetches fonts at dev-server boot (observed retry noise offline). Self-host Inter + Noto Sans SC before Demo Day — stage Wi-Fi can't be trusted.
