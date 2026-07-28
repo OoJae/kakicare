@@ -7,8 +7,10 @@ export const PhraseEntrySchema = z.object({
   romanization: z.string(),
   translation: z.string(),
   durationMs: z.number().int().nonnegative(),
-  /** true until the real native-speaker recording replaces the placeholder. */
+  /** true until a real recording (human or AI) replaces the silent placeholder. */
   placeholder: z.boolean(),
+  /** Honesty flag (DECISIONS H1): clip is AI-generated dialect audio (MMS-TTS-nan), disclosed in demo/deck. */
+  ai_generated: z.boolean().optional(),
 });
 export type PhraseEntry = z.infer<typeof PhraseEntrySchema>;
 
