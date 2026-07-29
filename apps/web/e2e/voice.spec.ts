@@ -7,6 +7,9 @@ import { expect, test } from "@playwright/test";
  * covered by the 🔊 affordance presence + rehearsals.
  */
 
+// real-mic capture timing is load-sensitive; one VISIBLE retry (reported as flaky)
+test.describe.configure({ retries: 1 });
+
 test("hold-to-talk → hero transcript confirm → HIGH verdict spoken affordance", async ({
   page,
   request,

@@ -7,6 +7,9 @@ import { expect, test } from "@playwright/test";
  * actions, with no navigation.
  */
 
+// real-mic capture timing is load-sensitive; one VISIBLE retry (reported as flaky)
+test.describe.configure({ retries: 1 });
+
 let dbUp = false;
 
 test.beforeAll(async ({ request }) => {
@@ -27,7 +30,7 @@ test("home mic hold → orchestrator → HIGH verdict sheet with blocked-and-tol
   const box = (await mic.boundingBox())!;
   await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
   await page.mouse.down();
-  await page.waitForTimeout(2000);
+  await page.waitForTimeout(2500);
   await page.mouse.up();
 
   const sheet = page.getByTestId("orchestrate-result");

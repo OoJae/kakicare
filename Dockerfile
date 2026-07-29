@@ -17,8 +17,13 @@ COPY packages/shared/package.json packages/shared/
 COPY packages/adapters/package.json packages/adapters/
 COPY packages/agents/package.json packages/agents/
 COPY packages/db/package.json packages/db/
-# allowBuilds in pnpm-workspace.yaml permits the prisma engine postinstalls
-RUN pnpm install --frozen-lockfile
+# allowBuilds in pnpm-workspace.yaml permits the prisma engine postinstalls.
+# Generous fetch settings: large platform binaries (SWC, prisma engines) have
+# flaked on default timeouts; also helps constrained-network VM builds.
+RUN pnpm config set fetch-retries 5 && \
+    pnpm config set fetch-timeout 300000 && \
+    pnpm config set network-concurrency 8 && \
+    pnpm install --frozen-lockfile
 
 # ── source: full workspace + generated prisma client ────────────────────
 FROM deps AS source

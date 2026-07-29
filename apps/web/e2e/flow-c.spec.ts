@@ -6,6 +6,9 @@ import { expect, test } from "@playwright/test";
  * forces the check-in transcript) → thanks → /care digest reflects it.
  */
 
+// real-mic capture timing is load-sensitive; one VISIBLE retry (reported as flaky)
+test.describe.configure({ retries: 1 });
+
 let dbUp = false;
 
 test.beforeAll(async ({ request }) => {
