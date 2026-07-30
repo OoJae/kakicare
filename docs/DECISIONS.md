@@ -119,7 +119,7 @@
 
 | Date | Task given to WorkBuddy | Outcome / notes |
 |---|---|---|
-| 2026-07-30 | W1: research 2025–26 SG scam variants (SPF/ScamShield/ST) and author 10 adversarial eval cases as pinned-schema JSON (prompt: `scratch/workbuddy/W1-prompt.md`; model: Balanced 0.59×) | 10/10 cases Zod-valid on FIRST parse. Maintainer curation: **0 label corrections**, 2 cosmetic text edits (deduplicated a reused fabricated phone number). Shipped as `data/seed/adversarial-workbuddy.json`, now gating CI (shape test always; ≥85% aggregate Hunyuan-gated). Credits: see usage screenshots in `scratch/workbuddy/`. Deliberately did NOT use the cheap Hy3 model — Hunyuan authoring cases that Hunyuan is later evaluated on would soften the adversarial claim. |
+| 2026-07-30 | W1: research 2025–26 SG scam variants (SPF/ScamShield/ST) and author 10 adversarial eval cases as pinned-schema JSON (prompt: `scratch/workbuddy/W1-prompt.md`; model: Balanced 0.59×) | 10/10 cases Zod-valid on FIRST parse. Maintainer curation: **0 label corrections**, 2 cosmetic text edits (deduplicated a reused fabricated phone number). Shipped as `data/seed/adversarial-workbuddy.json`, now gating CI (shape test always; ≥85% aggregate Hunyuan-gated). Credits: **18.57** (0 → 18.57/250, Balanced 0.59×; usage screenshots in `scratch/workbuddy/`). Deliberately did NOT use the cheap Hy3 model — Hunyuan authoring cases that Hunyuan is later evaluated on would soften the adversarial claim. |
 
 ## Historical backlog (Phase 0) — resolved
 
