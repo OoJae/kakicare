@@ -43,4 +43,6 @@ FROM source AS web
 RUN pnpm --filter @kakicare/web build
 ENV NODE_ENV=production
 EXPOSE 3210
-CMD ["pnpm", "--filter", "@kakicare/web", "start"]
+# Role-switch CMD (Railway runs web AND worker from this one image via
+# KAKI_ROLE; default = web). Compose still uses the explicit targets.
+CMD ["sh", "deploy/start.sh"]
