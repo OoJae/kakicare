@@ -105,6 +105,22 @@
 | P4-12 | demo:reset guard | Refuses NODE_ENV=production without DEMO_MODE=true; prints target DB host. The compose ops one-shot sets both explicitly. |
 | P4-13 | Railway interim preview (user-approved) | Public HTTPS URL for rehearsal + submission fallback; single-instance (in-memory signaling); clearly labeled interim — Lighthouse+EdgeOne stays the official target. |
 
+## 2026-07-30 — Submission Sprint decisions (post-intel reframe)
+
+| # | Decision | Choice / rationale |
+|---|---|---|
+| S1 | Official brief reconciled | Track tool = WorkBuddy (desktop agent, 2,000 credits via signup email); judging 30/40/30+5 (AI Agent 40-pt focus: "autonomous planning and tool invocation"); deliverables web link + demo video + PPT; Google Form submission; Demo Day 18–23 Aug (finalists Aug 10). Full ledger: docs/HACKATHON_INTEL.md. |
+| S2 | "Pending Tencent keys" retired as a blocker | The hackathon provides WorkBuddy tool credits, not cloud API keys. Adapter layer reframed as deliberate roadmap engineering (disclosed in README/deck); Hunyuan/ASR/TTS/OCR/TRTC/ADP flips remain post-hackathon work. |
+| S3 | Working team name "KakiCare" (solo) | User confirms with organizers; file naming `KakiCare-<Deliverable>-KakiCare`. |
+| S4 | Video + deck produced by Claude (v1) | Screen-recorded real flows + subtitles + generated VO; deck as real .pptx from PITCH.md outline. User reviews; may overlay phone-filmed shots. |
+| S5 | WorkBuddy plan | (a) genuine build-task usage logged here per session; (b) TIMEBOXED evaluation of a companion WorkBuddy Skill (the "Skill ZIP" deliverable option implies packageable skills — a caregiver-assistant skill hitting our public API would demo "tool invocation" in Tencent's own platform) — decided only after hands-on; (c) deck slide 5 uses the rubric's own words. |
+
+### WorkBuddy usage log (S5a — append per session)
+
+| Date | Task given to WorkBuddy | Outcome / notes |
+|---|---|---|
+| — | *(pending credits + install)* | — |
+
 ## Historical backlog (Phase 0) — resolved
 
 - ~~next/font/google dev-fetch noise~~ → closed as build-time-only (P4-8).

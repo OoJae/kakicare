@@ -65,7 +65,8 @@ flowchart TD
 
 | Tencent product | Where it's used | Code | Status |
 |---|---|---|---|
-| **Hunyuan LLM** | ScamShield classification, intent routing, med-label parsing, mood tagging | `packages/adapters/src/llm/hunyuan.ts` · spike: `scripts/spike/hunyuan-chat.ts` | **Adapter ready** — deterministic mock until keys (`LLM_PROVIDER=hunyuan`) |
+| **WorkBuddy** *(official AI Agent track tool)* | Development workflow: agent-assisted build tasks, documented per session | usage log: `docs/DECISIONS.md` | **In use once hackathon credits land** (2,000/person via signup email) |
+| **Hunyuan LLM** | ScamShield classification, intent routing, med-label parsing, mood tagging | `packages/adapters/src/llm/hunyuan.ts` · spike: `scripts/spike/hunyuan-chat.ts` | **Adapter ready** — deterministic mock today; flips with one env var (`LLM_PROVIDER=hunyuan`). Roadmap engineering — the hackathon provides WorkBuddy credits, not cloud API keys |
 | **ADP** (Agent Development Platform) | Scam-KB RAG + orchestrator agent app (dual-track, code-first) | `packages/adapters/src/adp/adp.ts` · KB export: `scripts/kb-export-adp.ts` (38 docs ready) | **Adapter + export ready** — pending account (`AGENT_PLATFORM=adp`) |
 | **ASR** (SentenceRecognition) | Push-to-talk voice input (Flows A/C) | `packages/adapters/src/asr/tencent.ts` · spike: `scripts/spike/asr.ts` | **Adapter ready** — mocked (canned transcripts) |
 | **TTS** (TextToVoice) | Spoken verdicts + reminders (zh/en) with LRU phrase caching | `packages/adapters/src/tts/tencent.ts`, `caching.ts` · spike: `scripts/spike/tts.ts` | **Adapter ready** — mock plays placeholder silence |
@@ -87,6 +88,9 @@ its measured accessibility law.
 **amber MOCK badge in the UI shows exactly which, live**. Each has a real
 implementation behind one env switch; the 12-message eval harness re-runs
 unchanged against the real model (`LLM_PROVIDER=hunyuan pnpm test scamshield.eval`).
+These adapters are engineering roadmap, built deliberately: the hackathon's
+track tooling is WorkBuddy (a development agent), so the cloud-API layer runs
+on deterministic mocks — disclosed here and in the deck, never hidden.
 
 **AI-generated:** the Hokkien voice clips were synthesized (Meta MMS-TTS Min Nan
 from our Tai-lo romanization; `ai_generated: true` in

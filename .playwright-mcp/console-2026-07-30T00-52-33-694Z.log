@@ -1,0 +1,1203 @@
+[     279ms] [LOG] [FAST CONNECT] wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream, encoding: json, version: 9 @ https://discord.com/channels/@me:28
+[     780ms] [INFO] %c[libdiscore] 
+font-weight: bold;
+color: purple;
+ [experiment_manager] Loaded experiments from cache @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[     824ms] [LOG] %c[ProcessUtilsElectron] 
+font-weight: bold;
+color: purple;
+ setMemoryInformation not available. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[     890ms] [LOG] %c[default] 
+font-weight: bold;
+color: purple;
+ [BUILD INFO] Release Channel: stable, Build Number: 585896, Version Hash: af0de2fea04bd050a113fa95895bde93c66cf546 @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[     891ms] [LOG] AppCrashedFatalReport: getLastCrash not supported. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[     924ms] [INFO] %c[libdiscore] 
+font-weight: bold;
+color: purple;
+ The answer for life the universe and everything is: 42 @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[     927ms] [LOG] [FAST CONNECT] sending identify @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    1030ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    1030ms] [LOG] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [FAST CONNECT] successfully took over websocket, state: {open: true, identify: true, gateway: wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream, messages: 1} @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    1030ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECTED] wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream in 1 ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    1338ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://discord.com/api/v9/users/@me/referrals/eligibility:0
+[    1758ms] [ERROR] Could not find a View Model linked to Artboard BaseGlowRemapped. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    1759ms] [ERROR] Could not find a View Model linked to Artboard BaseGlowRemapped. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    2571ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [READY] took 1541ms, as 20e7837176662a836f17c082ce698858 @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    2599ms] [LOG] %c[Flux] 
+font-weight: bold;
+color: purple;
+ Dispatching CONNECTION_OPEN @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    2603ms] [LOG] %c[DatabaseManager] 
+font-weight: bold;
+color: purple;
+ removing database (user: 948615582054510592, database: undefined) @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    2620ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    2621ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ Added account: 31nwfpzs6xhldsdfxl535iqurfme @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    2863ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [READY_SUPPLEMENTAL] took 1833ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    3517ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connected @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    3682ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ Profile updated for 31nwfpzs6xhldsdfxl535iqurfme: isPremium = true @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    3778ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ Devices updated for 31nwfpzs6xhldsdfxl535iqurfme: [Object] @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    4941ms] [INFO] %c[OverlayKeybindExperimentManager] 
+font-weight: bold;
+color: purple;
+ Experiments initializing... @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    4948ms] [INFO] %c[OverlayKeybindExperimentManager] 
+font-weight: bold;
+color: purple;
+ Experiments initialized @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    4970ms] [INFO] %c[LibDaveManager] 
+font-weight: bold;
+color: purple;
+ DAVE loaded @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    4970ms] [INFO] %c[LibDaveManager] 
+font-weight: bold;
+color: purple;
+ Successfully initialized DAVE @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    4970ms] [INFO] %c[MediaEngineWebRTC] 
+font-weight: bold;
+color: purple;
+ Successfully initialized DAVE, version: 1 @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[    5315ms] [INFO] %c[SignalHelpers.web] 
+font-weight: bold;
+color: purple;
+ signalAllAcceptedCredentials {rpId: discord.com, encodedUserId: MPMD-4wmT1MNKijYjMJwAA, allAcceptedCredentialIds: Array(0)} @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[   10324ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[   10324ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[   10324ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[   10324ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[   10324ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[   13632ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[   13632ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[   13632ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[   13632ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[   13632ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[   14957ms] [INFO] %c[libdiscore] 
+font-weight: bold;
+color: purple;
+ [BlockedDomainsStore] Successfully fetched blocked domains @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[   17958ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[   17958ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[   17958ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[   17958ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[   17958ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  172884ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  172884ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  172884ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  172884ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  172884ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  238526ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  238526ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  238526ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  238526ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  238527ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  241644ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  241644ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  241644ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  241644ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  241644ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  246084ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  246085ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  246085ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  246085ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  246085ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  304710ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  304710ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  304710ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  304710ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  304710ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  429707ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  429708ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  429708ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  429708ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  429708ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  432872ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  432872ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  432872ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  432872ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  432872ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  572115ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  572116ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  572116ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  572116ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  572116ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  604695ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  604695ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  604695ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  604695ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  604695ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  633919ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  633920ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  633920ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  633920ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  633920ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  710248ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  710248ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  710248ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  710248ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  710248ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  900964ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/api/v9/science:0
+[  903965ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  903966ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  903966ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  903966ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  903966ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  909113ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 1212ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[  909189ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [WS CLOSED] (false, 1006, ) retrying in 2.75 seconds. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[  910330ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[  910345ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[  910346ms] [ERROR] WebSocket connection to 'wss://dealer.spotify.com/?access_token=BQDhbiY8s5gvnaU3rRMmsNS6r5jhb4otDgn1R_fEhpE91f3DQ7DioMPAkcrpgOR8qJHAeo6nMk8mjSAvWRZKIUWfB55QvXjv1V9ltgtX3oqrkdbeJ9FVM_chRojKq1SiXMslq-CpTaV4YHBjJxFx8xm6136fKHyguMakX_8WGOP6hSd9J6OGsXoawNhWUPwfq-grSpDOpz4jQmhJxKS8-8Ks1luu66vSuCQP_U5z7OOCCzjQBjMY4laNEw8GofLD5lPx2Ap4FMsx' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:136
+[  910346ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 1980ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[  911941ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway-us-east1-c.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[  911945ms] [ERROR] WebSocket connection to 'wss://gateway-us-east1-c.discord.gg/?encoding=json&v=9&compress=zlib-stream' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:132
+[  911946ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 4.67 seconds. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[  912328ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[  912334ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[  912336ms] [ERROR] WebSocket connection to 'wss://dealer.spotify.com/?access_token=BQDhbiY8s5gvnaU3rRMmsNS6r5jhb4otDgn1R_fEhpE91f3DQ7DioMPAkcrpgOR8qJHAeo6nMk8mjSAvWRZKIUWfB55QvXjv1V9ltgtX3oqrkdbeJ9FVM_chRojKq1SiXMslq-CpTaV4YHBjJxFx8xm6136fKHyguMakX_8WGOP6hSd9J6OGsXoawNhWUPwfq-grSpDOpz4jQmhJxKS8-8Ks1luu66vSuCQP_U5z7OOCCzjQBjMY4laNEw8GofLD5lPx2Ap4FMsx' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:136
+[  912336ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 4800ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[  915337ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  915338ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  915338ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  915338ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[  915338ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1814690ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1814696ms] [ERROR] WebSocket connection to 'wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:132
+[ 1814698ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 13.57 seconds. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1815204ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1815219ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[ 1815220ms] [ERROR] WebSocket connection to 'wss://dealer.spotify.com/?access_token=BQDhbiY8s5gvnaU3rRMmsNS6r5jhb4otDgn1R_fEhpE91f3DQ7DioMPAkcrpgOR8qJHAeo6nMk8mjSAvWRZKIUWfB55QvXjv1V9ltgtX3oqrkdbeJ9FVM_chRojKq1SiXMslq-CpTaV4YHBjJxFx8xm6136fKHyguMakX_8WGOP6hSd9J6OGsXoawNhWUPwfq-grSpDOpz4jQmhJxKS8-8Ks1luu66vSuCQP_U5z7OOCCzjQBjMY4laNEw8GofLD5lPx2Ap4FMsx' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:136
+[ 1815220ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 17485ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1818222ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1818222ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1818222ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1818222ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1818222ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1828275ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1828280ms] [ERROR] WebSocket connection to 'wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:132
+[ 1828281ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 32.84 seconds. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1832709ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1832723ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[ 1832734ms] [ERROR] WebSocket connection to 'wss://dealer.spotify.com/?access_token=BQDhbiY8s5gvnaU3rRMmsNS6r5jhb4otDgn1R_fEhpE91f3DQ7DioMPAkcrpgOR8qJHAeo6nMk8mjSAvWRZKIUWfB55QvXjv1V9ltgtX3oqrkdbeJ9FVM_chRojKq1SiXMslq-CpTaV4YHBjJxFx8xm6136fKHyguMakX_8WGOP6hSd9J6OGsXoawNhWUPwfq-grSpDOpz4jQmhJxKS8-8Ks1luu66vSuCQP_U5z7OOCCzjQBjMY4laNEw8GofLD5lPx2Ap4FMsx' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:136
+[ 1832734ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 50785ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1835725ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1835725ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1835725ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1835725ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1835725ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1861124ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1861147ms] [ERROR] WebSocket connection to 'wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:132
+[ 1861148ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 60.00 seconds. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1861148ms] [WARNING] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [RESET] (false, 0, An error with the websocket occurred) @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1861150ms] [LOG] %c[Flux] 
+font-weight: bold;
+color: purple;
+ Dispatching CONNECTION_CLOSED @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1861165ms] [LOG] %c[discord_protos.discord_users.v1.FrecencyUserSettings] 
+font-weight: bold;
+color: purple;
+ Loading proto @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1861203ms] [INFO] %c[OverlayBridgeStore] 
+font-weight: bold;
+color: purple;
+ updateIntendedOverlayPIDs undefined @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1861204ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/api/v9/users/@me/settings-proto/2:0
+[ 1861236ms] Error: Request has been terminated
+Possible causes: the network is offline, Origin is not allowed by Access-Control-Allow-Origin, the page is being unloaded, etc.
+    at push.333405.x.crossDomainError (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:349869)
+    at XMLHttpRequest.<anonymous> (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:351471)
+    at XMLHttpRequest.r (https://discord.com/assets/24159.16f64d32f019fb82.js:2:5163)
+[ 1864253ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1864253ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1864253ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1864253ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1864253ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1871228ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://status.discord.com/api/v2/incidents/unresolved.json:0
+[ 1871229ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://status.discord.com/api/v2/scheduled-maintenances/active.json:0
+[ 1871230ms] Error: Request has been terminated
+Possible causes: the network is offline, Origin is not allowed by Access-Control-Allow-Origin, the page is being unloaded, etc.
+    at push.333405.x.crossDomainError (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:349869)
+    at XMLHttpRequest.<anonymous> (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:351471)
+    at XMLHttpRequest.r (https://discord.com/assets/24159.16f64d32f019fb82.js:2:5163)
+[ 1874231ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1874231ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1874231ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1874231ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1874231ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1883523ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1883540ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[ 1883578ms] [ERROR] WebSocket connection to 'wss://dealer.spotify.com/?access_token=BQDhbiY8s5gvnaU3rRMmsNS6r5jhb4otDgn1R_fEhpE91f3DQ7DioMPAkcrpgOR8qJHAeo6nMk8mjSAvWRZKIUWfB55QvXjv1V9ltgtX3oqrkdbeJ9FVM_chRojKq1SiXMslq-CpTaV4YHBjJxFx8xm6136fKHyguMakX_8WGOP6hSd9J6OGsXoawNhWUPwfq-grSpDOpz4jQmhJxKS8-8Ks1luu66vSuCQP_U5z7OOCCzjQBjMY4laNEw8GofLD5lPx2Ap4FMsx' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:136
+[ 1883579ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 60000ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1886543ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1886543ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1886543ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1886543ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1886543ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1921154ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1921219ms] [ERROR] WebSocket connection to 'wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:132
+[ 1921223ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 60.00 seconds. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1921224ms] [WARNING] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [RESET] (false, 0, An error with the websocket occurred) @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1921224ms] [LOG] %c[Flux] 
+font-weight: bold;
+color: purple;
+ Dispatching CONNECTION_CLOSED @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1921228ms] [LOG] %c[discord_protos.discord_users.v1.FrecencyUserSettings] 
+font-weight: bold;
+color: purple;
+ Loading proto @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1921271ms] [INFO] %c[OverlayBridgeStore] 
+font-weight: bold;
+color: purple;
+ updateIntendedOverlayPIDs undefined @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1921272ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/api/v9/users/@me/settings-proto/2:0
+[ 1921283ms] Error: Request has been terminated
+Possible causes: the network is offline, Origin is not allowed by Access-Control-Allow-Origin, the page is being unloaded, etc.
+    at push.333405.x.crossDomainError (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:349869)
+    at XMLHttpRequest.<anonymous> (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:351471)
+    at XMLHttpRequest.r (https://discord.com/assets/24159.16f64d32f019fb82.js:2:5163)
+[ 1924274ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1924275ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1924275ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1924275ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1924275ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1943582ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1943613ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[ 1943615ms] [ERROR] WebSocket connection to 'wss://dealer.spotify.com/?access_token=BQDhbiY8s5gvnaU3rRMmsNS6r5jhb4otDgn1R_fEhpE91f3DQ7DioMPAkcrpgOR8qJHAeo6nMk8mjSAvWRZKIUWfB55QvXjv1V9ltgtX3oqrkdbeJ9FVM_chRojKq1SiXMslq-CpTaV4YHBjJxFx8xm6136fKHyguMakX_8WGOP6hSd9J6OGsXoawNhWUPwfq-grSpDOpz4jQmhJxKS8-8Ks1luu66vSuCQP_U5z7OOCCzjQBjMY4laNEw8GofLD5lPx2Ap4FMsx' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:136
+[ 1943615ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 60000ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1946615ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1946615ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1946615ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1946615ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1946615ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1981227ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1981230ms] [ERROR] WebSocket connection to 'wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:132
+[ 1981232ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 60.00 seconds. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1981232ms] [WARNING] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [RESET] (false, 0, An error with the websocket occurred) @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1981232ms] [LOG] %c[Flux] 
+font-weight: bold;
+color: purple;
+ Dispatching CONNECTION_CLOSED @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1981237ms] [LOG] %c[discord_protos.discord_users.v1.FrecencyUserSettings] 
+font-weight: bold;
+color: purple;
+ Loading proto @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1981279ms] [INFO] %c[OverlayBridgeStore] 
+font-weight: bold;
+color: purple;
+ updateIntendedOverlayPIDs undefined @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 1981280ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/api/v9/users/@me/settings-proto/2:0
+[ 1981286ms] Error: Request has been terminated
+Possible causes: the network is offline, Origin is not allowed by Access-Control-Allow-Origin, the page is being unloaded, etc.
+    at push.333405.x.crossDomainError (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:349869)
+    at XMLHttpRequest.<anonymous> (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:351471)
+    at XMLHttpRequest.r (https://discord.com/assets/24159.16f64d32f019fb82.js:2:5163)
+[ 1984282ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1984282ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1984282ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1984282ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 1984283ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2003619ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2003645ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[ 2003646ms] [ERROR] WebSocket connection to 'wss://dealer.spotify.com/?access_token=BQDhbiY8s5gvnaU3rRMmsNS6r5jhb4otDgn1R_fEhpE91f3DQ7DioMPAkcrpgOR8qJHAeo6nMk8mjSAvWRZKIUWfB55QvXjv1V9ltgtX3oqrkdbeJ9FVM_chRojKq1SiXMslq-CpTaV4YHBjJxFx8xm6136fKHyguMakX_8WGOP6hSd9J6OGsXoawNhWUPwfq-grSpDOpz4jQmhJxKS8-8Ks1luu66vSuCQP_U5z7OOCCzjQBjMY4laNEw8GofLD5lPx2Ap4FMsx' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:136
+[ 2003650ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 60000ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2006648ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2006648ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2006648ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2006648ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2006648ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2041243ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2041251ms] [ERROR] WebSocket connection to 'wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:132
+[ 2041252ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 60.00 seconds. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2041252ms] [WARNING] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [RESET] (false, 0, An error with the websocket occurred) @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2041253ms] [LOG] %c[Flux] 
+font-weight: bold;
+color: purple;
+ Dispatching CONNECTION_CLOSED @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2041258ms] [LOG] %c[discord_protos.discord_users.v1.FrecencyUserSettings] 
+font-weight: bold;
+color: purple;
+ Loading proto @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2041335ms] [INFO] %c[OverlayBridgeStore] 
+font-weight: bold;
+color: purple;
+ updateIntendedOverlayPIDs undefined @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2041336ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/api/v9/users/@me/settings-proto/2:0
+[ 2041352ms] Error: Request has been terminated
+Possible causes: the network is offline, Origin is not allowed by Access-Control-Allow-Origin, the page is being unloaded, etc.
+    at push.333405.x.crossDomainError (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:349869)
+    at XMLHttpRequest.<anonymous> (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:351471)
+    at XMLHttpRequest.r (https://discord.com/assets/24159.16f64d32f019fb82.js:2:5163)
+[ 2044339ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2044339ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2044339ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2044339ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2044339ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2063650ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2063675ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[ 2063679ms] [ERROR] WebSocket connection to 'wss://dealer.spotify.com/?access_token=BQDhbiY8s5gvnaU3rRMmsNS6r5jhb4otDgn1R_fEhpE91f3DQ7DioMPAkcrpgOR8qJHAeo6nMk8mjSAvWRZKIUWfB55QvXjv1V9ltgtX3oqrkdbeJ9FVM_chRojKq1SiXMslq-CpTaV4YHBjJxFx8xm6136fKHyguMakX_8WGOP6hSd9J6OGsXoawNhWUPwfq-grSpDOpz4jQmhJxKS8-8Ks1luu66vSuCQP_U5z7OOCCzjQBjMY4laNEw8GofLD5lPx2Ap4FMsx' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:136
+[ 2063679ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 60000ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2066677ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2066677ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2066677ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2066677ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2066677ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2099693ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/api/v9/quests/@me:0
+[ 2099698ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/api/v9/quests/decision?placement=1&client_heartbeat_session_id=d3f214ad-4db3-422f-b91e-71bace716a74&client_ad_session_id=ba7f45b0-fa5f-4e3e-80cf-6d12762d6255&visible_guild_ids=1204119740294107156&visible_guild_ids=1282787519276257453&visible_guild_ids=862638364016771082&visible_guild_ids=705799923014041651&visible_guild_ids=1495392547638345860:0
+[ 2101255ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2101260ms] [ERROR] WebSocket connection to 'wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:132
+[ 2101261ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 60.00 seconds. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2101261ms] [WARNING] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [RESET] (false, 0, An error with the websocket occurred) @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2101261ms] [LOG] %c[Flux] 
+font-weight: bold;
+color: purple;
+ Dispatching CONNECTION_CLOSED @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2101264ms] [LOG] %c[discord_protos.discord_users.v1.FrecencyUserSettings] 
+font-weight: bold;
+color: purple;
+ Loading proto @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2101304ms] [INFO] %c[OverlayBridgeStore] 
+font-weight: bold;
+color: purple;
+ updateIntendedOverlayPIDs undefined @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2101306ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/api/v9/users/@me/settings-proto/2:0
+[ 2101320ms] Error: Request has been terminated
+Possible causes: the network is offline, Origin is not allowed by Access-Control-Allow-Origin, the page is being unloaded, etc.
+    at push.333405.x.crossDomainError (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:349869)
+    at XMLHttpRequest.<anonymous> (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:351471)
+    at XMLHttpRequest.r (https://discord.com/assets/24159.16f64d32f019fb82.js:2:5163)
+[ 2104308ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2104308ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2104308ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2104308ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2104308ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2123681ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2123699ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[ 2123701ms] [ERROR] WebSocket connection to 'wss://dealer.spotify.com/?access_token=BQDhbiY8s5gvnaU3rRMmsNS6r5jhb4otDgn1R_fEhpE91f3DQ7DioMPAkcrpgOR8qJHAeo6nMk8mjSAvWRZKIUWfB55QvXjv1V9ltgtX3oqrkdbeJ9FVM_chRojKq1SiXMslq-CpTaV4YHBjJxFx8xm6136fKHyguMakX_8WGOP6hSd9J6OGsXoawNhWUPwfq-grSpDOpz4jQmhJxKS8-8Ks1luu66vSuCQP_U5z7OOCCzjQBjMY4laNEw8GofLD5lPx2Ap4FMsx' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:136
+[ 2123701ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 60000ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2126702ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2126702ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2126702ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2126702ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2126702ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2161263ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2161266ms] [ERROR] WebSocket connection to 'wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:132
+[ 2161267ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 60.00 seconds. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2161267ms] [WARNING] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [RESET] (false, 0, An error with the websocket occurred) @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2161267ms] [LOG] %c[Flux] 
+font-weight: bold;
+color: purple;
+ Dispatching CONNECTION_CLOSED @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2161270ms] [LOG] %c[discord_protos.discord_users.v1.FrecencyUserSettings] 
+font-weight: bold;
+color: purple;
+ Loading proto @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2161299ms] [INFO] %c[OverlayBridgeStore] 
+font-weight: bold;
+color: purple;
+ updateIntendedOverlayPIDs undefined @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2161300ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/api/v9/users/@me/settings-proto/2:0
+[ 2161307ms] Error: Request has been terminated
+Possible causes: the network is offline, Origin is not allowed by Access-Control-Allow-Origin, the page is being unloaded, etc.
+    at push.333405.x.crossDomainError (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:349869)
+    at XMLHttpRequest.<anonymous> (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:351471)
+    at XMLHttpRequest.r (https://discord.com/assets/24159.16f64d32f019fb82.js:2:5163)
+[ 2164302ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2164302ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2164302ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2164302ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2164302ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2183704ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2183716ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[ 2183718ms] [ERROR] WebSocket connection to 'wss://dealer.spotify.com/?access_token=BQDhbiY8s5gvnaU3rRMmsNS6r5jhb4otDgn1R_fEhpE91f3DQ7DioMPAkcrpgOR8qJHAeo6nMk8mjSAvWRZKIUWfB55QvXjv1V9ltgtX3oqrkdbeJ9FVM_chRojKq1SiXMslq-CpTaV4YHBjJxFx8xm6136fKHyguMakX_8WGOP6hSd9J6OGsXoawNhWUPwfq-grSpDOpz4jQmhJxKS8-8Ks1luu66vSuCQP_U5z7OOCCzjQBjMY4laNEw8GofLD5lPx2Ap4FMsx' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:136
+[ 2183718ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 60000ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2186719ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2186719ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2186719ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2186719ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2186719ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2221270ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2221272ms] [ERROR] WebSocket connection to 'wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:132
+[ 2221273ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 60.00 seconds. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2221274ms] [WARNING] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [RESET] (false, 0, An error with the websocket occurred) @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2221274ms] [LOG] %c[Flux] 
+font-weight: bold;
+color: purple;
+ Dispatching CONNECTION_CLOSED @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2221276ms] [LOG] %c[discord_protos.discord_users.v1.FrecencyUserSettings] 
+font-weight: bold;
+color: purple;
+ Loading proto @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2221329ms] [INFO] %c[OverlayBridgeStore] 
+font-weight: bold;
+color: purple;
+ updateIntendedOverlayPIDs undefined @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2221331ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/api/v9/users/@me/settings-proto/2:0
+[ 2221486ms] Error: Request has been terminated
+Possible causes: the network is offline, Origin is not allowed by Access-Control-Allow-Origin, the page is being unloaded, etc.
+    at push.333405.x.crossDomainError (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:349869)
+    at XMLHttpRequest.<anonymous> (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:351471)
+    at XMLHttpRequest.r (https://discord.com/assets/24159.16f64d32f019fb82.js:2:5163)
+[ 2224332ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2224332ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2224332ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2224333ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2224333ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2243722ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2243737ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[ 2243739ms] [ERROR] WebSocket connection to 'wss://dealer.spotify.com/?access_token=BQDhbiY8s5gvnaU3rRMmsNS6r5jhb4otDgn1R_fEhpE91f3DQ7DioMPAkcrpgOR8qJHAeo6nMk8mjSAvWRZKIUWfB55QvXjv1V9ltgtX3oqrkdbeJ9FVM_chRojKq1SiXMslq-CpTaV4YHBjJxFx8xm6136fKHyguMakX_8WGOP6hSd9J6OGsXoawNhWUPwfq-grSpDOpz4jQmhJxKS8-8Ks1luu66vSuCQP_U5z7OOCCzjQBjMY4laNEw8GofLD5lPx2Ap4FMsx' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:136
+[ 2243740ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 60000ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2246740ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2246741ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2246741ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2246741ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2246741ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2281276ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2281282ms] [ERROR] WebSocket connection to 'wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:132
+[ 2281283ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 60.00 seconds. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2281283ms] [WARNING] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [RESET] (false, 0, An error with the websocket occurred) @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2281284ms] [LOG] %c[Flux] 
+font-weight: bold;
+color: purple;
+ Dispatching CONNECTION_CLOSED @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2281289ms] [LOG] %c[discord_protos.discord_users.v1.FrecencyUserSettings] 
+font-weight: bold;
+color: purple;
+ Loading proto @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2281342ms] [INFO] %c[OverlayBridgeStore] 
+font-weight: bold;
+color: purple;
+ updateIntendedOverlayPIDs undefined @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2281343ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/api/v9/users/@me/settings-proto/2:0
+[ 2281355ms] Error: Request has been terminated
+Possible causes: the network is offline, Origin is not allowed by Access-Control-Allow-Origin, the page is being unloaded, etc.
+    at push.333405.x.crossDomainError (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:349869)
+    at XMLHttpRequest.<anonymous> (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:351471)
+    at XMLHttpRequest.r (https://discord.com/assets/24159.16f64d32f019fb82.js:2:5163)
+[ 2284344ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2284344ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2284344ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2284344ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2284344ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2303741ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2303747ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[ 2303748ms] [ERROR] WebSocket connection to 'wss://dealer.spotify.com/?access_token=BQDhbiY8s5gvnaU3rRMmsNS6r5jhb4otDgn1R_fEhpE91f3DQ7DioMPAkcrpgOR8qJHAeo6nMk8mjSAvWRZKIUWfB55QvXjv1V9ltgtX3oqrkdbeJ9FVM_chRojKq1SiXMslq-CpTaV4YHBjJxFx8xm6136fKHyguMakX_8WGOP6hSd9J6OGsXoawNhWUPwfq-grSpDOpz4jQmhJxKS8-8Ks1luu66vSuCQP_U5z7OOCCzjQBjMY4laNEw8GofLD5lPx2Ap4FMsx' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:136
+[ 2303748ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 60000ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2306749ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2306749ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2306749ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2306749ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2306749ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2341287ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2341289ms] [ERROR] WebSocket connection to 'wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:132
+[ 2341290ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 60.00 seconds. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2341290ms] [WARNING] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [RESET] (false, 0, An error with the websocket occurred) @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2341291ms] [LOG] %c[Flux] 
+font-weight: bold;
+color: purple;
+ Dispatching CONNECTION_CLOSED @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2341294ms] [LOG] %c[discord_protos.discord_users.v1.FrecencyUserSettings] 
+font-weight: bold;
+color: purple;
+ Loading proto @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2341344ms] [INFO] %c[OverlayBridgeStore] 
+font-weight: bold;
+color: purple;
+ updateIntendedOverlayPIDs undefined @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2341345ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/api/v9/users/@me/settings-proto/2:0
+[ 2341358ms] Error: Request has been terminated
+Possible causes: the network is offline, Origin is not allowed by Access-Control-Allow-Origin, the page is being unloaded, etc.
+    at push.333405.x.crossDomainError (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:349869)
+    at XMLHttpRequest.<anonymous> (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:351471)
+    at XMLHttpRequest.r (https://discord.com/assets/24159.16f64d32f019fb82.js:2:5163)
+[ 2344347ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2344348ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2344348ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2344348ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2344348ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2363751ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2363760ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[ 2363763ms] [ERROR] WebSocket connection to 'wss://dealer.spotify.com/?access_token=BQDhbiY8s5gvnaU3rRMmsNS6r5jhb4otDgn1R_fEhpE91f3DQ7DioMPAkcrpgOR8qJHAeo6nMk8mjSAvWRZKIUWfB55QvXjv1V9ltgtX3oqrkdbeJ9FVM_chRojKq1SiXMslq-CpTaV4YHBjJxFx8xm6136fKHyguMakX_8WGOP6hSd9J6OGsXoawNhWUPwfq-grSpDOpz4jQmhJxKS8-8Ks1luu66vSuCQP_U5z7OOCCzjQBjMY4laNEw8GofLD5lPx2Ap4FMsx' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:136
+[ 2363763ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 60000ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2366763ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2366764ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2366764ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2366764ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2366764ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2401292ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2401295ms] [ERROR] WebSocket connection to 'wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:132
+[ 2401296ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 60.00 seconds. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2401297ms] [WARNING] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [RESET] (false, 0, An error with the websocket occurred) @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2401297ms] [LOG] %c[Flux] 
+font-weight: bold;
+color: purple;
+ Dispatching CONNECTION_CLOSED @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2401301ms] [LOG] %c[discord_protos.discord_users.v1.FrecencyUserSettings] 
+font-weight: bold;
+color: purple;
+ Loading proto @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2401343ms] [INFO] %c[OverlayBridgeStore] 
+font-weight: bold;
+color: purple;
+ updateIntendedOverlayPIDs undefined @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2401345ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/api/v9/users/@me/settings-proto/2:0
+[ 2401355ms] Error: Request has been terminated
+Possible causes: the network is offline, Origin is not allowed by Access-Control-Allow-Origin, the page is being unloaded, etc.
+    at push.333405.x.crossDomainError (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:349869)
+    at XMLHttpRequest.<anonymous> (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:351471)
+    at XMLHttpRequest.r (https://discord.com/assets/24159.16f64d32f019fb82.js:2:5163)
+[ 2404347ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2404347ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2404347ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2404347ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2404347ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 2423765ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 2423780ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[ 2423782ms] [ERROR] WebSocket connection to 'wss://dealer.spotify.com/?access_token=BQDhbiY8s5gvnaU3rRMmsNS6r5jhb4otDgn1R_fEhpE91f3DQ7DioMPAkcrpgOR8qJHAeo6nMk8mjSAvWRZKIUWfB55QvXjv1V9ltgtX3oqrkdbeJ9FVM_chRojKq1SiXMslq-CpTaV4YHBjJxFx8xm6136fKHyguMakX_8WGOP6hSd9J6OGsXoawNhWUPwfq-grSpDOpz4jQmhJxKS8-8Ks1luu66vSuCQP_U5z7OOCCzjQBjMY4laNEw8GofLD5lPx2Ap4FMsx' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:136
+[ 2423782ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 60000ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 3418625ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 3418625ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 3418625ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 3418625ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 3418626ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[ 9183799ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 9183805ms] [ERROR] WebSocket connection to 'wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:132
+[ 9183806ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 60.00 seconds. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 9183807ms] [WARNING] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [RESET] (false, 0, An error with the websocket occurred) @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 9183807ms] [LOG] %c[Flux] 
+font-weight: bold;
+color: purple;
+ Dispatching CONNECTION_CLOSED @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 9183811ms] [LOG] %c[discord_protos.discord_users.v1.FrecencyUserSettings] 
+font-weight: bold;
+color: purple;
+ Loading proto @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 9183861ms] [INFO] %c[OverlayBridgeStore] 
+font-weight: bold;
+color: purple;
+ updateIntendedOverlayPIDs undefined @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[ 9183865ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/api/v9/users/@me/settings-proto/2:0
+[ 9183875ms] Error: Request has been terminated
+Possible causes: the network is offline, Origin is not allowed by Access-Control-Allow-Origin, the page is being unloaded, etc.
+    at push.333405.x.crossDomainError (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:349869)
+    at XMLHttpRequest.<anonymous> (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:351471)
+    at XMLHttpRequest.r (https://discord.com/assets/24159.16f64d32f019fb82.js:2:5163)
+[10251639ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[10251639ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[10251639ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[10251639ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[10251639ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[12738333ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[12738351ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[12738353ms] [ERROR] WebSocket connection to 'wss://dealer.spotify.com/?access_token=BQDhbiY8s5gvnaU3rRMmsNS6r5jhb4otDgn1R_fEhpE91f3DQ7DioMPAkcrpgOR8qJHAeo6nMk8mjSAvWRZKIUWfB55QvXjv1V9ltgtX3oqrkdbeJ9FVM_chRojKq1SiXMslq-CpTaV4YHBjJxFx8xm6136fKHyguMakX_8WGOP6hSd9J6OGsXoawNhWUPwfq-grSpDOpz4jQmhJxKS8-8Ks1luu66vSuCQP_U5z7OOCCzjQBjMY4laNEw8GofLD5lPx2Ap4FMsx' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:136
+[12738353ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 60000ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[13797136ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[13797136ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[13797136ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[13797136ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[13797137ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[19150943ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[19150954ms] [ERROR] WebSocket connection to 'wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:132
+[19150956ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 60.00 seconds. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[19150956ms] [WARNING] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [RESET] (false, 0, An error with the websocket occurred) @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[19150956ms] [LOG] %c[Flux] 
+font-weight: bold;
+color: purple;
+ Dispatching CONNECTION_CLOSED @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[19150963ms] [LOG] %c[discord_protos.discord_users.v1.FrecencyUserSettings] 
+font-weight: bold;
+color: purple;
+ Loading proto @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[19151026ms] [INFO] %c[OverlayBridgeStore] 
+font-weight: bold;
+color: purple;
+ updateIntendedOverlayPIDs undefined @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[19151027ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/api/v9/users/@me/settings-proto/2:0
+[19151045ms] Error: Request has been terminated
+Possible causes: the network is offline, Origin is not allowed by Access-Control-Allow-Origin, the page is being unloaded, etc.
+    at push.333405.x.crossDomainError (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:349869)
+    at XMLHttpRequest.<anonymous> (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:351471)
+    at XMLHttpRequest.r (https://discord.com/assets/24159.16f64d32f019fb82.js:2:5163)
+[19154028ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[19154028ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[19154028ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[19154028ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[19154028ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[22810343ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[22810366ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[22810370ms] [ERROR] WebSocket connection to 'wss://dealer.spotify.com/?access_token=BQDhbiY8s5gvnaU3rRMmsNS6r5jhb4otDgn1R_fEhpE91f3DQ7DioMPAkcrpgOR8qJHAeo6nMk8mjSAvWRZKIUWfB55QvXjv1V9ltgtX3oqrkdbeJ9FVM_chRojKq1SiXMslq-CpTaV4YHBjJxFx8xm6136fKHyguMakX_8WGOP6hSd9J6OGsXoawNhWUPwfq-grSpDOpz4jQmhJxKS8-8Ks1luu66vSuCQP_U5z7OOCCzjQBjMY4laNEw8GofLD5lPx2Ap4FMsx' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:136
+[22810372ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 60000ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[22813369ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[22813369ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[22813369ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[22813369ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[22813369ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[28580415ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[28580424ms] [ERROR] WebSocket connection to 'wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:132
+[28580425ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 60.00 seconds. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[28580425ms] [WARNING] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [RESET] (false, 0, An error with the websocket occurred) @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[28580426ms] [LOG] %c[Flux] 
+font-weight: bold;
+color: purple;
+ Dispatching CONNECTION_CLOSED @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[28580432ms] [LOG] %c[discord_protos.discord_users.v1.FrecencyUserSettings] 
+font-weight: bold;
+color: purple;
+ Loading proto @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[28580511ms] [INFO] %c[OverlayBridgeStore] 
+font-weight: bold;
+color: purple;
+ updateIntendedOverlayPIDs undefined @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[28580514ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/api/v9/users/@me/settings-proto/2:0
+[28580555ms] Error: Request has been terminated
+Possible causes: the network is offline, Origin is not allowed by Access-Control-Allow-Origin, the page is being unloaded, etc.
+    at push.333405.x.crossDomainError (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:349869)
+    at XMLHttpRequest.<anonymous> (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:351471)
+    at XMLHttpRequest.r (https://discord.com/assets/24159.16f64d32f019fb82.js:2:5163)
+[28580554ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/api/v9/users/@me/affinities/v2/users:0
+[29633323ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[29633323ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[29633323ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[29633323ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[29633323ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[30479179ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[30479201ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[30479204ms] [ERROR] WebSocket connection to 'wss://dealer.spotify.com/?access_token=BQDhbiY8s5gvnaU3rRMmsNS6r5jhb4otDgn1R_fEhpE91f3DQ7DioMPAkcrpgOR8qJHAeo6nMk8mjSAvWRZKIUWfB55QvXjv1V9ltgtX3oqrkdbeJ9FVM_chRojKq1SiXMslq-CpTaV4YHBjJxFx8xm6136fKHyguMakX_8WGOP6hSd9J6OGsXoawNhWUPwfq-grSpDOpz4jQmhJxKS8-8Ks1luu66vSuCQP_U5z7OOCCzjQBjMY4laNEw8GofLD5lPx2Ap4FMsx' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:136
+[30479204ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 60000ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[31498901ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[31498908ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[31498908ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[31498908ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[31498908ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[36722144ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[36722154ms] [ERROR] WebSocket connection to 'wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:132
+[36722156ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 60.00 seconds. @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[36722156ms] [WARNING] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [RESET] (false, 0, An error with the websocket occurred) @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[36722157ms] [LOG] %c[Flux] 
+font-weight: bold;
+color: purple;
+ Dispatching CONNECTION_CLOSED @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[36722162ms] [LOG] %c[discord_protos.discord_users.v1.FrecencyUserSettings] 
+font-weight: bold;
+color: purple;
+ Loading proto @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[36722234ms] [INFO] %c[OverlayBridgeStore] 
+font-weight: bold;
+color: purple;
+ updateIntendedOverlayPIDs undefined @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[36722238ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/api/v9/users/@me/settings-proto/2:0
+[36722261ms] Error: Request has been terminated
+Possible causes: the network is offline, Origin is not allowed by Access-Control-Allow-Origin, the page is being unloaded, etc.
+    at push.333405.x.crossDomainError (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:349869)
+    at XMLHttpRequest.<anonymous> (https://discord.com/assets/96942.fae98cc15e8f08af.js:12:351471)
+    at XMLHttpRequest.r (https://discord.com/assets/24159.16f64d32f019fb82.js:2:5163)
+[36725240ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[36725240ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[36725240ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[36725240ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[36725240ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[39448379ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[39448403ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[39448405ms] [ERROR] WebSocket connection to 'wss://dealer.spotify.com/?access_token=BQDhbiY8s5gvnaU3rRMmsNS6r5jhb4otDgn1R_fEhpE91f3DQ7DioMPAkcrpgOR8qJHAeo6nMk8mjSAvWRZKIUWfB55QvXjv1V9ltgtX3oqrkdbeJ9FVM_chRojKq1SiXMslq-CpTaV4YHBjJxFx8xm6136fKHyguMakX_8WGOP6hSd9J6OGsXoawNhWUPwfq-grSpDOpz4jQmhJxKS8-8Ks1luu66vSuCQP_U5z7OOCCzjQBjMY4laNEw8GofLD5lPx2Ap4FMsx' failed: Error in connection establishment: net::ERR_INTERNET_DISCONNECTED @ https://discord.com/assets/web.b79b97dbe82a637e.js:136
+[39448406ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Disconnected. Next retry in 60000ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[40484176ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40484176ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40484176ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40484176ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40484177ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40794918ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECT] wss://gateway.discord.gg, encoding: json, version: 9, compression: zlib-stream @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[40796393ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [CONNECTED] wss://gateway.discord.gg/?encoding=json&v=9&compress=zlib-stream in 1471 ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[40799759ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [READY] took 4840ms, as 634c23cea5cd92852fab850860811ae1 @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[40799878ms] [LOG] %c[Flux] 
+font-weight: bold;
+color: purple;
+ Dispatching CONNECTION_OPEN @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[40799881ms] [LOG] %c[DatabaseManager] 
+font-weight: bold;
+color: purple;
+ removing database (user: 948615582054510592, database: null) @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[40800284ms] [INFO] %c[GatewaySocket] 
+font-weight: bold;
+color: purple;
+ [READY_SUPPLEMENTAL] took 5366ms @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[40806377ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40806378ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40806378ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40806378ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40806378ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40827063ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connecting @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[40827584ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://api.spotify.com/v1/me/player?additional_types=track%2Cepisode:0
+[40827947ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ Updated account access token: 31nwfpzs6xhldsdfxl535iqurfme @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[40828474ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://api.spotify.com/v1/playlists/37i9dQZF1CKMFBxUbxRIAg:0
+[40828865ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ WS Connected @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[40828886ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ Updated account access token: 31nwfpzs6xhldsdfxl535iqurfme @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[40829017ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ Devices updated for 31nwfpzs6xhldsdfxl535iqurfme: [Object] @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[40829095ms] [INFO] %c[Spotify] 
+font-weight: bold;
+color: purple;
+ Profile updated for 31nwfpzs6xhldsdfxl535iqurfme: isPremium = true @ https://discord.com/assets/24159.16f64d32f019fb82.js:464
+[40833186ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40833186ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40833186ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40833186ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40833186ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40838327ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40838327ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40838327ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40838327ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40838327ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40841771ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40841771ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40841771ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40841771ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40841771ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40880396ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40880396ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40880396ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40880396ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40880396ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40979514ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40979514ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40979514ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40979514ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[40979514ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41108707ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41108707ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41108707ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41108707ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41108707ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41111819ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41111820ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41111820ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41111820ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41111820ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41180759ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41180759ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41180759ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41180759ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41180759ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41279139ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41279139ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41279139ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41279139ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41279139ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41285681ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41285682ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41285682ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41285682ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41285682ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41293711ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41293711ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41293711ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41293711ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41293711ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41298945ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41298946ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41298946ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41298946ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41298946ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41406081ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41406081ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41406082ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41406082ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41406082ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41569786ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41569786ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41569786ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41569786ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41569786ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41626195ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41626195ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41626195ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41626195ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41626195ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41632689ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41632689ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41632689ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41632689ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41632689ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41654046ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41654046ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41654046ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41654046ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41654046ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41705761ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41705761ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41705761ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41705761ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41705761ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41759194ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41759194ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41759194ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41759194ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41759194ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41765229ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41765230ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41765230ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41765230ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41765230ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41877690ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41877690ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41877690ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41877690ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41877690ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41912280ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41912280ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41912280ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41912280ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[41912280ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42005606ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42005606ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42005606ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42005606ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42005606ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42052072ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42052072ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42052072ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42052072ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42052072ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42066245ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42066246ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42066246ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42066246ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42066247ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42097269ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42097269ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42097269ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42097269ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42097270ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42125538ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42125538ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42125538ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42125539ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42125539ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42254019ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42254020ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42254020ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42254020ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42254020ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42365555ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42365555ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42365555ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42365555ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42365555ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42421618ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42421619ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42421619ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42421619ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42421619ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42505955ms] [WARNING] The resource https://discord.com/assets/ce3b8055f5114434.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42505956ms] [WARNING] The resource https://discord.com/assets/cb2006dbced0e246.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42505956ms] [WARNING] The resource https://discord.com/assets/7a6a566c2e88a35d.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42505956ms] [WARNING] The resource https://discord.com/assets/e52f0cba712e2fb4.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
+[42505956ms] [WARNING] The resource https://discord.com/assets/dd24010f3cf7def7.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://discord.com/channels/@me:0
