@@ -120,6 +120,9 @@
 | Date | Task given to WorkBuddy | Outcome / notes |
 |---|---|---|
 | 2026-07-30 | W1: research 2025–26 SG scam variants (SPF/ScamShield/ST) and author 10 adversarial eval cases as pinned-schema JSON (prompt: `scratch/workbuddy/W1-prompt.md`; model: Balanced 0.59×) | 10/10 cases Zod-valid on FIRST parse. Maintainer curation: **0 label corrections**, 2 cosmetic text edits (deduplicated a reused fabricated phone number). Shipped as `data/seed/adversarial-workbuddy.json`, now gating CI (shape test always; ≥85% aggregate Hunyuan-gated). Credits: **18.57** (0 → 18.57/250, Balanced 0.59×; usage screenshots in `scratch/workbuddy/`). Deliberately did NOT use the cheap Hy3 model — Hunyuan authoring cases that Hunyuan is later evaluated on would soften the adversarial claim. |
+| 2026-07-30 | W2a: judge one-pager PDF from a pinned fact sheet (`scratch/workbuddy/W2a-brief.md`) | Content 100% faithful to the brief (0 content corrections). 3 layout defects in its generated PDF (title/eyebrow collision, HERO badge over text, unwrapped stat captions) — fixed by the maintainer in WorkBuddy's own `gen_onepager.py` and regenerated locally, zero extra credits. Shipped: `deliverables/KakiCare-One Pager-KakiCare.pdf`. |
+| 2026-07-30 | W2b: printable Demo Day runbook + contingency card from docs/DEMO.md content | **0 corrections** — every command, clip path, and honesty line verbatim-correct. Shipped: `docs/assets/demo-runbook-workbuddy.pdf`, linked from DEMO.md. |
+| 2026-07-30 | W2c: zh-CN bilingual speaker notes for the 10-slide deck | Slide-8 honesty disclosures survived translation at FULL strength (琥珀色 MOCK 徽章 / AI 生成闽南语 / 「我们不伪造我们没有的东西」; ≥85% correctly framed as 目标). 2 corrections: "kaki" gloss (看护→老友/伙伴), removed an invented "四个官方语系" claim. Shipped: `docs/PITCH_NOTES_ZH.md`. Credits for W2a–c: pending user's usage read-out. |
 
 ## Historical backlog (Phase 0) — resolved
 
