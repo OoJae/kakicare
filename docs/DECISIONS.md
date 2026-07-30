@@ -119,7 +119,7 @@
 
 | Date | Task given to WorkBuddy | Outcome / notes |
 |---|---|---|
-| — | *(pending credits + install)* | — |
+| 2026-07-30 | W1: research 2025–26 SG scam variants (SPF/ScamShield/ST) and author 10 adversarial eval cases as pinned-schema JSON (prompt: `scratch/workbuddy/W1-prompt.md`; model: Balanced 0.59×) | 10/10 cases Zod-valid on FIRST parse. Maintainer curation: **0 label corrections**, 2 cosmetic text edits (deduplicated a reused fabricated phone number). Shipped as `data/seed/adversarial-workbuddy.json`, now gating CI (shape test always; ≥85% aggregate Hunyuan-gated). Credits: see usage screenshots in `scratch/workbuddy/`. Deliberately did NOT use the cheap Hy3 model — Hunyuan authoring cases that Hunyuan is later evaluated on would soften the adversarial claim. |
 
 ## Historical backlog (Phase 0) — resolved
 
@@ -149,3 +149,10 @@
 - **Honesty in the artifact:** footage is real Playwright captures (no cuts inside Flow A); Hokkien beat carries on-screen "AI-GENERATED VOICE (META MMS-TTS MIN NAN)"; the honesty beat shows the actual MOCK-badge pixels cropped from the verdict screenshot; narration says "we don't fake what we don't have."
 - **Framework bug dodged:** a second `<video>` inside one sub-comp decoded blank → moved the care-dashboard footage to host-root media (archetype B) driven by the main timeline. Fixed; verified by snapshot.
 - **Fallback-clip ladder:** `deliverables/clips/` — flow-a-voice, flow-a-care-alert, flow-b-reminder, flow-c-checkin, flow-d-call (hstacked both sides), hokkien-verdict-audio (verdict still + clip).
+
+## S7 — WorkBuddy W1 integration (Jul 30)
+
+- **New eval set** `data/seed/adversarial-workbuddy.json` (w01–w10): 7 HIGH scams across the previously-uncovered categories (job_scam, parcel, tech_support, fake_friend_call, ecommerce, bank_phish, lottery) + 3 decoys (2 SAFE, 1 LOW). Separate file (not appended to `adversarial.json`) so provenance stays auditable and the original 8-case contract (P1-6) is untouched.
+- **Gate**: `SeedMessageFileSchema` (packages/shared) + `pnpm tsx scripts/validate-seed-messages.ts` — calibrated on the existing 12+8 before judging W1 output. New Hunyuan-only aggregate mirrors the existing pattern; latencies deliberately NOT pushed into the core printer.
+- **Honest wording everywhere**: the ≥85% is a *gated target* — no Hunyuan run has ever executed (no key). w10 is design-adjacent to core m11 by construction (both unsolicited bank-promo LOW decoys) — kept, noted in the file.
+- Vitest: 137→138 passed, 1→2 skipped; total automated = 138 + 34 e2e = 172 (the deck's "172" is now literally accurate).

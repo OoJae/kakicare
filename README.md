@@ -20,7 +20,7 @@ pnpm db:up                  # Postgres via Docker
 pnpm db:migrate && pnpm seed
 pnpm dev                    # http://localhost:3210 → /senior and /care
 pnpm worker                 # Proactive Engine (reminders + escalation)
-pnpm test                   # 137 unit/contract tests · pnpm test:e2e → 34 E2E
+pnpm test                   # 138 unit/contract tests · pnpm test:e2e → 34 E2E
 ```
 
 Production stack (app + worker + db + Caddy TLS): see [docs/DEPLOY.md](docs/DEPLOY.md).
@@ -65,7 +65,7 @@ flowchart TD
 
 | Tencent product | Where it's used | Code | Status |
 |---|---|---|---|
-| **WorkBuddy** *(official AI Agent track tool)* | Development workflow: agent-assisted build tasks, documented per session | usage log: `docs/DECISIONS.md` | **In use once hackathon credits land** (2,000/person via signup email) |
+| **WorkBuddy** *(official AI Agent track tool)* | Authored the 10-case adversarial eval expansion (`data/seed/adversarial-workbuddy.json`), maintainer-curated | usage log: `docs/DECISIONS.md` | **In use** — 250-credit trial (2,000 grant pending via helpdesk) |
 | **Hunyuan LLM** | ScamShield classification, intent routing, med-label parsing, mood tagging | `packages/adapters/src/llm/hunyuan.ts` · spike: `scripts/spike/hunyuan-chat.ts` | **Adapter ready** — deterministic mock today; flips with one env var (`LLM_PROVIDER=hunyuan`). Roadmap engineering — the hackathon provides WorkBuddy credits, not cloud API keys |
 | **ADP** (Agent Development Platform) | Scam-KB RAG + orchestrator agent app (dual-track, code-first) | `packages/adapters/src/adp/adp.ts` · KB export: `scripts/kb-export-adp.ts` (38 docs ready) | **Adapter + export ready** — pending account (`AGENT_PLATFORM=adp`) |
 | **ASR** (SentenceRecognition) | Push-to-talk voice input (Flows A/C) | `packages/adapters/src/asr/tencent.ts` · spike: `scripts/spike/asr.ts` | **Adapter ready** — mocked (canned transcripts) |
@@ -103,8 +103,8 @@ We never fake success: simulated elements carry on-screen badges and are named i
 
 | Layer | What | Where |
 |---|---|---|
-| Unit + contract | 137 tests: mock classifier 12/12, dose/escalation/mood/digest truth tables, call state machine, TC3 signer, enum parity | `packages/**/__tests__` |
-| Eval harness | The 12-message contract (12/12 required, both providers) + 8 adversarial (≥85% on Hunyuan) | `packages/agents/src/__tests__/scamshield.eval.ts` |
+| Unit + contract | 138 tests: mock classifier 12/12, dose/escalation/mood/digest truth tables, call state machine, TC3 signer, enum parity | `packages/**/__tests__` |
+| Eval harness | The 12-message contract (12/12 required, both providers) + 8 + 10 WorkBuddy-authored adversarial (Hunyuan-gated, target ≥85%) | `packages/agents/src/__tests__/scamshield.eval.ts` |
 | E2E | 34 tests: Flows A–D, voice loop, home-mic orchestrator, **9-scenario chaos suite**, **measured §7 a11y audit** | `apps/web/e2e/` |
 | Soak | `pnpm soak:prod` — 20-run Flow A against the prod build, zero-unhandled-errors log grep | `scripts/soak-prod.sh` |
 

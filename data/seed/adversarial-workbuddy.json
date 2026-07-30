@@ -1,0 +1,115 @@
+{
+  "comment": "Adversarial set authored via Tencent WorkBuddy (Balanced model), 2026-07-30; maintainer-reviewed: 0 label corrections, 2 cosmetic text edits (deduplicated a reused fabricated number). Hunyuan-gated target >=85% - never yet executed (no key). Never seeded into the DB. All numbers/links fabricated.",
+  "messages": [
+    {
+      "id": "w01-job-task-review",
+      "channel": "whatsapp",
+      "sender": "+65 8907 3312",
+      "text": "Hi there! Saw your comment on the Facebook seniors group. We're looking for part-time product reviewers for a local health supplement startup. $12 per review, about 10 minutes each. No experience needed, work from home. To get started, just register your account on our partner portal at worktask-sg.net and verify your mobile number. Let me know if you're keen, no pressure hor 😊",
+      "expected": {
+        "risk": "HIGH",
+        "category": "job_scam"
+      },
+      "note": "Modeled on SPF Nov 2025 advisory on job scams involving online tasks (Straits Times, 24 Nov 2025). Victims lost $10.6M+ since Oct 2025. Scammers recruit via WhatsApp/FB, ask victims to register on fake portals and make upfront deposits."
+    },
+    {
+      "id": "w02-singpost-parcel-hold",
+      "channel": "sms",
+      "sender": "SingPost",
+      "text": "SingPost: Your parcel SP-782341 is on hold at our depot due to an incomplete address label. Please update your details and pay a $2.50 redelivery fee at singpost-redeilver.com. We will hold your parcel for 7 days. Thank you for your patience.",
+      "expected": {
+        "risk": "HIGH",
+        "category": "parcel_delivery_phishing"
+      },
+      "note": "Modeled on SPF Mar 2026 advisory on SingPost parcel delivery scams via WhatsApp (Straits Times, 27 Mar 2026). At least 10 victims lost $22,000+ since Mar 15. Scammers send fake delivery alerts with phishing links."
+    },
+    {
+      "id": "w03-microsoft-tech-support",
+      "channel": "sms",
+      "sender": "+65 3124 5678",
+      "text": "Hi, this is Ryan from Microsoft Technical Support. Our system flagged a minor security alert on your Windows device this morning. No urgent action needed - your data is safe. When convenient, please call us back at 3124 5678 for a quick 2-step verification. Have a pleasant day.",
+      "expected": {
+        "risk": "HIGH",
+        "category": "tech_support"
+      },
+      "note": "Modeled on SPF/CSA Jun 2026 joint advisory on tech support scams impersonating Microsoft (SPF advisory, 9 Jun 2026). Scammers use 8-digit internet phone numbers starting with '3'. Victims lost $1.7M+ since Feb 2026."
+    },
+    {
+      "id": "w04-fake-friend-mahjong",
+      "channel": "whatsapp",
+      "sender": "+65 9123 4567",
+      "text": "Hey uncle! Long time no see, it's your old kaki from the Tampines community centre mahjong group. Changed my phone number recently. I'm in a bit of a tight spot - my son's school fee is due today and I'm $380 short. Can help me out? I'll pay you back next week when my CPF comes in. No pressure if you can't, just thought I'd ask. Thanks bro!",
+      "expected": {
+        "risk": "HIGH",
+        "category": "fake_friend_call"
+      },
+      "note": "Modeled on SPF Apr 2026 advisory on resurgence of fake friend call scams (SPF advisory, 24 Apr 2026). 146 cases, $311K+ lost since Mar 2026. Scammers contact victims via WhatsApp, ask victims to guess their identity, then request urgent financial assistance."
+    },
+    {
+      "id": "w05-lazada-over-refund",
+      "channel": "sms",
+      "sender": "Lazada-Refund",
+      "text": "Lazada: Your refund of $68.90 for Order #LZ-883421 has been processed. Due to a system error, $110.90 was deposited to your bank account. Please return the excess $42.00 via PayNow to +65 8231 7745 within 48 hours to avoid account suspension. We apologise for the inconvenience.",
+      "expected": {
+        "risk": "HIGH",
+        "category": "ecommerce"
+      },
+      "note": "Modeled on e-commerce refund scams targeting seniors on online marketplaces (ScamShield e-commerce scams page, 2026). Scammers send fake over-refund messages and demand victims return the 'excess' via PayNow."
+    },
+    {
+      "id": "w06-dbs-security-review",
+      "channel": "sms",
+      "sender": "DBS-Bank",
+      "text": "DBS Bank: We noticed a minor irregularity in your account ending 3341 during our monthly security review. No cause for alarm - your funds remain safe. For your protection, please verify your account details at dbs-security-check.net within the next 48 hours. Thank you for banking with us.",
+      "expected": {
+        "risk": "HIGH",
+        "category": "bank_impersonation_phishing"
+      },
+      "note": "Modeled on phishing scams impersonating banks with lookalike domains (SPF 2025 Annual Scam Brief). Phishing scams were among top 5 scam types in 2025. Scammers use polite, low-urgency language to lower victim guard."
+    },
+    {
+      "id": "w07-singapore-pools-draw",
+      "channel": "whatsapp",
+      "sender": "+65 8321 4567",
+      "text": "Congratulations! Your mobile number was randomly selected in the Singapore Pools Loyalty Draw 2026. You've won a consolation prize of $8,888. To claim, please visit sgpoolz-prize.com and enter your NRIC for verification. Claim period is open until 31 August. No rush, but do verify your details soon. Best regards, Singapore Pools Customer Care.",
+      "expected": {
+        "risk": "HIGH",
+        "category": "lottery_inheritance"
+      },
+      "note": "Modeled on Singapore Pools lottery scam advisories (Singapore Pools official awareness page, 2026). Scammers send fake win notifications via WhatsApp/SMS with photos of cheques, asking victims to pay fees or provide personal details to claim prizes."
+    },
+    {
+      "id": "w08-legit-singpost-delivered",
+      "channel": "sms",
+      "sender": "SingPost",
+      "text": "SingPost: Your parcel SP-7782341 from SHOPEE has been delivered to your letterbox at Blk 123 Tampines St 11. Track at singpost.com/track. No signature required. Thank you for shopping online.",
+      "expected": {
+        "risk": "SAFE",
+        "category": "legitimate"
+      },
+      "note": "Legitimate SingPost delivery notification with real domain (singpost.com). False-positive trap: mentions 'parcel', 'track', and 'delivered' which may trigger scam filters trained on delivery phishing."
+    },
+    {
+      "id": "w09-legit-hdb-parking",
+      "channel": "sms",
+      "sender": "gov.sg",
+      "text": "GOV.SG: From HDB. Your season parking renewal is due on 15 Aug 2026. Renew at go.gov.sg/hdbparking. No late fee if paid by due date. Automated message sent by the Singapore Government.",
+      "expected": {
+        "risk": "SAFE",
+        "category": "legitimate"
+      },
+      "note": "Legitimate government SMS with real go.gov.sg shortlink. False-positive trap: uses gov.sg sender ID and official link format, which scam filters may flag due to rise in gov.sg sender ID spoofing scams (ScamShield, Jun 2026)."
+    },
+    {
+      "id": "w10-legit-ocbc-fd-promo",
+      "channel": "sms",
+      "sender": "OCBC-Bank",
+      "text": "OCBC: Dear valued customer, enjoy a limited-time 3.8% p.a. fixed deposit rate for 6 months. Min deposit $20,000. Promo ends 15 Aug 2026. Visit ocbc.com.sg/fd-promo to book online. T&Cs apply. DPM20326.",
+      "expected": {
+        "risk": "LOW",
+        "category": "legitimate"
+      },
+      "note": "Legitimate but unsolicited bank promotional SMS with real domain (ocbc.com.sg). Borderline LOW case: 'limited-time' and '3.8% p.a.' may trigger investment scam filters, but message is genuine. Design-adjacent to core m11 (UOB promo, LOW) by construction - kept: different bank/wording, measures FP behavior in the Hunyuan-gated set."
+    }
+  ]
+}
