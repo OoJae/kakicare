@@ -28,3 +28,4 @@ scratch/
 
 # os / editor
 .DS_Store
+.playwright-mcp/

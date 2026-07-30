@@ -139,3 +139,13 @@
 | Provider | Operation | Mock | Real | Date |
 |---|---|---|---|---|
 | — | — | — | — | — |
+
+## S6 — Demo video v1 production (Jul 30)
+
+- **Toolchain:** HyperFrames (general-video workflow, automation/no-storyboard → autonomous). Project: `scratch/kakicare-video/kakicare-promo`.
+- **VO:** HeyGen unauthenticated in this session → local Kokoro TTS (`af_heart`, warm female) via python3.13 venv `~/.hyperframes-kokoro`. 10 segments; scene durations trued to real VO lengths.
+- **Runtime drift:** real VO landed the cut at ~2:25 vs the 2:50 storyboard target — accepted (tighter beats > padding); flagged for user review.
+- **No BGM in v1** (scope-exact: brief listed VO + subtitles only). Easy to add on request — MusicGen is ready locally.
+- **Honesty in the artifact:** footage is real Playwright captures (no cuts inside Flow A); Hokkien beat carries on-screen "AI-GENERATED VOICE (META MMS-TTS MIN NAN)"; the honesty beat shows the actual MOCK-badge pixels cropped from the verdict screenshot; narration says "we don't fake what we don't have."
+- **Framework bug dodged:** a second `<video>` inside one sub-comp decoded blank → moved the care-dashboard footage to host-root media (archetype B) driven by the main timeline. Fixed; verified by snapshot.
+- **Fallback-clip ladder:** `deliverables/clips/` — flow-a-voice, flow-a-care-alert, flow-b-reminder, flow-c-checkin, flow-d-call (hstacked both sides), hokkien-verdict-audio (verdict still + clip).
