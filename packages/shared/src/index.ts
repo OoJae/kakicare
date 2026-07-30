@@ -7,6 +7,7 @@ export * from "./types/med";
 export * from "./types/checkin";
 export * from "./types/call";
 export * from "./types/api";
+export * from "./types/seed-messages";
 export * from "./scam/sender";
 export * from "./med/schedule";
 export * from "./med/escalation";
