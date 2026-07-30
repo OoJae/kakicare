@@ -107,7 +107,7 @@ We never fake success: simulated elements carry on-screen badges and are named i
 ## Deployment
 
 - **Official target:** Tencent Lighthouse + EdgeOne — full runbook in [docs/DEPLOY.md](docs/DEPLOY.md); the compose stack (app · worker · db · Caddy) is verified locally today.
-- **Interim public preview:** Railway (clearly labeled; single-instance by design) — URL in the BUIDL submission.
+- **Interim public preview (live):** https://web-production-93b72.up.railway.app — Railway, clearly labeled interim (single-instance by design; DEMO_MODE on). `/senior` on a tablet, `/care` on a phone.
 
 ## Docs
 
