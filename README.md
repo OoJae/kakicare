@@ -23,9 +23,9 @@ pnpm worker                 # Proactive Engine (reminders + escalation)
 pnpm test                   # 138 unit/contract tests · pnpm test:e2e → 34 E2E
 ```
 
-Production stack (app + worker + db + Caddy TLS): see [docs/DEPLOY.md](docs/DEPLOY.md).
+Production stack (app + worker + db + Caddy TLS): `pnpm prod:build && pnpm prod:up && pnpm prod:seed`.
 
-## The four flows (all live — [staged scripts](docs/DEMO.md))
+## The four flows (all live)
 
 - **A · ScamShield (hero):** hold the home mic, read a scam SMS aloud → intent-routed
   to ScamShield → RAG verdict against a 32-pattern Singapore scam KB → red banner
@@ -72,8 +72,8 @@ flowchart TD
 | **TTS** (TextToVoice) | Spoken verdicts + reminders (zh/en) with LRU phrase caching | `packages/adapters/src/tts/tencent.ts`, `caching.ts` · spike: `scripts/spike/tts.ts` | **Adapter ready** — mock plays placeholder silence |
 | **OCR** (GeneralAccurateOCR) | Med-label photo → regimen (Flow B) | `packages/adapters/src/ocr/tencent.ts` · spike: `scripts/spike/ocr.ts` | **Adapter ready** — mock returns a canned label |
 | **TRTC** | Senior↔caregiver video (Flow D) | `packages/adapters/src/rtc/trtc.ts` — UserSig endpoint minting live today | **Signaling/ring/answer real; media transport simulated** (amber badge) until SDKAppID |
-| **Lighthouse** | Production host for the whole compose stack | `Dockerfile`, `docker-compose.yml`, [docs/DEPLOY.md](docs/DEPLOY.md) | **Stack verified locally**; VM pending account |
-| **EdgeOne** | DNS/CDN/TLS in front of Caddy | [docs/DEPLOY.md](docs/DEPLOY.md) §2.5 | **Runbook written** — pending account |
+| **Lighthouse** | Production host for the whole compose stack | `Dockerfile`, `docker-compose.yml` | **Stack verified locally**; VM pending account |
+| **EdgeOne** | DNS/CDN/TLS in front of Caddy | deploy runbook (internal) | **Runbook written** — pending account |
 | *(shared)* TC3-HMAC-SHA256 signer | Auth for all Tencent cloud APIs | `packages/adapters/src/tencent/tc3.ts` | **Ready** — exercised by all four spikes |
 
 ## What's real vs. mocked (judges, read this)
@@ -110,11 +110,9 @@ We never fake success: simulated elements carry on-screen badges and are named i
 
 ## Deployment
 
-- **Official target:** Tencent Lighthouse + EdgeOne — full runbook in [docs/DEPLOY.md](docs/DEPLOY.md); the compose stack (app · worker · db · Caddy) is verified locally today.
+- **Official target:** Tencent Lighthouse + EdgeOne — the compose stack (app · worker · db · Caddy) is verified locally today.
 - **Interim public preview (live):** https://web-production-93b72.up.railway.app — Railway, clearly labeled interim (single-instance by design; DEMO_MODE on). `/senior` on a tablet, `/care` on a phone.
 
 ## Docs
 
-[Build guide](docs/KAKICARE_BUILD_GUIDE.md) · [Battle plan](docs/BATTLE_PLAN.md) ·
-[Demo scripts + rehearsal log](docs/DEMO.md) · [Decision log](docs/DECISIONS.md) ·
-[Deploy runbook](docs/DEPLOY.md) · [Pitch assets](docs/PITCH.md)
+[Decision log + WorkBuddy usage log](docs/DECISIONS.md) — full internal docs (build guide, demo scripts, deploy runbook) live outside this public mirror.
