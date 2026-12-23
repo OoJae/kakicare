@@ -4,6 +4,7 @@ import { MockLlmClient } from "./mock";
 import type { LlmClient } from "./types";
 
 export * from "./types";
+export { HUNYUAN_CHAT_URL, HUNYUAN_DEFAULT_MODEL } from "./hunyuan";
 export { classify } from "./mock-rules";
 export { routeIntent } from "./intent-rules";
 export { tagMood } from "./mood-rules";
