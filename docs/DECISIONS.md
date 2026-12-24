@@ -131,7 +131,7 @@
 
 ## Pending verification (TODO(verify) — needs Tencent console/keys)
 
-- Hunyuan: `chat()` is implemented against TokenHub international (`tokenhub-intl.tencentcloudmaas.com`, model `hy4`; host and model id checked against Tencent's docs 2026-12-23), but **no live call has been made yet**. Still open: eval score and latency. `hy4` thinks by default; the documented off switch is `reasoning_effort: "no_think"`.
+- Hunyuan: `chat()` is implemented against TokenHub international (`tokenhub-intl.tencentcloudmaas.com`, model `hy4`; host and model id checked against Tencent's docs 2026-12-23), but **`hy4` has not been tested live**. The one live call (2026-12-24) returned HTTP 402 and no reply has ever come back. TokenHub freezes a USD 30 deposit per Hunyuan language model, free tokens included, so live testing is on hold. ASR, TTS and OCR have not been called with real credentials either; every provider still defaults to `mock`. Still open: eval score and latency. `hy4` thinks by default; the documented off switch is `reasoning_effort: "no_think"`.
 - Live eval must be run through dotenv (Vitest does not read `.env`, so a plain `pnpm test` stays on mock and passes): `LLM_PROVIDER=hunyuan pnpm exec dotenv -e .env -- pnpm test scamshield.eval`, then check the output says `provider=hunyuan`.
 - Tencent TTS voice ids for zh/en; any Minnan/Hokkien or Cantonese voice availability.
 - ASR `SentenceRecognition` request shape + supported formats.
